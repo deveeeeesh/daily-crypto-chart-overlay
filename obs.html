@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daily Crypto — chart-first OBS overlay (layout 5)</title>
+<meta name="viewport" content="width=1920,height=1080">
+<!--
+  ONE OBS Browser Source, 1920x1080, on top of Display Capture + Webcam. No chroma key.
+  Chart-first layout 5: Display Capture 24,100 1504x846 (16:9) · Webcam 1552,688 344x258 (4:3).
+  Both slots are transparent holes; put the OBS sources UNDER this page at exactly those boxes.
+  Options: ?preview=1 (gray labelled holes) ?demo=1 (sample prices/news, no network) ?hold=N (handle chip seconds)
+           ?vdo=ID&vdopw=PW&vdoroom=ROOM[&vdomute=1]  VDO.Ninja face cam inside the webcam slot (never commit these values)
+-->
+<style>
+  @font-face { font-family: Inter; src: url("fonts/Inter.ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+  @font-face { font-family: Anton; src: url("fonts/Anton.ttf") format("truetype"); font-display: block; }
+  :root { --gold: #F5B731; --off: #F4F4F2; --mu: #8B8D93; --btc: #F7931A; --eth: #8C9EFF; --up: #22C55E; --dn: #EF4444; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: transparent; font-family: Inter, sans-serif; color: var(--off); }
+  body { position: relative; }
+  * { box-sizing: border-box; }
+
+  /* top bar (0..92) and CRYPTO LIVE bar (996..1080) are cut from the Daily Crypto overlay art */
+  .bars { position: absolute; left: 0; width: 1920px; background: url("assets/bars.webp") no-repeat 0 0 / 1920px 1080px; }
+  #topbar { top: 0; height: 92px; }
+  #botbar { top: 992px; height: 88px; background-position: 0 -992px; }
+  /* middle background with the two holes cut out */
+  #mid { position: absolute; left: 0; top: 92px; width: 1920px; height: 900px;
+         background: radial-gradient(ellipse 70% 60% at 30% 10%, #1a1508 0%, #0A0B0D 60%), #0A0B0D;
+         clip-path: path(evenodd, "M0 0H1920V900H0Z M42 8H1510Q1528 8 1528 26V836Q1528 854 1510 854H42Q24 854 24 836V26Q24 8 42 8Z M1570 596H1878Q1896 596 1896 614V836Q1896 854 1878 854H1570Q1552 854 1552 836V614Q1552 596 1570 596Z"); }
+  #mid svg { position: absolute; inset: 0; opacity: .14; }
+  .frame { position: absolute; border: 3px solid var(--gold); box-shadow: 0 0 30px 3px rgba(245,183,49,.35), 0 16px 40px rgba(0,0,0,.6); border-radius: 21px; pointer-events: none; }
+  .hole { position: absolute; display: none; align-items: center; justify-content: center; flex-direction: column; background: #2a2c31; border-radius: 18px;
+          font: 700 30px Inter; color: #8a8c92; letter-spacing: 1px; }
+  .hole small { font-size: 14px; margin-top: 8px; color: #6b6e75; }
+  body.preview .hole { display: flex; }
+
+  /* VDO.Ninja face cam in the webcam slot */
+  #cam { position: absolute; left: 1552px; top: 688px; width: 344px; height: 258px; border-radius: 18px; overflow: hidden; display: none; }
+  body.vdo #cam { display: block; } body.vdo .hole.webcam { display: none !important; }
+  #cam iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; }
+
+  /* compact BTC / ETH cards (price.js fills .price / .chg) */
+  .coin { position: absolute; left: 1552px; width: 344px; height: 104px; border-radius: 14px; overflow: hidden; display: flex; align-items: center; gap: 14px; padding: 0 16px 0 22px;
+          background: linear-gradient(160deg, rgba(28,26,20,.92), rgba(10,11,13,.94)); border: 2px solid var(--c); box-shadow: 0 0 22px var(--g), 0 12px 30px rgba(0,0,0,.5); }
+  .coin::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--cc); }
+  #BTC { top: 100px; --c: rgba(247,147,26,.66); --g: rgba(247,147,26,.2); --cc: var(--btc); }
+  #ETH { top: 218px; --c: rgba(140,158,255,.66); --g: rgba(140,158,255,.2); --cc: var(--eth); }
+  .coin .ico { width: 50px; height: 50px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font: 900 27px Inter; color: #fff;
+               background: radial-gradient(circle at 35% 30%, #fff6, transparent 50%), var(--cc); box-shadow: 0 0 16px var(--g); }
+  .coin .t { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+  .coin .nm { display: flex; align-items: center; gap: 8px; font: 800 12px Inter; letter-spacing: 2.4px; color: var(--cc); white-space: nowrap; }
+  .coin .nm i { width: 7px; height: 7px; border-radius: 50%; background: var(--dn); box-shadow: 0 0 6px var(--dn); animation: blink 1.4s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .35; } }
+  .coin .nm span { color: var(--off); letter-spacing: 1.8px; font-size: 10px; }
+  .coin .chg { margin-left: auto; font: 800 14px Inter; letter-spacing: 0; }
+  .coin .chg.pos { color: var(--up); } .coin .chg.neg { color: var(--dn); }
+  .coin .pw { overflow: hidden; margin-top: 6px; }
+  .coin .price { display: inline-block; transform-origin: left center; font: 800 31px Inter; letter-spacing: -.6px; line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; transition: color .35s; }
+  .coin .price.up { color: var(--up); transition: none; } .coin .price.down { color: var(--dn); transition: none; }
+  .coin .st { display: none; font: 800 10px Inter; letter-spacing: 2px; color: var(--mu); }
+  .coin.stale .price { opacity: .5; } .coin.stale .st { display: block; }
+
+  /* latest news card (newslist.js) */
+  #news { position: absolute; left: 1552px; top: 338px; width: 344px; height: 334px; padding: 14px 16px; border-radius: 14px; overflow: hidden;
+          background: rgba(17,19,22,.88); border: 1px solid rgba(255,255,255,.07); }
+  #news .hd { display: flex; align-items: center; gap: 8px; font: 800 11px Inter; letter-spacing: 2.4px; color: var(--mu); margin-bottom: 6px; }
+  #news .hd i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+  #news .it { padding: 7px 0; border-top: 1px solid rgba(255,255,255,.07); transition: background .6s; }
+  #news .it:first-of-type { border-top: 0; }
+  #news .tt { font: 600 14.5px/1.33 Inter; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  #news .mt { font: 600 12px Inter; color: var(--mu); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #news .new { font: 900 10px Inter; letter-spacing: 2px; padding: 3px 7px; border-radius: 4px; background: var(--dn); color: #fff; margin-right: 6px; vertical-align: 1px; }
+  #news .cn { display: inline-block; font: 900 10px Inter; letter-spacing: 1.2px; padding: 2px 6px; border-radius: 4px; margin-right: 6px; color: var(--gold); border: 1.2px solid rgba(245,183,49,.6); vertical-align: 1px; }
+  #news .it.flash { animation: nflash 1.2s ease-in-out 3; }
+  @keyframes nflash { 50% { background: rgba(239,68,68,.16); } }
+
+  #tagline { position: absolute; left: 24px; top: 958px; width: 1872px; height: 28px; display: flex; align-items: center; gap: 14px; font: 700 13px Inter; letter-spacing: 2px; color: var(--mu); white-space: nowrap; }
+  #tagline b { color: var(--gold); font-weight: 900; }
+  #tagline span { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(245,183,49,.4), transparent); }
+
+  /* LIVE 24/7 + IST clock (same as the live overlay) */
+  #clk { position: absolute; right: 509px; top: 26px; height: 46px; border-radius: 999px; display: flex; align-items: center; gap: 11px; padding: 0 16px 0 13px; white-space: nowrap;
+         background: rgba(239,68,68,.15); border: 2px solid #EF4444; }
+  #clk .dot { width: 14px; height: 14px; border-radius: 50%; background: #EF4444; flex-shrink: 0; animation: clkdot 1s ease-in-out infinite; }
+  @keyframes clkdot { 0%, 100% { box-shadow: 0 0 0 3px rgba(239,68,68,.25), 0 0 10px #EF4444; } 50% { box-shadow: 0 0 0 7px rgba(239,68,68,0), 0 0 4px #EF4444; } }
+  #clk .col { display: flex; flex-direction: column; line-height: 1; }
+  #clk .l1 { font: 800 10px Inter; letter-spacing: 2.2px; color: #ff8a8a; }
+  #clk .l2 { font: 800 20px Inter; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  #clk .l2 small { font-size: 11px; letter-spacing: 1.6px; color: #cfa9a9; margin-left: 5px; }
+
+  /* CRYPTO LIVE messages (slides.js) — same rules as the live overlay */
+  #tick { position: absolute; left: 250px; top: 999px; width: 1318px; height: 81px; overflow: hidden; }
+  #tick .sl { position: absolute; left: 36px; top: 0; height: 81px; display: flex; align-items: center; gap: 16px; white-space: nowrap;
+              will-change: transform; transform: translateX(0); transition: transform .55s cubic-bezier(.22,1,.36,1); }
+  #tick .sl.in { transform: translateX(1670px); transition: none; }
+  #tick .sl.out { transform: translateX(-1790px); opacity: .1; transition: transform .47s cubic-bezier(.55,0,1,.45), opacity .47s ease-in; }
+  #tick .sl svg { flex-shrink: 0; }
+  #tick .tx { font: 400 40px Anton, sans-serif; letter-spacing: 1.5px; color: #F4F4F2; line-height: 1; }
+  #tick .key { color: transparent; -webkit-background-clip: text; background-clip: text;
+               background-image: linear-gradient(100deg, #F5B731 40%, #FFF6D6 50%, #F5B731 60%); background-size: 300% 100%; background-position: 100% 0;
+               filter: drop-shadow(0 0 10px rgba(245,183,49,.35)); animation: keyshine .95s linear .6s 1 both; }
+  @keyframes keyshine { from { background-position: 100% 0; } to { background-position: 0 0; } }
+  #tick .fl { position: absolute; left: 0; top: 0; bottom: 0; width: 50px; background: linear-gradient(90deg, #12110c, transparent); z-index: 2; }
+  #tick .fr { position: absolute; right: 0; top: 0; bottom: 0; width: 70px; background: linear-gradient(270deg, #0d0d0c, transparent); z-index: 2; }
+
+  /* handles chip (handles.js) — same as the live overlay */
+  #hsep { position: absolute; left: 1579px; top: 1013px; width: 1.5px; height: 54px; background: linear-gradient(180deg, transparent, rgba(245,183,49,.5), transparent); }
+  #hnd { position: absolute; left: 1590px; top: 1011px; width: 312px; height: 58px; border-radius: 14px; display: flex; align-items: center; gap: 11px; padding: 0 14px 0 11px; overflow: hidden;
+         background: linear-gradient(90deg, var(--a2), rgba(10,11,13,.92) 72%); border: 2px solid var(--a); box-shadow: 0 0 16px var(--a3);
+         transition: border-color .45s, box-shadow .45s, background .45s; --a: #FF0033; --a2: rgba(255,0,51,.18); --a3: rgba(255,0,51,.35); }
+  #hnd.tw { --a: #9146FF; --a2: rgba(145,70,255,.22); --a3: rgba(145,70,255,.45); }
+  #hnd.kk { --a: #53FC18; --a2: rgba(83,252,24,.14); --a3: rgba(83,252,24,.35); }
+  #hnd .ic, #hnd .col { transition: transform .42s cubic-bezier(.22,1,.36,1), opacity .42s; }
+  #hnd .ic { display: flex; flex-shrink: 0; }
+  #hnd .col { display: flex; flex-direction: column; line-height: 1; min-width: 0; }
+  #hnd .l { font: 900 10px Inter; letter-spacing: 2.2px; color: var(--a); transition: color .45s; }
+  #hnd .n { font: 800 21px Inter; color: #F4F4F2; margin-top: 5px; letter-spacing: -.2px; white-space: nowrap; }
+  #hnd .n i { font-style: normal; color: #9a9ca2; font-weight: 600; }
+  #hnd.out .ic, #hnd.out .col { transform: translateY(-120%); opacity: 0; transition: transform .32s cubic-bezier(.55,0,1,.45), opacity .32s; }
+  #hnd.in .ic, #hnd.in .col { transform: translateY(120%); opacity: 0; transition: none; }
+</style>
+</head>
+<body>
+<div class="hole" style="left:24px;top:100px;width:1504px;height:846px">DISPLAY CAPTURE<small>24, 100 · 1504 × 846</small></div>
+<div class="hole webcam" style="left:1552px;top:688px;width:344px;height:258px">WEBCAM<small>1552, 688 · 344 × 258</small></div>
+<div id="cam"></div>
+<div id="mid"></div>
+<div class="bars" id="topbar"></div>
+<div class="bars" id="botbar"></div>
+<div class="frame" style="left:21px;top:97px;width:1510px;height:852px"></div>
+<div class="frame" style="left:1549px;top:685px;width:350px;height:264px"></div>
+
+<div class="coin" id="BTC"><div class="ico">₿</div><div class="t"><div class="nm">BTC<i></i><span>LIVE</span><span class="chg pos">—</span></div><div class="pw"><div class="price">—</div></div><div class="st">UPDATING…</div></div></div>
+<div class="coin" id="ETH"><div class="ico">Ξ</div><div class="t"><div class="nm">ETH<i></i><span>LIVE</span><span class="chg pos">—</span></div><div class="pw"><div class="price">—</div></div><div class="st">UPDATING…</div></div></div>
+<div id="news"><div class="hd"><i></i>LATEST CRYPTO NEWS</div><div class="items"></div></div>
+<div id="tagline"><b>◆</b>DAILY BTC &amp; ETH ANALYSIS · ASK YOUR QUESTIONS IN CHAT<span></span></div>
+
+<div id="clk"><span class="dot"></span><div class="col"><span class="l1">LIVE 24/7 · <span id="clkday"></span></span><span class="l2"><span id="clktime">--:--:--</span><small>IST</small></span></div></div>
+<div id="tick"><div class="fl"></div><div class="fr"></div></div>
+<div id="hsep"></div><div id="hnd"><span class="ic"></span><div class="col"><span class="l"></span><span class="n"></span></div></div>
+<script>
+  (() => {
+    const q = new URLSearchParams(location.search);
+    if (q.get("preview")) document.body.classList.add("preview");
+    // faint candle texture in the background (static)
+    let s = 3, p = 520, o = ""; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    for (let x = 10; x < 1920; x += 32) { const a = p, c = p + (r() - .5) * 70;
+      o += `<rect x="${x}" y="${Math.min(a, c)}" width="14" height="${Math.max(3, Math.abs(c - a))}" fill="${c < a ? "#2a9d63" : "#b03a3a"}"/>`; p = Math.max(150, Math.min(760, c)); }
+    document.getElementById("mid").innerHTML = `<svg viewBox="0 0 1920 900">${o}</svg>`;
+    // VDO.Ninja face cam (values only ever live in the OBS URL)
+    const vdo = q.get("vdo");
+    if (vdo) {
+      const v = new URLSearchParams(); v.set("view", vdo);
+      if (q.get("vdopw")) v.set("password", q.get("vdopw"));
+      if (q.get("vdoroom")) { v.set("room", q.get("vdoroom")); v.set("solo", ""); }
+      for (const k of ["cleanoutput", "cover", "transparent"]) v.set(k, "");
+      v.set("scale", "100"); if (q.get("vdomute") === "1") v.set("noaudio", "");
+      const f = document.createElement("iframe");
+      f.src = "https://vdo.ninja/?" + v.toString().replace(/=(&|$)/g, "$1"); f.allow = "autoplay; fullscreen"; f.setAttribute("allowtransparency", "true");
+      document.getElementById("cam").appendChild(f); document.body.classList.add("vdo");
+    }
+    // IST clock
+    const tF = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false });
+    const dF = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", weekday: "short", day: "2-digit", month: "short" });
+    const ct = document.getElementById("clktime"), cd = document.getElementById("clkday");
+    const tickClock = () => { const n = new Date(); ct.textContent = tF.format(n); cd.textContent = dF.format(n).replace(",", "").toUpperCase(); setTimeout(tickClock, 1000 - (Date.now() % 1000) + 5); };
+    tickClock();
+    for (const src of ["slides.js", "handles.js", "price.js", "newslist.js"]) { const e = document.createElement("script"); e.src = src; document.body.appendChild(e); }
+  })();
+</script>
+</body>
+</html>
