@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T23:51:38.206Z",
+ "updated": "2026-11-30T23:59:39.943Z",
  "items": [
+  {
+   "id": "3e7292706154",
+   "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-30T23:54:05.000Z",
+   "coins": []
+  },
   {
    "id": "4d3728789304",
    "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
@@ -348,16 +356,6 @@
    "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
    "published": "2026-11-30T15:53:47.000Z",
    "coins": []
-  },
-  {
-   "id": "334b16db85c5",
-   "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
-   "published": "2026-11-30T15:50:02.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
