@@ -165,7 +165,7 @@
     const ct = document.getElementById("clktime"), cd = document.getElementById("clkday");
     const tickClock = () => { const n = new Date(); ct.textContent = tF.format(n); cd.textContent = dF.format(n).replace(",", "").toUpperCase(); setTimeout(tickClock, 1000 - (Date.now() % 1000) + 5); };
     tickClock();
-    for (const src of ["slim.js", "slides.js", "handles.js", "price.js", "newslist.js"]) { const e = document.createElement("script"); e.src = src; document.body.appendChild(e); }
+    for (const src of ["slim.js", "labels.js", "slides.js", "handles.js", "price.js", "newslist.js"]) { const e = document.createElement("script"); e.src = src; document.body.appendChild(e); }
   })();
 </script>
 </body>
