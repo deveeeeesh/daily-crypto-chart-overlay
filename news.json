@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T23:41:36.168Z",
+ "updated": "2026-11-30T23:51:38.206Z",
  "items": [
+  {
+   "id": "4d3728789304",
+   "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+   "published": "2026-11-30T23:50:40.000Z",
+   "coins": []
+  },
   {
    "id": "f461c7f88d7b",
    "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
@@ -349,16 +357,6 @@
    "published": "2026-11-30T15:50:02.000Z",
    "coins": [
     "SOL"
-   ]
-  },
-  {
-   "id": "b23e01c135cf",
-   "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
-   "published": "2026-11-30T15:30:49.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
