@@ -1,0 +1,30 @@
+name: Update crypto news
+
+# One run fetches every 10 min for ~5 h 45 min (GitHub's own */10 cron is often hours late).
+# The hourly schedule starts a new run whenever none is going; concurrency keeps it to one at a time.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch all-crypto headlines every 10 min
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/fetch-news.mjs --loop
