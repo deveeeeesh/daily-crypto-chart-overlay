@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T20:39:01.521Z",
+ "updated": "2026-11-30T20:53:04.108Z",
  "items": [
+  {
+   "id": "387862358a32",
+   "title": "AI adoption in US health care is lagging where it could ease the administrative burden",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden/",
+   "published": "2026-11-30T20:50:16.000Z",
+   "coins": []
+  },
   {
    "id": "e3c71fcf3fec",
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
@@ -361,16 +369,6 @@
    "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
    "published": "2026-11-30T13:05:45.000Z",
    "coins": []
-  },
-  {
-   "id": "ffe46cbb944f",
-   "title": "Will Flare’s FXRP update change how holders get their XRP back?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/will-flares-fxrp-update-change-how-holders-get-their-xrp-back/",
-   "published": "2026-11-30T13:00:29.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
