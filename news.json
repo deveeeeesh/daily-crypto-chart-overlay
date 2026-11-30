@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T18:54:18.469Z",
+ "updated": "2026-11-30T19:14:20.889Z",
  "items": [
+  {
+   "id": "450cf067c434",
+   "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+   "published": "2026-11-30T19:09:31.000Z",
+   "coins": []
+  },
   {
    "id": "d27e4593db87",
    "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
@@ -360,14 +368,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "c6dfd741b4e1",
-   "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-   "published": "2026-11-30T11:34:13.000Z",
-   "coins": []
   }
  ]
 }
