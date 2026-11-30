@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-30T18:32:54.302Z",
+ "updated": "2026-11-30T18:54:18.469Z",
  "items": [
+  {
+   "id": "d27e4593db87",
+   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+   "published": "2026-11-30T18:48:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "8e290ffcb3b0",
    "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
@@ -358,16 +368,6 @@
    "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
    "published": "2026-11-30T11:34:13.000Z",
    "coins": []
-  },
-  {
-   "id": "105a670246e7",
-   "title": "Bitcoin on course to close worst month since June 2022",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-   "published": "2026-11-30T11:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
