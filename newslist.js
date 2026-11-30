@@ -6,7 +6,7 @@
 (() => {
   "use strict";
   const q = new URLSearchParams(location.search);
-  const SHOW = 5, POOL = 20, POLL_MS = 60000, NEW_MIN = 30, BRK_MS = 4500, MOVE_MS = 900;
+  const SHOW = document.body.classList.contains("chat") ? 3 : 5, POOL = 20, POLL_MS = 60000, NEW_MIN = 30, BRK_MS = 4500, MOVE_MS = 900;
   const HOLD_MS = Math.max(4, Number(q.get("newshold")) || 9) * 1000;
   const SOURCES = location.hostname.endsWith("github.io")
     ? ["https://raw.githubusercontent.com/deveeeeesh/daily-crypto-chart-overlay/news/news.json",
