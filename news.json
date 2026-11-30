@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:30:48.001Z",
+ "updated": "2026-11-30T19:32:49.324Z",
  "items": [
   {
    "id": "5aaeccbd561f",
@@ -7,6 +7,16 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
    "published": "2026-11-30T19:30:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0976895860cb",
+   "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-critical-test/",
+   "published": "2026-11-30T19:30:04.000Z",
    "coins": [
     "BTC"
    ]
@@ -360,14 +370,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "467300bb3ac0",
-   "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T12:02:54.000Z",
-   "coins": []
   }
  ]
 }
