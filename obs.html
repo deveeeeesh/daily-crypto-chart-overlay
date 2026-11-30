@@ -133,6 +133,7 @@
 <div class="coin" id="BTC"><div class="ico">₿</div><div class="t"><div class="nm">BTC<i></i><span>LIVE</span><span class="chg pos">—</span></div><div class="pw"><div class="price">—</div></div><div class="st">UPDATING…</div></div></div>
 <div class="coin" id="ETH"><div class="ico">Ξ</div><div class="t"><div class="nm">ETH<i></i><span>LIVE</span><span class="chg pos">—</span></div><div class="pw"><div class="price">—</div></div><div class="st">UPDATING…</div></div></div>
 <div id="news"><div class="hd"><i></i>LATEST CRYPTO NEWS</div><div class="items"></div></div>
+<div id="chat"></div>
 
 
 <div id="clk"><span class="dot"></span><div class="col"><span class="l1">LIVE 24/7 · <span id="clkday"></span></span><span class="l2"><span id="clktime">--:--:--</span><small>IST</small></span></div></div>
@@ -142,6 +143,7 @@
   (() => {
     const q = new URLSearchParams(location.search);
     if (q.get("preview")) document.body.classList.add("preview");
+    if (q.get("ssn") || q.get("chatdemo")) document.body.classList.add("chat"); // live chat card (chat.js) under the news
     // faint candle texture in the background (static)
     let s = 3, p = 520, o = ""; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
     for (let x = 10; x < 1920; x += 32) { const a = p, c = p + (r() - .5) * 70;
@@ -165,7 +167,7 @@
     const ct = document.getElementById("clktime"), cd = document.getElementById("clkday");
     const tickClock = () => { const n = new Date(); ct.textContent = tF.format(n); cd.textContent = dF.format(n).replace(",", "").toUpperCase(); setTimeout(tickClock, 1000 - (Date.now() % 1000) + 5); };
     tickClock();
-    for (const src of ["slim.js", "labels.js", "slides.js", "handles.js", "price.js", "newslist.js"]) { const e = document.createElement("script"); e.src = src; document.body.appendChild(e); }
+    for (const src of ["slim.js", "labels.js", "slides.js", "handles.js", "price.js", "newslist.js", "chat.js"]) { const e = document.createElement("script"); e.src = src; e.async = false; document.body.appendChild(e); } // run in this order
   })();
 </script>
 </body>
