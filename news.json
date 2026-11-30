@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T22:11:16.790Z",
+ "updated": "2026-11-30T22:21:18.941Z",
  "items": [
+  {
+   "id": "6b1c47d90fb5",
+   "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+   "published": "2026-11-30T22:19:34.000Z",
+   "coins": []
+  },
   {
    "id": "831d296fc357",
    "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
@@ -356,16 +364,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
    "published": "2026-11-30T13:37:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5ae3ae093cd3",
-   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T13:21:58.000Z",
    "coins": [
     "BTC"
    ]
