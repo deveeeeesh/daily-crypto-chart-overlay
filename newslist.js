@@ -1,9 +1,9 @@
-// LATEST CRYPTO NEWS card: the 3 newest headlines about ANY coin, refreshed every 2 min; a headline that is new
+// LATEST CRYPTO NEWS card: the 4 newest headlines about ANY coin, refreshed every 2 min; a headline that is new
 // since the last check flashes. news.json is written by this repo's own workflow (scripts/fetch-news.mjs).
 (() => {
   "use strict";
   const q = new URLSearchParams(location.search);
-  const N = 3, POLL_MS = 120000, NEW_MIN = 30;
+  const N = 4, POLL_MS = 120000, NEW_MIN = 30;
   const SOURCES = location.hostname.endsWith("github.io")
     ? ["https://raw.githubusercontent.com/deveeeeesh/daily-crypto-chart-overlay/main/news.json", "news.json"]
     : ["news.json"];
@@ -45,7 +45,8 @@
     const t = (m) => new Date(Date.now() - m * 60000).toISOString();
     ingest([{ id: "a", title: "Bitcoin ETF inflows top $1B for the third straight day", source: "Cointelegraph", published: t(12) },
             { id: "b", title: "ETH gas falls to 2024 lows as L2 activity jumps", source: "The Block", published: t(48) },
-            { id: "c", title: "Asian markets open higher as BTC holds above $97K", source: "Decrypt", published: t(70) }]);
+            { id: "c", title: "Asian markets open higher as BTC holds above $97K", source: "Decrypt", published: t(70) },
+            { id: "d", title: "Solana ETF filings pile up as SOL volume hits a three-month high", source: "CoinDesk", published: t(95), coins: ["SOL"] }]);
     return;
   }
   document.fonts.ready.then(() => { render(); poll(); setInterval(poll, POLL_MS); setInterval(() => render(), 60000); });
