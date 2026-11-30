@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:32:49.324Z",
+ "updated": "2026-11-30T19:34:50.841Z",
  "items": [
   {
    "id": "5aaeccbd561f",
@@ -19,6 +19,16 @@
    "published": "2026-11-30T19:30:04.000Z",
    "coins": [
     "BTC"
+   ]
+  },
+  {
+   "id": "29079901f0d0",
+   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-30T19:26:45.000Z",
+   "coins": [
+    "XRP"
    ]
   },
   {
@@ -357,16 +367,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
    "published": "2026-11-30T12:37:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "df50f5c4cad9",
-   "title": "Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-   "published": "2026-11-30T12:10:44.000Z",
    "coins": [
     "BTC"
    ]
