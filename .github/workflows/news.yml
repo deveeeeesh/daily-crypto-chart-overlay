@@ -1,7 +1,8 @@
 name: Update crypto news
 
-# One run fetches every 10 min for ~5 h 45 min (GitHub's own */10 cron is often hours late).
-# The hourly schedule starts a new run whenever none is going; concurrency keeps it to one at a time.
+# One run fetches every 2 min for ~5 h 45 min (GitHub's own cron is often hours late) and pushes news.json to the
+# "news" branch, so these frequent updates don't rebuild GitHub Pages. The hourly schedule starts the next run;
+# concurrency keeps it to one at a time.
 on:
   schedule:
     - cron: "7 * * * *"
@@ -20,11 +21,27 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Fetch all-crypto headlines every 10 min
+      - name: Prepare the news branch worktree
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          node scripts/fetch-news.mjs --loop
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin news >/dev/null; then
+            git fetch -q origin news
+            git worktree add -B news ../newsbranch origin/news
+          else
+            git worktree add --orphan -b news ../newsbranch
+            cp news.json ../newsbranch/news.json
+            git -C ../newsbranch add news.json
+            git -C ../newsbranch commit -q -m "news: start news branch"
+            git -C ../newsbranch push -q origin HEAD:news
+          fi
+      - name: Fetch all-crypto headlines every 2 min
+        env:
+          NEWS_DIR: ../newsbranch
+          EVERY_S: "120"
+        run: node scripts/fetch-news.mjs --loop
