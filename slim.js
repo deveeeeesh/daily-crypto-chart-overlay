@@ -22,8 +22,12 @@
   const g = 14;
   put(document.getElementById("BTC"), [L.rx, cy, L.rw, L.coinH]);
   put(document.getElementById("ETH"), [L.rx, cy + L.coinH + 12, L.rw, L.coinH]);
-  const ny = cy + 2 * L.coinH + 24;
-  put(document.getElementById("news"), [L.rx, ny, L.rw, cam[1] - g - ny]);
+  const ny = cy + 2 * L.coinH + 24, room = cam[1] - g - ny;
+  if (document.body.classList.contains("chat")) { // news (3 headlines) on top, live chat card under it
+    const nh = Math.round(room * 0.6);
+    put(document.getElementById("news"), [L.rx, ny, L.rw, nh]);
+    put(document.getElementById("chat"), [L.rx, ny + nh + 12, L.rw, room - nh - 12]);
+  } else put(document.getElementById("news"), [L.rx, ny, L.rw, room]);
   // background with the two holes (relative to #mid, which starts at y 92)
   const mid = document.getElementById("mid"); mid.style.height = (1024 - 92) + "px";
   const rr = (x, y, w, h, r = 18) => { y -= 92; return `M${x + r} ${y}H${x + w - r}Q${x + w} ${y} ${x + w} ${y + r}V${y + h - r}Q${x + w} ${y + h} ${x + w - r} ${y + h}H${x + r}Q${x} ${y + h} ${x} ${y + h - r}V${y + r}Q${x} ${y} ${x + r} ${y}Z`; };
