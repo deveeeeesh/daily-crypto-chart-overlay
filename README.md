@@ -19,6 +19,7 @@ The page has transparent holes at those two boxes, so the sources underneath sho
 - Latest 4 crypto headlines (all coins, with coin tags): `newslist.js` reads this repo's `news.json`, which
   `.github/workflows/news.yml` refreshes every 10 min from Cointelegraph, CoinDesk, Decrypt, The Block and CryptoSlate
   (one run loops for ~5 h 45 min; an hourly schedule starts the next one)
+- Chart labels (`labels.js`): faint "₿ BITCOIN" on the top TradingView pane and "Ξ ETHEREUM" on the bottom pane, left side, no fill. `&labels=0` off · `&split=Y` where the ETH pane starts (default 562 for the 1600×900 chart) · `&lblop=0.42` opacity
 - IST clock, CRYPTO LIVE messages (`slides.js`), YouTube / Twitch / Kick chip (`handles.js`)
 
 ## URL options
