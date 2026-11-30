@@ -1,12 +1,19 @@
 // Fetches the latest ALL-crypto headlines (every coin, not only BTC/ETH) from public RSS feeds into news.json.
 // Run by .github/workflows/news.yml. No dependencies, Node 18+. Only headline, source, link, time and coin tags are kept.
-//   node scripts/fetch-news.mjs          one fetch
-//   node scripts/fetch-news.mjs --loop   fetch, commit + push when it changed, wait 10 min, repeat (~5 h 45 min)
+//   node scripts/fetch-news.mjs          one fetch into ./news.json
+//   NEWS_DIR=dir node scripts/fetch-news.mjs --loop
+//        fetch into dir/news.json, commit + push from dir (a git worktree of the "news" branch) when it changed,
+//        wait EVERY_S seconds (default 120), repeat for ~5 h 45 min. Keeping news on its own branch means the
+//        frequent updates don't rebuild GitHub Pages; the overlay reads it from raw.githubusercontent.com.
 import { readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { execSync } from "node:child_process";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
-const OUT = new URL("../news.json", import.meta.url);
+const DIR = process.env.NEWS_DIR ? resolve(process.env.NEWS_DIR) : null;
+const OUT = DIR ? pathToFileURL(resolve(DIR, "news.json")) : new URL("../news.json", import.meta.url);
+const EVERY_S = Math.max(60, Number(process.env.EVERY_S) || 120);
 const FEEDS = [
   { source: "Cointelegraph", url: "https://cointelegraph.com/rss" },
   { source: "CoinDesk", url: "https://www.coindesk.com/arc/outboundfeeds/rss/" },
@@ -78,16 +85,16 @@ async function once() {
 if (!process.argv.includes("--loop")) {
   await once();
 } else {
-  // GitHub's */10 cron is often hours late, so one run keeps fetching every 10 min for ~5 h 45 min
-  const sh = (c) => execSync(c, { stdio: "inherit" });
+  // GitHub's own cron is often hours late, so one run keeps fetching every EVERY_S seconds for ~5 h 45 min
+  const sh = (c) => execSync(c, { stdio: "inherit", cwd: DIR || undefined });
   const end = Date.now() + (345 * 60 * 1000);
   while (Date.now() < end) {
     try {
       if (await once()) {
         sh('git add news.json && git commit -q -m "news: update headlines"');
-        sh("git pull -q --rebase --autostash && git push -q");
+        sh("git push -q origin HEAD:news");
       }
     } catch (e) { console.log("round failed: " + e.message); }
-    await new Promise((r) => setTimeout(r, 10 * 60 * 1000));
+    await new Promise((r) => setTimeout(r, EVERY_S * 1000));
   }
 }
