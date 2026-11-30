@@ -7,8 +7,8 @@ and shows BTC/ETH as compact cards.
 
 | Source (bottom to top) | Position (x, y) | Size |
 |---|---|---|
-| Display Capture / Window Capture (chart) | 24, 100 | 1552 × 873 |
-| Webcam (crop to 4:3) | 1600, 751 | 296 × 222 |
+| Display Capture / Window Capture (chart) | 24, 100 | 1600 × 900 |
+| Webcam (crop to 4:3) | 1648, 814 | 248 × 186 |
 | Browser Source `obs.html` (1920×1080, FPS 30) | 0, 0 | 1920 × 1080 |
 
 The page has transparent holes at those two boxes, so the sources underneath show through.
@@ -23,5 +23,5 @@ The page has transparent holes at those two boxes, so the sources underneath sho
 
 ## URL options
 
-`?preview=1` gray labelled holes · `?demo=1` sample numbers, no network · `?hold=8` handle chip seconds ·
+`?slim=0` earlier layout (chart 1552×873 at 24,100 · webcam 296×222 at 1600,751 · 84 px bar) · `?slim=b` chart 1576×886 + webcam 272×204 at 1624,782 · `?preview=1` gray labelled holes · `?demo=1` sample numbers, no network · `?hold=8` handle chip seconds ·
 `?vdo=ID&vdopw=PW&vdoroom=ROOM` VDO.Ninja face cam in the webcam slot (keep these only in the OBS URL, never commit them)
