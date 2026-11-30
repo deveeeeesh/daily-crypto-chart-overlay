@@ -7,8 +7,8 @@ and shows BTC/ETH as compact cards.
 
 | Source (bottom to top) | Position (x, y) | Size |
 |---|---|---|
-| Display Capture / Window Capture (chart) | 24, 100 | 1504 × 846 |
-| Webcam (crop to 4:3) | 1552, 688 | 344 × 258 |
+| Display Capture / Window Capture (chart) | 24, 100 | 1552 × 873 |
+| Webcam (crop to 4:3) | 1600, 751 | 296 × 222 |
 | Browser Source `obs.html` (1920×1080, FPS 30) | 0, 0 | 1920 × 1080 |
 
 The page has transparent holes at those two boxes, so the sources underneath show through.
@@ -16,7 +16,7 @@ The page has transparent holes at those two boxes, so the sources underneath sho
 ## What is live
 
 - BTC / ETH price and 24h change: `price.js` (Binance → Coinbase → CoinGecko, same as the live overlay)
-- Latest 3 crypto headlines (all coins, with coin tags): `newslist.js` reads this repo's `news.json`, which
+- Latest 4 crypto headlines (all coins, with coin tags): `newslist.js` reads this repo's `news.json`, which
   `.github/workflows/news.yml` refreshes every 10 min from Cointelegraph, CoinDesk, Decrypt, The Block and CryptoSlate
   (one run loops for ~5 h 45 min; an hourly schedule starts the next one)
 - IST clock, CRYPTO LIVE messages (`slides.js`), YouTube / Twitch / Kick chip (`handles.js`)
