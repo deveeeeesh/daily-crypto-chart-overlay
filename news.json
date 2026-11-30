@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T22:45:23.403Z",
+ "updated": "2026-11-30T22:47:24.786Z",
  "items": [
+  {
+   "id": "ac7d810b4ba2",
+   "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+   "published": "2026-11-30T22:46:03.000Z",
+   "coins": []
+  },
   {
    "id": "efc410321149",
    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
@@ -359,14 +367,6 @@
     "BTC",
     "ETH"
    ]
-  },
-  {
-   "id": "d3495694b431",
-   "title": "Spain could freeze crypto accounts for up to five business days",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/spain-could-freeze-crypto-accounts-for-up-to-five-business-days/",
-   "published": "2026-11-30T14:00:53.000Z",
-   "coins": []
   }
  ]
 }
