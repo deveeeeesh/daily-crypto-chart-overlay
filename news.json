@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T22:47:24.786Z",
+ "updated": "2026-11-30T22:59:27.038Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-30T22:54:35.000Z",
+   "coins": []
+  },
   {
    "id": "ac7d810b4ba2",
    "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
@@ -354,17 +362,6 @@
    "link": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
    "published": "2026-11-30T14:47:51.000Z",
    "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "48a7c6233014",
-   "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-   "published": "2026-11-30T14:18:05.000Z",
-   "coins": [
-    "BTC",
     "ETH"
    ]
   }
