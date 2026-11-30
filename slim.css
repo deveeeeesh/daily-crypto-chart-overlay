@@ -1,0 +1,19 @@
+/* Slim CRYPTO LIVE bar (56 px instead of 84) so the chart can grow. Loaded by slim.js (default; ?slim=0 turns it off) */
+#botbar { display: none; }
+#slimbar { position: absolute; left: 0; top: 1024px; width: 1920px; height: 56px; background: linear-gradient(180deg, #15130d, #0A0B0D); border-top: 2px solid var(--gold); }
+#slimbar .lab { position: absolute; left: 0; top: 0; bottom: 0; width: 176px; display: flex; align-items: center; gap: 9px; padding-left: 18px;
+                background: linear-gradient(145deg, #F5B731, #C8901A); clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);
+                font: 400 23px Anton, sans-serif; letter-spacing: 1px; color: #0A0B0D; }
+#slimbar .lab i { width: 18px; height: 18px; border-radius: 50%; background: #0A0B0D; display: flex; align-items: center; justify-content: center; }
+#slimbar .lab i::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #EF4444; animation: blink 1s ease-in-out infinite; }
+#tick { left: 176px !important; top: 1026px !important; height: 54px !important; }
+#tick .sl { height: 54px !important; gap: 12px !important; }
+#tick .sl svg { width: 24px; height: 24px; }
+#tick .tx { font-size: 27px !important; }
+#tick .fl { background: linear-gradient(90deg, #13120c, transparent) !important; }
+#tick { width: 1440px !important; }
+#hsep { top: 1032px !important; height: 40px !important; left: 1624px !important; }
+#hnd { top: 1030px !important; height: 44px !important; width: 270px !important; left: 1636px !important; border-radius: 11px !important; padding: 0 12px 0 9px !important; gap: 9px !important; }
+#hnd .ic svg { width: 26px; height: 26px; }
+#hnd .l { font-size: 8.5px !important; letter-spacing: 2px !important; }
+#hnd .n { font-size: 17px !important; margin-top: 3px !important; }
