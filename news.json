@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T14:19:48.659Z",
+ "updated": "2026-12-01T14:31:51.359Z",
  "items": [
+  {
+   "id": "727037875207",
+   "title": "Bitcoin falls back below $61,000 after a morning rebound",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+   "published": "2026-12-01T14:30:12.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "846b272beaea",
    "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
@@ -355,14 +365,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach/",
    "published": "2026-12-01T07:30:46.000Z",
-   "coins": []
-  },
-  {
-   "id": "99a0663ca31b",
-   "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-   "published": "2026-12-01T06:53:44.000Z",
    "coins": []
   }
  ]
