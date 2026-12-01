@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T13:01:23.424Z",
+ "updated": "2026-12-01T13:05:25.246Z",
  "items": [
+  {
+   "id": "1998dd024f1b",
+   "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+   "published": "2026-12-01T13:05:02.000Z",
+   "coins": []
+  },
   {
    "id": "94319861b239",
    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
@@ -358,16 +366,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
    "published": "2026-12-01T04:24:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7ebf131bae31",
-   "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance/",
-   "published": "2026-12-01T03:30:46.000Z",
    "coins": [
     "BTC"
    ]
