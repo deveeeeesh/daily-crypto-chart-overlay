@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T13:05:25.246Z",
+ "updated": "2026-12-01T13:15:27.901Z",
  "items": [
+  {
+   "id": "c9b05a03cf11",
+   "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
+   "published": "2026-12-01T13:14:14.000Z",
+   "coins": []
+  },
   {
    "id": "1998dd024f1b",
    "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
@@ -358,16 +366,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ]
-  },
-  {
-   "id": "ae228de16d4e",
-   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-   "published": "2026-12-01T04:24:06.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
