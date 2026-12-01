@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T13:19:30.106Z",
+ "updated": "2026-12-01T13:23:31.792Z",
  "items": [
+  {
+   "id": "2b6bc0bb45fd",
+   "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+   "published": "2026-12-01T13:21:13.000Z",
+   "coins": []
+  },
   {
    "id": "c9b05a03cf11",
    "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
@@ -354,16 +362,6 @@
    "link": "https://cryptoslate.com/ai-is-helping-workers-do-more-but-fixing-its-mistakes-is-eating-into-productivity-gains/",
    "published": "2026-12-01T04:50:54.000Z",
    "coins": []
-  },
-  {
-   "id": "3c6dbfe63b19",
-   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T04:30:35.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
