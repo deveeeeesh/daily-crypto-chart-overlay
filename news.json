@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T09:59:41.786Z",
+ "updated": "2026-12-01T10:22:05.817Z",
  "items": [
+  {
+   "id": "361ab734ea8e",
+   "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
+   "published": "2026-12-01T10:20:21.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "e9411e7ebe39",
    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -342,14 +352,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-11-30T21:08:37.000Z",
-   "coins": []
-  },
-  {
-   "id": "387862358a32",
-   "title": "AI adoption in US health care is lagging where it could ease the administrative burden",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden/",
-   "published": "2026-11-30T20:50:16.000Z",
    "coins": []
   }
  ]
