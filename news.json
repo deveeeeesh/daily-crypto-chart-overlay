@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T12:35:14.352Z",
+ "updated": "2026-12-01T12:53:17.988Z",
  "items": [
+  {
+   "id": "e307356e1122",
+   "title": "Live updates: Bitcoin bounces after disastrous November",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+   "published": "2026-12-01T12:51:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4b5cc8db73d8",
+   "title": "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/binance-eyes-a-comeback-in-the-philippines-with-a-29-7-billion-stablecoin-opportunity/",
+   "published": "2026-12-01T12:50:40.000Z",
+   "coins": []
+  },
   {
    "id": "24648a7293b6",
    "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
@@ -348,22 +366,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-01T00:37:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "86dd6e6e26dd",
-   "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T23:54:05.000Z",
-   "coins": []
-  },
-  {
-   "id": "3e7292706154",
-   "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T23:54:05.000Z",
    "coins": []
   }
  ]
