@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-01T00:51:47.262Z",
+ "updated": "2026-12-01T08:56:50.428Z",
  "items": [
+  {
+   "id": "032515ce4213",
+   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T08:25:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "460e5891b139",
+   "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50000/",
+   "published": "2026-12-01T08:20:14.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5db6d03964e6",
+   "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach/",
+   "published": "2026-12-01T07:30:46.000Z",
+   "coins": []
+  },
+  {
+   "id": "99a0663ca31b",
+   "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+   "published": "2026-12-01T06:53:44.000Z",
+   "coins": []
+  },
+  {
+   "id": "4c013e36ef52",
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "published": "2026-12-01T06:35:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "45b9e4bbd62f",
+   "title": "House Democrats seek broader prediction market ban for top officials",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+   "published": "2026-12-01T06:21:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "520cfeaa9b11",
+   "title": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity/",
+   "published": "2026-12-01T06:20:07.000Z",
+   "coins": []
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T06:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "eac68e826746",
+   "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+   "published": "2026-12-01T05:41:39.000Z",
+   "coins": []
+  },
+  {
+   "id": "c0f381acdee2",
+   "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+   "published": "2026-12-01T05:08:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "6da1af7c275c",
+   "title": "AI is helping workers do more but fixing its mistakes is eating into productivity gains",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-is-helping-workers-do-more-but-fixing-its-mistakes-is-eating-into-productivity-gains/",
+   "published": "2026-12-01T04:50:54.000Z",
+   "coins": []
+  },
+  {
+   "id": "3c6dbfe63b19",
+   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T04:30:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9662c5838caf",
+   "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+   "published": "2026-12-01T04:30:00.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "ae228de16d4e",
+   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+   "published": "2026-12-01T04:24:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7ebf131bae31",
+   "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance/",
+   "published": "2026-12-01T03:30:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "734597f6a517",
+   "title": "Anthropic’s Claude beat expert-written code on 86 of 100 scientific research problems",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/anthropics-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems/",
+   "published": "2026-12-01T02:10:07.000Z",
+   "coins": []
+  },
   {
    "id": "dc435741310f",
    "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
@@ -17,6 +162,14 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-01T00:37:27.000Z",
+   "coins": []
+  },
+  {
+   "id": "86dd6e6e26dd",
+   "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-30T23:54:05.000Z",
    "coins": []
   },
   {
@@ -67,14 +220,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
    "published": "2026-11-30T23:14:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T22:54:35.000Z",
    "coins": []
   },
   {
@@ -211,153 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "29079901f0d0",
-   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T19:26:45.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "450cf067c434",
-   "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
-   "published": "2026-11-30T19:09:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "d27e4593db87",
-   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-   "published": "2026-11-30T18:48:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8e290ffcb3b0",
-   "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market/",
-   "published": "2026-11-30T18:30:04.000Z",
-   "coins": [
-    "USDT"
-   ]
-  },
-  {
-   "id": "bc6bc5776a87",
-   "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
-   "published": "2026-11-30T18:03:17.000Z",
-   "coins": []
-  },
-  {
-   "id": "5093a01484b6",
-   "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-   "published": "2026-11-30T17:46:02.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "474911a6be66",
-   "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
-   "published": "2026-11-30T17:30:19.000Z",
-   "coins": [
-    "BTC",
-    "USDT"
-   ]
-  },
-  {
-   "id": "4648f7cb17d4",
-   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T17:12:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3b781d7849d4",
-   "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
-   "published": "2026-11-30T17:11:58.000Z",
-   "coins": []
-  },
-  {
-   "id": "b77aae063d48",
-   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
-   "published": "2026-11-30T17:02:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "108acd1a2586",
-   "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
-   "published": "2026-11-30T16:50:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "31f41717059c",
-   "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
-   "published": "2026-11-30T16:47:12.000Z",
-   "coins": []
-  },
-  {
-   "id": "f76befd2b709",
-   "title": "Anthropic’s impending cryptanalysis discovery threatens Bitcoin’s quantum-proof future – reports",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-quantum-proof-future-could-be-challenged-within-hours-by-a-new-anthropic-discovery/",
-   "published": "2026-11-30T16:40:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2886746be34f",
-   "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
-   "published": "2026-11-30T16:36:27.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "657369b02ef9",
-   "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
-   "published": "2026-11-30T16:30:24.000Z",
-   "coins": []
-  },
-  {
-   "id": "b5fdb8a3f5f0",
-   "title": "Donald Trump-backed USD1’s recovery masks a $105 million liquidity crisis on Dolomite",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
-   "published": "2026-11-30T16:10:26.000Z",
-   "coins": []
   }
  ]
 }
