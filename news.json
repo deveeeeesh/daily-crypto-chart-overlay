@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T12:08:59.678Z",
+ "updated": "2026-12-01T12:13:01.608Z",
  "items": [
+  {
+   "id": "a3e0a741ee1e",
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "published": "2026-12-01T12:11:49.000Z",
+   "coins": []
+  },
   {
    "id": "04c724100a88",
    "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
@@ -350,14 +358,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
    "published": "2026-11-30T23:14:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "ac7d810b4ba2",
-   "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-   "published": "2026-11-30T22:46:03.000Z",
    "coins": []
   }
  ]
