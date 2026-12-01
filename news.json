@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T11:52:56.316Z",
+ "updated": "2026-12-01T12:08:59.678Z",
  "items": [
+  {
+   "id": "04c724100a88",
+   "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T11:51:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "571cfe94f9a3",
    "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
@@ -348,14 +358,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
    "published": "2026-11-30T22:46:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "efc410321149",
-   "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T22:42:35.000Z",
    "coins": []
   }
  ]
