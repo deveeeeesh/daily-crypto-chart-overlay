@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:53:17.988Z",
+ "updated": "2026-12-01T12:55:19.556Z",
  "items": [
   {
    "id": "e307356e1122",
@@ -18,6 +18,17 @@
    "link": "https://cryptoslate.com/binance-eyes-a-comeback-in-the-philippines-with-a-29-7-billion-stablecoin-opportunity/",
    "published": "2026-12-01T12:50:40.000Z",
    "coins": []
+  },
+  {
+   "id": "c17f85628dca",
+   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T12:47:02.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
   },
   {
    "id": "24648a7293b6",
@@ -359,14 +370,6 @@
    "coins": [
     "HYPE"
    ]
-  },
-  {
-   "id": "41c27dfb9b1d",
-   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T00:37:27.000Z",
-   "coins": []
   }
  ]
 }
