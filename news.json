@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30T23:59:39.943Z",
+ "updated": "2026-12-01T00:45:45.445Z",
  "items": [
+  {
+   "id": "41c27dfb9b1d",
+   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T00:37:27.000Z",
+   "coins": []
+  },
   {
    "id": "3e7292706154",
    "title": "Cosmos Hub validators halt blockchain to patch security flaw",
@@ -347,14 +355,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
    "published": "2026-11-30T16:07:17.000Z",
-   "coins": []
-  },
-  {
-   "id": "c29982b0f7f0",
-   "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-   "published": "2026-11-30T15:53:47.000Z",
    "coins": []
   }
  ]
