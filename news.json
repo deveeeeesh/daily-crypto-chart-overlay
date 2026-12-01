@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T12:57:21.647Z",
+ "updated": "2026-12-01T13:01:23.424Z",
  "items": [
+  {
+   "id": "94319861b239",
+   "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+   "published": "2026-12-01T13:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "35a2066454d7",
    "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
@@ -363,14 +371,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "734597f6a517",
-   "title": "Anthropic’s Claude beat expert-written code on 86 of 100 scientific research problems",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/anthropics-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems/",
-   "published": "2026-12-01T02:10:07.000Z",
-   "coins": []
   }
  ]
 }
