@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T13:59:40.674Z",
+ "updated": "2026-12-01T14:01:42.240Z",
  "items": [
+  {
+   "id": "f892e83732fe",
+   "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+   "published": "2026-12-01T14:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "df610e7b5ca2",
    "title": "ECB digital euro initiative draws interest from 130 institutions",
@@ -353,14 +363,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
    "published": "2026-12-01T06:21:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "520cfeaa9b11",
-   "title": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity/",
-   "published": "2026-12-01T06:20:07.000Z",
    "coins": []
   }
  ]
