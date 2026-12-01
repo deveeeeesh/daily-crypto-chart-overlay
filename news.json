@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T12:31:08.005Z",
+ "updated": "2026-12-01T12:35:14.352Z",
  "items": [
+  {
+   "id": "24648a7293b6",
+   "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+   "published": "2026-12-01T12:34:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "d262ee9c19be",
+   "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+   "published": "2026-12-01T12:33:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f8fd8d1b2a18",
    "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
@@ -346,22 +364,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-11-30T23:54:05.000Z",
-   "coins": []
-  },
-  {
-   "id": "4d3728789304",
-   "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
-   "published": "2026-11-30T23:50:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "f461c7f88d7b",
-   "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook/",
-   "published": "2026-11-30T23:40:40.000Z",
    "coins": []
   }
  ]
