@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T00:45:45.445Z",
+ "updated": "2026-12-01T00:51:47.262Z",
  "items": [
+  {
+   "id": "dc435741310f",
+   "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
+   "published": "2026-12-01T00:50:42.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
   {
    "id": "41c27dfb9b1d",
    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
@@ -347,14 +357,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
    "published": "2026-11-30T16:10:26.000Z",
-   "coins": []
-  },
-  {
-   "id": "7256dff931c6",
-   "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
-   "published": "2026-11-30T16:07:17.000Z",
    "coins": []
   }
  ]
