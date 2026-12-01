@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T13:39:35.517Z",
+ "updated": "2026-12-01T13:53:38.630Z",
  "items": [
+  {
+   "id": "d58aefd79247",
+   "title": "Anthropic will test a two-week wait before new AI helps build more powerful models",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/anthropic-will-test-a-two-week-wait-before-new-ai-helps-build-more-powerful-models/",
+   "published": "2026-12-01T13:50:45.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -354,16 +362,6 @@
    "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
    "published": "2026-12-01T05:41:39.000Z",
    "coins": []
-  },
-  {
-   "id": "c0f381acdee2",
-   "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-   "published": "2026-12-01T05:08:21.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
