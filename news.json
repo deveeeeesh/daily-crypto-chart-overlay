@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-01T12:55:19.556Z",
+ "updated": "2026-12-01T12:57:21.647Z",
  "items": [
+  {
+   "id": "35a2066454d7",
+   "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+   "published": "2026-12-01T12:55:42.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
   {
    "id": "e307356e1122",
    "title": "Live updates: Bitcoin bounces after disastrous November",
@@ -360,16 +371,6 @@
    "link": "https://cryptoslate.com/anthropics-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems/",
    "published": "2026-12-01T02:10:07.000Z",
    "coins": []
-  },
-  {
-   "id": "dc435741310f",
-   "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
-   "published": "2026-12-01T00:50:42.000Z",
-   "coins": [
-    "HYPE"
-   ]
   }
  ]
 }
