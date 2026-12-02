@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T12:02:05.441Z",
+ "updated": "2026-12-02T12:10:07.868Z",
  "items": [
+  {
+   "id": "b0a4d3033d90",
+   "title": "Russia's top stock exchange logs only 50 crypto trades on day one",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+   "published": "2026-12-02T12:09:21.000Z",
+   "coins": []
+  },
   {
    "id": "4a758e372945",
    "title": "Bitcoin futures offered a $24 premium per coin. Borrowing could cost $156",
@@ -347,16 +355,6 @@
    "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-01T22:13:01.000Z",
    "coins": []
-  },
-  {
-   "id": "843a89a364c5",
-   "title": "Binance uses Bitcoin itself to serve North Korean hackers with a $6.5 billion court order",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order/",
-   "published": "2026-12-01T21:50:10.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
