@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-02T08:15:16.907Z",
+ "updated": "2026-12-02T08:41:21.458Z",
  "items": [
+  {
+   "id": "d4c87b9449f6",
+   "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-12-hour-cosmos-outage-exposes-why-blockchain-recovery-does-not-guarantee-access-to-crypto-funds/",
+   "published": "2026-12-02T08:40:24.000Z",
+   "coins": []
+  },
+  {
+   "id": "3619ede51517",
+   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T08:32:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "896ba4fd7d85",
    "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
@@ -333,22 +351,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ecce278a3c9b",
-   "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
-   "published": "2026-12-01T18:06:51.000Z",
-   "coins": []
-  },
-  {
-   "id": "a3504dcd608f",
-   "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T17:19:37.000Z",
-   "coins": []
   }
  ]
 }
