@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-02T11:23:55.622Z",
+ "updated": "2026-12-02T11:48:00.097Z",
  "items": [
+  {
+   "id": "d05e50c60120",
+   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "published": "2026-12-02T11:45:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "acde14d754d7",
    "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
@@ -345,16 +355,6 @@
    "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
    "published": "2026-12-01T20:57:25.000Z",
    "coins": []
-  },
-  {
-   "id": "bafdc2b2c61a",
-   "title": "XRP ETFs lose their $600 million inflow streak as XRP suffers its worst November in history",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/xrp-etfs-lose-their-600-million-inflow-streak-as-xrp-suffers-its-worst-november-in-history/",
-   "published": "2026-12-01T20:50:56.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
