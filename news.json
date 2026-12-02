@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T07:05:02.997Z",
+ "updated": "2026-12-02T07:07:04.649Z",
  "items": [
+  {
+   "id": "f4b43995354a",
+   "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+   "published": "2026-12-02T07:05:40.000Z",
+   "coins": []
+  },
   {
    "id": "ae721dc333d9",
    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
@@ -342,14 +350,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
    "published": "2026-12-01T16:54:44.000Z",
-   "coins": []
-  },
-  {
-   "id": "a736f20bcb08",
-   "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-   "published": "2026-12-01T16:50:53.000Z",
    "coins": []
   }
  ]
