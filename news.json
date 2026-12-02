@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:37:43.256Z",
+ "updated": "2026-12-02T10:39:44.830Z",
  "items": [
   {
    "id": "ca592cd3b36c",
@@ -7,6 +7,14 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
    "published": "2026-12-02T10:37:26.000Z",
+   "coins": []
+  },
+  {
+   "id": "bfa67013ffd4",
+   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T10:32:23.000Z",
    "coins": []
   },
   {
@@ -342,14 +350,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-01T20:23:20.000Z",
-   "coins": []
-  },
-  {
-   "id": "e68f9359b8ef",
-   "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
-   "published": "2026-12-01T20:16:02.000Z",
    "coins": []
   }
  ]
