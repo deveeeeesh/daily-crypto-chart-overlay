@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T09:59:36.125Z",
+ "updated": "2026-12-02T10:21:39.810Z",
  "items": [
+  {
+   "id": "3deef936f304",
+   "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+   "published": "2026-12-02T10:21:18.000Z",
+   "coins": []
+  },
   {
    "id": "12c6de8b32e2",
    "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
@@ -342,14 +350,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
    "published": "2026-12-01T19:38:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "bf3afb7f4a57",
-   "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-   "published": "2026-12-01T19:36:03.000Z",
    "coins": []
   }
  ]
