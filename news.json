@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T08:51:24.301Z",
+ "updated": "2026-12-02T09:53:34.007Z",
  "items": [
+  {
+   "id": "db4dda7b66dd",
+   "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-on-wall-street/",
+   "published": "2026-12-02T09:50:21.000Z",
+   "coins": []
+  },
   {
    "id": "3f2f1bd24b26",
    "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
@@ -340,14 +348,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-security-scrutiny/",
    "published": "2026-12-01T19:30:11.000Z",
-   "coins": []
-  },
-  {
-   "id": "f764edabc10f",
-   "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T19:26:48.000Z",
    "coins": []
   }
  ]
