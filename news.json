@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T12:18:10.485Z",
+ "updated": "2026-12-02T12:20:12.141Z",
  "items": [
+  {
+   "id": "88d1ae99653f",
+   "title": "Dutch cop Dutch cop jailed for stealing crypto using police records",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T12:13:07.000Z",
+   "coins": []
+  },
   {
    "id": "1e232dbe9a23",
    "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
@@ -346,14 +354,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-01T22:25:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "fe41d0703052",
-   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-   "published": "2026-12-01T22:21:42.000Z",
    "coins": []
   }
  ]
