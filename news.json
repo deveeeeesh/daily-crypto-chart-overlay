@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T11:15:53.020Z",
+ "updated": "2026-12-02T11:23:55.622Z",
  "items": [
+  {
+   "id": "acde14d754d7",
+   "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+   "published": "2026-12-02T11:22:38.000Z",
+   "coins": []
+  },
   {
    "id": "f9b472676624",
    "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
@@ -347,14 +355,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "79ee612da390",
-   "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-   "published": "2026-12-01T20:36:03.000Z",
-   "coins": []
   }
  ]
 }
