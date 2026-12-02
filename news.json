@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-02T09:53:34.007Z",
+ "updated": "2026-12-02T09:59:36.125Z",
  "items": [
+  {
+   "id": "12c6de8b32e2",
+   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T09:51:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "db4dda7b66dd",
    "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
@@ -340,14 +350,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
    "published": "2026-12-01T19:36:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "588b0fa9cf44",
-   "title": "Nvidia moves to track its AI chips worldwide as Jensen Huang faces national security scrutiny",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-security-scrutiny/",
-   "published": "2026-12-01T19:30:11.000Z",
    "coins": []
   }
  ]
