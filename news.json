@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T12:10:07.868Z",
+ "updated": "2026-12-02T12:18:10.485Z",
  "items": [
+  {
+   "id": "1e232dbe9a23",
+   "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+   "published": "2026-12-02T12:09:21.000Z",
+   "coins": []
+  },
   {
    "id": "b0a4d3033d90",
    "title": "Russia's top stock exchange logs only 50 crypto trades on day one",
@@ -346,14 +354,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
    "published": "2026-12-01T22:21:42.000Z",
-   "coins": []
-  },
-  {
-   "id": "294e610a2ee3",
-   "title": "Binance admits delay in firing executive over suspicious transfers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T22:13:01.000Z",
    "coins": []
   }
  ]
