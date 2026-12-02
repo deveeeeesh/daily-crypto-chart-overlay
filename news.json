@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-02T06:48:59.779Z",
+ "updated": "2026-12-02T07:05:02.997Z",
  "items": [
+  {
+   "id": "ae721dc333d9",
+   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+   "published": "2026-12-02T07:03:17.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "27abcc432bbd",
    "title": "Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country",
@@ -340,14 +350,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
    "published": "2026-12-01T16:50:53.000Z",
-   "coins": []
-  },
-  {
-   "id": "878d48859bd3",
-   "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-   "published": "2026-12-01T16:45:47.000Z",
    "coins": []
   }
  ]
