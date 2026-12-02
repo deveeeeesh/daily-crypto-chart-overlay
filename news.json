@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-02T11:01:50.166Z",
+ "updated": "2026-12-02T11:15:53.020Z",
  "items": [
+  {
+   "id": "f9b472676624",
+   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T11:05:55.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "bf15abe63e02",
    "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
@@ -344,14 +354,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
    "published": "2026-12-01T20:36:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "799e625bbd2a",
-   "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-   "published": "2026-12-01T20:32:43.000Z",
    "coins": []
   }
  ]
