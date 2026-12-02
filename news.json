@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-02T10:55:48.074Z",
+ "updated": "2026-12-02T11:01:50.166Z",
  "items": [
+  {
+   "id": "bf15abe63e02",
+   "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/",
+   "published": "2026-12-02T11:00:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "6c0a3c1c2c7d",
    "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
@@ -342,14 +352,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
    "published": "2026-12-01T20:32:43.000Z",
-   "coins": []
-  },
-  {
-   "id": "26d8905838b9",
-   "title": "US job openings hit a 30-month high as hiring falls ahead of the Fed’s December decision",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/us-job-openings-hit-a-30-month-high-as-hiring-falls-ahead-of-the-feds-december-decision/",
-   "published": "2026-12-01T20:30:29.000Z",
    "coins": []
   }
  ]
