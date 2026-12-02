@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T11:48:00.097Z",
+ "updated": "2026-12-02T11:58:03.346Z",
  "items": [
+  {
+   "id": "49d8b8ee56f5",
+   "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+   "published": "2026-12-02T11:56:48.000Z",
+   "coins": []
+  },
   {
    "id": "d05e50c60120",
    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
@@ -346,14 +354,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
    "published": "2026-12-01T21:46:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "fec383974004",
-   "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-   "published": "2026-12-01T20:57:25.000Z",
    "coins": []
   }
  ]
