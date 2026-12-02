@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T10:21:39.810Z",
+ "updated": "2026-12-02T10:37:43.256Z",
  "items": [
+  {
+   "id": "ca592cd3b36c",
+   "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+   "published": "2026-12-02T10:37:26.000Z",
+   "coins": []
+  },
   {
    "id": "3deef936f304",
    "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
@@ -342,14 +350,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
    "published": "2026-12-01T20:16:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "3344f6babeb5",
-   "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-   "published": "2026-12-01T19:38:00.000Z",
    "coins": []
   }
  ]
