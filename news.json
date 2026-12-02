@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T07:15:06.913Z",
+ "updated": "2026-12-02T07:43:11.693Z",
  "items": [
+  {
+   "id": "b68dad389910",
+   "title": "A $24 million crypto fraud exposes a dangerous misunderstanding about FDIC insurance",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-24-million-crypto-fraud-exposes-a-dangerous-misunderstanding-about-fdic-insurance/",
+   "published": "2026-12-02T07:40:03.000Z",
+   "coins": []
+  },
   {
    "id": "a2e0e14acbe1",
    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
@@ -343,14 +351,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ee8c3cce5673",
-   "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
-   "published": "2026-12-01T17:00:54.000Z",
-   "coins": []
   }
  ]
 }
