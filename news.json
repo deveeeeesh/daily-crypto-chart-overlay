@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T10:39:01.217Z",
+ "updated": "2026-12-03T10:47:03.224Z",
  "items": [
+  {
+   "id": "0a8b0edcc23c",
+   "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+   "published": "2026-12-03T10:45:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "8741a9a4dbf4",
    "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
@@ -360,14 +370,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "47784104fd9c",
-   "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T21:33:40.000Z",
-   "coins": []
   }
  ]
 }
