@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:50:47.574Z",
+ "updated": "2026-12-03T09:54:49.172Z",
  "items": [
   {
    "id": "0bcc07919bed",
@@ -16,6 +16,16 @@
    "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T09:13:18.000Z",
    "coins": []
+  },
+  {
+   "id": "ba1b51330602",
+   "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+   "published": "2026-12-03T08:56:27.000Z",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "id": "f7549aa7a29a",
@@ -348,14 +358,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ae9f2034c313",
-   "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-   "published": "2026-12-02T19:48:01.000Z",
-   "coins": []
   }
  ]
 }
