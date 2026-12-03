@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T13:21:36.117Z",
+ "updated": "2026-12-03T13:45:39.359Z",
  "items": [
+  {
+   "id": "fe002e05f03c",
+   "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+   "published": "2026-12-03T13:45:02.000Z",
+   "coins": []
+  },
   {
    "id": "a4b7cd44d214",
    "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
@@ -365,16 +373,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
    "published": "2026-12-03T05:45:09.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "cc0d8ff912e8",
-   "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
-   "published": "2026-12-03T05:40:00.000Z",
    "coins": [
     "BTC"
    ]
