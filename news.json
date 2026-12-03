@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:22:43.332Z",
+ "updated": "2026-12-03T09:50:47.574Z",
  "items": [
   {
    "id": "0bcc07919bed",
@@ -55,6 +55,16 @@
    "published": "2026-12-03T07:30:13.000Z",
    "coins": [
     "ETH"
+   ]
+  },
+  {
+   "id": "1b60105f397c",
+   "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "published": "2026-12-03T07:28:07.000Z",
+   "coins": [
+    "BTC"
    ]
   },
   {
@@ -345,14 +355,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
    "published": "2026-12-02T19:48:01.000Z",
-   "coins": []
-  },
-  {
-   "id": "fe796b55cbec",
-   "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "published": "2026-12-02T19:41:58.000Z",
    "coins": []
   }
  ]
