@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-03T09:54:49.172Z",
+ "updated": "2026-12-03T09:56:50.677Z",
  "items": [
+  {
+   "id": "4d6fea2390b1",
+   "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "published": "2026-12-03T09:55:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "50f497c81d03",
+   "title": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/nsas-quantum-security-warning-exposes-a-problem-facing-both-banks-and-bitcoin/",
+   "published": "2026-12-03T09:50:29.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0bcc07919bed",
    "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
@@ -340,24 +360,6 @@
    "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-02T20:18:37.000Z",
    "coins": []
-  },
-  {
-   "id": "af2d9ac01a60",
-   "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-   "published": "2026-12-02T19:55:30.000Z",
-   "coins": []
-  },
-  {
-   "id": "66ee3d14b582",
-   "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T19:54:42.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
