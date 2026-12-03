@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T13:47:40.882Z",
+ "updated": "2026-12-03T13:51:42.468Z",
  "items": [
+  {
+   "id": "17df4b6ce21d",
+   "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T13:46:01.000Z",
+   "coins": []
+  },
   {
    "id": "fe002e05f03c",
    "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
@@ -368,14 +376,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "cc77b7a5730e",
-   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T05:46:06.000Z",
-   "coins": []
   }
  ]
 }
