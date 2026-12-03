@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T11:27:13.050Z",
+ "updated": "2026-12-03T11:31:14.795Z",
  "items": [
+  {
+   "id": "79c011aaffcd",
+   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+   "published": "2026-12-03T11:28:20.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "50ecdfa022c0",
    "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
@@ -361,14 +371,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-02T23:19:29.000Z",
-   "coins": []
-  },
-  {
-   "id": "83db592027a5",
-   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-   "published": "2026-12-02T22:46:05.000Z",
    "coins": []
   }
  ]
