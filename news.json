@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T11:03:05.866Z",
+ "updated": "2026-12-03T11:05:07.377Z",
  "items": [
+  {
+   "id": "b3e7cc867efd",
+   "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+   "published": "2026-12-03T11:03:30.000Z",
+   "coins": []
+  },
   {
    "id": "4960df331ad2",
    "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
@@ -362,14 +370,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "746b6821d43d",
-   "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T21:46:10.000Z",
-   "coins": []
   }
  ]
 }
