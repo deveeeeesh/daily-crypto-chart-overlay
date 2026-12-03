@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T11:49:17.648Z",
+ "updated": "2026-12-03T12:07:20.394Z",
  "items": [
+  {
+   "id": "122a2e948126",
+   "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T12:02:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b1d426e33487",
    "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
@@ -364,16 +374,6 @@
    "link": "https://cryptoslate.com/pennsylvania-county-tests-whether-predicting-homelessness-can-help-prevent-it/",
    "published": "2026-12-03T00:50:11.000Z",
    "coins": []
-  },
-  {
-   "id": "3b4537953240",
-   "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp/",
-   "published": "2026-12-02T23:40:34.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
