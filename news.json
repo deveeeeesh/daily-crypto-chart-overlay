@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T11:05:07.377Z",
+ "updated": "2026-12-03T11:13:09.335Z",
  "items": [
+  {
+   "id": "bbd41e205b47",
+   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+   "published": "2026-12-03T11:11:40.000Z",
+   "coins": []
+  },
   {
    "id": "b3e7cc867efd",
    "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
@@ -360,16 +368,6 @@
    "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
    "published": "2026-12-02T22:16:02.000Z",
    "coins": []
-  },
-  {
-   "id": "e8b274d7a9ad",
-   "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T22:04:48.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
