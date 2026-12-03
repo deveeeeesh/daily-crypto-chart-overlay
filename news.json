@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T09:56:50.677Z",
+ "updated": "2026-12-03T10:02:52.385Z",
  "items": [
+  {
+   "id": "c6ef1ab9d0e8",
+   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "published": "2026-12-03T10:00:49.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "4d6fea2390b1",
    "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
@@ -351,14 +361,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
    "published": "2026-12-02T20:36:04.000Z",
-   "coins": []
-  },
-  {
-   "id": "23c86ad910f3",
-   "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T20:18:37.000Z",
    "coins": []
   }
  ]
