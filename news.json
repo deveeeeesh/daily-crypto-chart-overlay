@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T14:21:51.602Z",
+ "updated": "2026-12-03T14:33:53.876Z",
  "items": [
+  {
+   "id": "e368bcb63a05",
+   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+   "published": "2026-12-03T14:32:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "efe5078c4a79",
    "title": "Sky co-founder resigns as foundation director after liquidity crunch",
@@ -350,16 +360,6 @@
   {
    "id": "ba1b51330602",
    "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-   "published": "2026-12-03T08:56:27.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f7549aa7a29a",
-   "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
    "published": "2026-12-03T08:56:27.000Z",
