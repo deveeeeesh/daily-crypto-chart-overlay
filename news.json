@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:28:58.881Z",
+ "updated": "2026-12-03T10:39:01.217Z",
  "items": [
   {
    "id": "8741a9a4dbf4",
@@ -76,6 +76,16 @@
    "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T09:13:18.000Z",
    "coins": []
+  },
+  {
+   "id": "663770104c64",
+   "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+   "published": "2026-12-03T08:56:27.000Z",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "id": "ba1b51330602",
@@ -358,16 +368,6 @@
    "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-02T21:33:40.000Z",
    "coins": []
-  },
-  {
-   "id": "c101f030cd87",
-   "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-   "published": "2026-12-02T21:16:04.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
