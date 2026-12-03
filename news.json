@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T13:53:43.936Z",
+ "updated": "2026-12-03T14:01:46.005Z",
  "items": [
+  {
+   "id": "914da21ac844",
+   "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+   "published": "2026-12-03T14:01:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "ec6730dc2a26",
+   "title": "Sequoia backs new crypto trading platform Twilight",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+   "published": "2026-12-03T14:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "13603855c9c0",
+   "title": "Lido expands into lending with checks for stolen crypto collateral",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+   "published": "2026-12-03T14:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "3f0265b37e3f",
    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
@@ -135,6 +159,16 @@
    "published": "2026-12-03T11:28:20.000Z",
    "coins": [
     "ETH"
+   ]
+  },
+  {
+   "id": "7513ae2b7d22",
+   "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T11:23:21.000Z",
+   "coins": [
+    "BTC"
    ]
   },
   {
@@ -335,44 +369,6 @@
    "published": "2026-12-03T07:30:13.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "1b60105f397c",
-   "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-   "published": "2026-12-03T07:28:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "005e1640825b",
-   "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-   "published": "2026-12-03T07:28:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "60a9acf2071e",
-   "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-   "published": "2026-12-03T06:54:20.000Z",
-   "coins": []
-  },
-  {
-   "id": "f80c62745970",
-   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-   "published": "2026-12-03T06:46:21.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
