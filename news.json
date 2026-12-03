@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T10:02:52.385Z",
+ "updated": "2026-12-03T10:14:54.753Z",
  "items": [
+  {
+   "id": "db84238e40a7",
+   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+   "published": "2026-12-03T10:12:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "c6ef1ab9d0e8",
    "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
@@ -353,14 +363,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
    "published": "2026-12-02T20:58:16.000Z",
-   "coins": []
-  },
-  {
-   "id": "de56edc52075",
-   "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-   "published": "2026-12-02T20:36:04.000Z",
    "coins": []
   }
  ]
