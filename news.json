@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T13:51:42.468Z",
+ "updated": "2026-12-03T13:53:43.936Z",
  "items": [
+  {
+   "id": "3f0265b37e3f",
+   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+   "published": "2026-12-03T13:52:44.000Z",
+   "coins": []
+  },
   {
    "id": "17df4b6ce21d",
    "title": "Crypto teams set timelines for quantum defenses after NSA warning",
@@ -363,16 +371,6 @@
    "source": "CoinDesk",
    "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
    "published": "2026-12-03T06:46:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0f5d77d921bc",
-   "title": "Metaplanet’s 2,100 BTC transfer reveals a hidden risk in corporate Bitcoin treasury rankings",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
-   "published": "2026-12-03T06:10:19.000Z",
    "coins": [
     "BTC"
    ]
