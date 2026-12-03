@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T14:01:46.005Z",
+ "updated": "2026-12-03T14:05:47.754Z",
  "items": [
+  {
+   "id": "91114f933935",
+   "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
+   "published": "2026-12-03T14:05:02.000Z",
+   "coins": []
+  },
   {
    "id": "914da21ac844",
    "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
@@ -359,16 +367,6 @@
    "published": "2026-12-03T08:21:03.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "93ed5eeea2fc",
-   "title": "Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/binance-clears-a-key-voting-threshold-to-recover-8426-eth-and-74-5-million-arb-frozen-after-hack/",
-   "published": "2026-12-03T07:30:13.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
