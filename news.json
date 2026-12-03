@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T11:19:11.143Z",
+ "updated": "2026-12-03T11:27:13.050Z",
  "items": [
+  {
+   "id": "50ecdfa022c0",
+   "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T11:23:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "59ad3b905212",
    "title": "South Korea delays crypto income tax for fourth time",
@@ -359,14 +369,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
    "published": "2026-12-02T22:46:05.000Z",
-   "coins": []
-  },
-  {
-   "id": "5df066b25799",
-   "title": "Crypto’s next $252 billion opportunity could run into an unexpected obstacle from public companies",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cryptos-next-252-billion-opportunity-could-run-into-an-unexpected-obstacle-from-public-companies/",
-   "published": "2026-12-02T22:20:43.000Z",
    "coins": []
   }
  ]
