@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T11:13:09.335Z",
+ "updated": "2026-12-03T11:19:11.143Z",
  "items": [
+  {
+   "id": "59ad3b905212",
+   "title": "South Korea delays crypto income tax for fourth time",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+   "published": "2026-12-03T11:18:48.000Z",
+   "coins": []
+  },
   {
    "id": "bbd41e205b47",
    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
@@ -359,14 +367,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/cryptos-next-252-billion-opportunity-could-run-into-an-unexpected-obstacle-from-public-companies/",
    "published": "2026-12-02T22:20:43.000Z",
-   "coins": []
-  },
-  {
-   "id": "2709b105d9a4",
-   "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-   "published": "2026-12-02T22:16:02.000Z",
    "coins": []
   }
  ]
