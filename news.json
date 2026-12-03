@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T13:13:34.064Z",
+ "updated": "2026-12-03T13:21:36.117Z",
  "items": [
+  {
+   "id": "a4b7cd44d214",
+   "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+   "published": "2026-12-03T13:19:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T13:15:52.000Z",
+   "coins": []
+  },
   {
    "id": "c0503c39fae3",
    "title": "Why a stronger yen could put pressure on Bitcoin",
@@ -334,14 +352,6 @@
    ]
   },
   {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T06:00:00.000Z",
-   "coins": []
-  },
-  {
    "id": "cc77b7a5730e",
    "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
    "source": "Cointelegraph",
@@ -365,16 +375,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
    "published": "2026-12-03T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d12798c65371",
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-   "published": "2026-12-03T05:14:43.000Z",
    "coins": [
     "BTC"
    ]
