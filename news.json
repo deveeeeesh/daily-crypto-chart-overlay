@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T14:11:49.499Z",
+ "updated": "2026-12-03T14:21:51.602Z",
  "items": [
+  {
+   "id": "efe5078c4a79",
+   "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T14:19:39.000Z",
+   "coins": []
+  },
   {
    "id": "c85902a76b46",
    "title": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
@@ -357,16 +365,6 @@
    "published": "2026-12-03T08:56:27.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "d60b7a20238a",
-   "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-could-let-305000-eth-leave-staking-each-day-under-its-next-major-upgrade/",
-   "published": "2026-12-03T08:40:02.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
