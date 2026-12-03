@@ -1,210 +1,70 @@
 {
- "updated": "2026-12-02T12:20:12.141Z",
+ "updated": "2026-12-03T08:56:37.109Z",
  "items": [
   {
-   "id": "88d1ae99653f",
-   "title": "Dutch cop Dutch cop jailed for stealing crypto using police records",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T12:13:07.000Z",
-   "coins": []
-  },
-  {
-   "id": "1e232dbe9a23",
-   "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-   "published": "2026-12-02T12:09:21.000Z",
-   "coins": []
-  },
-  {
-   "id": "b0a4d3033d90",
-   "title": "Russia's top stock exchange logs only 50 crypto trades on day one",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-   "published": "2026-12-02T12:09:21.000Z",
-   "coins": []
-  },
-  {
-   "id": "4a758e372945",
-   "title": "Bitcoin futures offered a $24 premium per coin. Borrowing could cost $156",
+   "id": "d60b7a20238a",
+   "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-futures-offered-a-24-premium-per-coin-borrowing-could-cost-156/",
-   "published": "2026-12-02T12:00:12.000Z",
+   "link": "https://cryptoslate.com/ethereum-could-let-305000-eth-leave-staking-each-day-under-its-next-major-upgrade/",
+   "published": "2026-12-03T08:40:02.000Z",
    "coins": [
-    "BTC"
+    "ETH"
    ]
   },
   {
-   "id": "49d8b8ee56f5",
-   "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-   "published": "2026-12-02T11:56:48.000Z",
-   "coins": []
-  },
-  {
-   "id": "d05e50c60120",
-   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-   "published": "2026-12-02T11:45:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "acde14d754d7",
-   "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-   "published": "2026-12-02T11:22:38.000Z",
-   "coins": []
-  },
-  {
-   "id": "f9b472676624",
-   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "id": "7496e8bf9414",
+   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T11:05:55.000Z",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T08:21:03.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "bf15abe63e02",
-   "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+   "id": "93ed5eeea2fc",
+   "title": "Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/",
-   "published": "2026-12-02T11:00:02.000Z",
+   "link": "https://cryptoslate.com/binance-clears-a-key-voting-threshold-to-recover-8426-eth-and-74-5-million-arb-frozen-after-hack/",
+   "published": "2026-12-03T07:30:13.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "005e1640825b",
+   "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "published": "2026-12-03T07:28:07.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "6c0a3c1c2c7d",
-   "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-   "published": "2026-12-02T10:53:15.000Z",
-   "coins": []
-  },
-  {
-   "id": "ca592cd3b36c",
-   "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+   "id": "60a9acf2071e",
+   "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
-   "published": "2026-12-02T10:37:26.000Z",
+   "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+   "published": "2026-12-03T06:54:20.000Z",
    "coins": []
   },
   {
-   "id": "bfa67013ffd4",
-   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T10:32:23.000Z",
-   "coins": []
-  },
-  {
-   "id": "3deef936f304",
-   "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
-   "published": "2026-12-02T10:21:18.000Z",
-   "coins": []
-  },
-  {
-   "id": "12c6de8b32e2",
-   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T09:51:47.000Z",
+   "id": "f80c62745970",
+   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+   "published": "2026-12-03T06:46:21.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "db4dda7b66dd",
-   "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
+   "id": "0f5d77d921bc",
+   "title": "Metaplanet’s 2,100 BTC transfer reveals a hidden risk in corporate Bitcoin treasury rankings",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-on-wall-street/",
-   "published": "2026-12-02T09:50:21.000Z",
-   "coins": []
-  },
-  {
-   "id": "3f2f1bd24b26",
-   "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
-   "published": "2026-12-02T08:51:11.000Z",
-   "coins": []
-  },
-  {
-   "id": "d4c87b9449f6",
-   "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-12-hour-cosmos-outage-exposes-why-blockchain-recovery-does-not-guarantee-access-to-crypto-funds/",
-   "published": "2026-12-02T08:40:24.000Z",
-   "coins": []
-  },
-  {
-   "id": "3619ede51517",
-   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T08:32:09.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "896ba4fd7d85",
-   "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-   "published": "2026-12-02T08:14:35.000Z",
-   "coins": []
-  },
-  {
-   "id": "b68dad389910",
-   "title": "A $24 million crypto fraud exposes a dangerous misunderstanding about FDIC insurance",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-24-million-crypto-fraud-exposes-a-dangerous-misunderstanding-about-fdic-insurance/",
-   "published": "2026-12-02T07:40:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "a2e0e14acbe1",
-   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-   "published": "2026-12-02T07:13:47.000Z",
-   "coins": []
-  },
-  {
-   "id": "f4b43995354a",
-   "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-   "published": "2026-12-02T07:05:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "ae721dc333d9",
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "published": "2026-12-02T07:03:17.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "27abcc432bbd",
-   "title": "Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/russia-brings-bitcoin-to-its-stock-exchanges-while-tightening-control-over-money-leaving-the-country/",
-   "published": "2026-12-02T06:30:28.000Z",
+   "link": "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/",
+   "published": "2026-12-03T06:10:19.000Z",
    "coins": [
     "BTC"
    ]
@@ -214,146 +74,285 @@
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T06:00:00.000Z",
+   "published": "2026-12-03T06:00:00.000Z",
    "coins": []
   },
   {
-   "id": "1527268c13d9",
-   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-   "published": "2026-12-02T05:16:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "269a05dc0e2e",
-   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-   "published": "2026-12-02T05:11:00.000Z",
-   "coins": [
-    "BTC",
-    "HYPE"
-   ]
-  },
-  {
-   "id": "6c61e97e4656",
-   "title": "Bitcoin’s quantum defense faces another challenge as researchers rethink how wallets generate addresses",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-quantum-defense-faces-another-challenge-as-researchers-rethink-how-wallets-generate-addresses/",
-   "published": "2026-12-02T05:10:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "398877f9d63c",
-   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+   "id": "cc77b7a5730e",
+   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T04:57:34.000Z",
+   "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T05:46:06.000Z",
    "coins": []
   },
   {
-   "id": "05558bde1b50",
-   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+   "id": "8adcd8aae87f",
+   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-   "published": "2026-12-02T04:49:30.000Z",
+   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "published": "2026-12-03T05:45:09.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "d025c55b8d68",
-   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+   "id": "cc0d8ff912e8",
+   "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
+   "published": "2026-12-03T05:40:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d12798c65371",
+   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
    "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-   "published": "2026-12-02T04:39:13.000Z",
+   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "published": "2026-12-03T05:14:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "50bde17c88a1",
+   "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
+   "published": "2026-12-03T04:50:17.000Z",
+   "coins": []
+  },
+  {
+   "id": "7c0a1e75ba17",
+   "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+   "published": "2026-12-03T04:32:15.000Z",
+   "coins": []
+  },
+  {
+   "id": "e52ca0e41b2b",
+   "title": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
+   "published": "2026-12-03T03:40:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "83259fefeff1",
+   "title": "Cash is getting tight again and the Dollar Index is rallying",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+   "published": "2026-12-03T03:30:30.000Z",
+   "coins": []
+  },
+  {
+   "id": "6db8e263a53a",
+   "title": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-gets-a-new-quantum-defense-that-costs-just-3-in-computing-power-and-needs-no-fork/",
+   "published": "2026-12-03T02:10:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f660b70896fe",
+   "title": "California becomes 14th state to sue Kalshi over sports contracts",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T01:41:54.000Z",
+   "coins": []
+  },
+  {
+   "id": "c0e5bd155747",
+   "title": "Pennsylvania county tests whether predicting homelessness can help prevent it",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/pennsylvania-county-tests-whether-predicting-homelessness-can-help-prevent-it/",
+   "published": "2026-12-03T00:50:11.000Z",
+   "coins": []
+  },
+  {
+   "id": "3b4537953240",
+   "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp/",
+   "published": "2026-12-02T23:40:34.000Z",
    "coins": [
     "XRP"
    ]
   },
   {
-   "id": "0c574641b975",
-   "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-fund-loses-16-5-in-november-after-deribit-outage-leaves-it-unable-to-hedge/",
-   "published": "2026-12-02T03:40:26.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e5b83c8a04b8",
-   "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
-   "published": "2026-12-02T02:19:17.000Z",
-   "coins": [
-    "USDT"
-   ]
-  },
-  {
-   "id": "1e516bbd12d1",
-   "title": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/binances-staked-solana-token-can-cost-investors-74-days-of-rewards-to-exit-instantly/",
-   "published": "2026-12-02T02:10:26.000Z",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "id": "22403e4066c6",
-   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+   "id": "c3cb78a3b194",
+   "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-02T01:42:59.000Z",
+   "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T23:19:29.000Z",
    "coins": []
   },
   {
-   "id": "4b7cd5ff1159",
-   "title": "AI trading agents have a backtesting problem that could give investors false confidence",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-trading-agents-have-a-backtesting-problem-that-could-give-investors-false-confidence/",
-   "published": "2026-12-02T00:50:25.000Z",
-   "coins": []
-  },
-  {
-   "id": "8c9ab65ed3c4",
-   "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T23:23:33.000Z",
-   "coins": []
-  },
-  {
-   "id": "5a567d93401c",
-   "title": "Bitcoin needs to break a 13-year historical pattern to deliver a December rally",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-needs-to-break-a-13-year-historical-pattern-to-deliver-a-december-rally/",
-   "published": "2026-12-01T23:10:10.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d2b5b929133f",
-   "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+   "id": "83db592027a5",
+   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
    "source": "Decrypt",
-   "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-   "published": "2026-12-01T22:36:03.000Z",
+   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+   "published": "2026-12-02T22:46:05.000Z",
    "coins": []
   },
   {
-   "id": "f37fe2aecb7a",
-   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+   "id": "5df066b25799",
+   "title": "Crypto’s next $252 billion opportunity could run into an unexpected obstacle from public companies",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cryptos-next-252-billion-opportunity-could-run-into-an-unexpected-obstacle-from-public-companies/",
+   "published": "2026-12-02T22:20:43.000Z",
+   "coins": []
+  },
+  {
+   "id": "2709b105d9a4",
+   "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+   "published": "2026-12-02T22:16:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "e8b274d7a9ad",
+   "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-01T22:25:41.000Z",
+   "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T22:04:48.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "746b6821d43d",
+   "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T21:46:10.000Z",
+   "coins": []
+  },
+  {
+   "id": "741b24a9391f",
+   "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+   "published": "2026-12-02T21:42:20.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "47784104fd9c",
+   "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T21:33:40.000Z",
+   "coins": []
+  },
+  {
+   "id": "c101f030cd87",
+   "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+   "published": "2026-12-02T21:16:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4efe0d9e1b16",
+   "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
+   "published": "2026-12-02T21:00:06.000Z",
+   "coins": []
+  },
+  {
+   "id": "9dd874575432",
+   "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+   "published": "2026-12-02T20:58:16.000Z",
+   "coins": []
+  },
+  {
+   "id": "de56edc52075",
+   "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+   "published": "2026-12-02T20:36:04.000Z",
+   "coins": []
+  },
+  {
+   "id": "23c86ad910f3",
+   "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T20:18:37.000Z",
+   "coins": []
+  },
+  {
+   "id": "af2d9ac01a60",
+   "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+   "published": "2026-12-02T19:55:30.000Z",
+   "coins": []
+  },
+  {
+   "id": "66ee3d14b582",
+   "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T19:54:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ae9f2034c313",
+   "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+   "published": "2026-12-02T19:48:01.000Z",
+   "coins": []
+  },
+  {
+   "id": "fe796b55cbec",
+   "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+   "published": "2026-12-02T19:41:58.000Z",
+   "coins": []
+  },
+  {
+   "id": "de51b30a18de",
+   "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+   "published": "2026-12-02T19:37:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b7f2a8dc3692",
+   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+   "published": "2026-12-02T19:18:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "32cb1548f728",
+   "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-02T19:13:27.000Z",
    "coins": []
   }
  ]
