@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T12:23:25.675Z",
+ "updated": "2026-12-03T12:39:28.769Z",
  "items": [
+  {
+   "id": "2da622e06e61",
+   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+   "published": "2026-12-03T12:38:49.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1394b564c916",
    "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
@@ -364,16 +374,6 @@
    "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
    "published": "2026-12-03T04:32:15.000Z",
    "coins": []
-  },
-  {
-   "id": "e52ca0e41b2b",
-   "title": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
-   "published": "2026-12-03T03:40:56.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
