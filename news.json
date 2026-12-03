@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T08:58:38.580Z",
+ "updated": "2026-12-03T09:16:41.500Z",
  "items": [
+  {
+   "id": "9d86e629d21a",
+   "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T09:13:18.000Z",
+   "coins": []
+  },
   {
    "id": "f7549aa7a29a",
    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
@@ -348,14 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "b7f2a8dc3692",
-   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-   "published": "2026-12-02T19:18:03.000Z",
-   "coins": []
   }
  ]
 }
