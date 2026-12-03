@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T12:39:28.769Z",
+ "updated": "2026-12-03T12:43:30.437Z",
  "items": [
+  {
+   "id": "9018158e0323",
+   "title": "Bitcoin just hit a price level where previous bear markets lasted for months",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-just-hit-a-price-level-where-previous-bear-markets-lasted-for-months/",
+   "published": "2026-12-03T12:40:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2da622e06e61",
    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
@@ -365,14 +375,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
    "published": "2026-12-03T04:50:17.000Z",
-   "coins": []
-  },
-  {
-   "id": "7c0a1e75ba17",
-   "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-   "published": "2026-12-03T04:32:15.000Z",
    "coins": []
   }
  ]
