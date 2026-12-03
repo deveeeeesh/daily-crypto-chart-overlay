@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:45:39.359Z",
+ "updated": "2026-12-03T13:47:40.882Z",
  "items": [
   {
    "id": "fe002e05f03c",
@@ -216,6 +216,16 @@
    ]
   },
   {
+   "id": "c75c39f37498",
+   "title": "Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "published": "2026-12-03T09:55:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
    "id": "4d6fea2390b1",
    "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
    "source": "The Block",
@@ -366,16 +376,6 @@
    "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T05:46:06.000Z",
    "coins": []
-  },
-  {
-   "id": "8adcd8aae87f",
-   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-   "published": "2026-12-03T05:45:09.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
