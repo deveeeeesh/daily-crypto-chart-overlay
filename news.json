@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-03T12:07:20.394Z",
+ "updated": "2026-12-03T12:11:22.059Z",
  "items": [
+  {
+   "id": "e2e6d5a97857",
+   "title": "Zcash developers line up quantum-resistant upgrades as NSA urges faster shift",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+   "published": "2026-12-03T12:10:56.000Z",
+   "coins": []
+  },
+  {
+   "id": "63b950c232d7",
+   "title": "Four years after FTX collapsed, Alameda’s former CEO has a new game to sell",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/four-years-after-ftx-collapsed-alamedas-former-ceo-has-a-new-game-to-sell/",
+   "published": "2026-12-03T12:10:31.000Z",
+   "coins": []
+  },
   {
    "id": "122a2e948126",
    "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -358,22 +374,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "f660b70896fe",
-   "title": "California becomes 14th state to sue Kalshi over sports contracts",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T01:41:54.000Z",
-   "coins": []
-  },
-  {
-   "id": "c0e5bd155747",
-   "title": "Pennsylvania county tests whether predicting homelessness can help prevent it",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/pennsylvania-county-tests-whether-predicting-homelessness-can-help-prevent-it/",
-   "published": "2026-12-03T00:50:11.000Z",
-   "coins": []
   }
  ]
 }
