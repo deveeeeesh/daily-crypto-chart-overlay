@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T10:20:56.934Z",
+ "updated": "2026-12-03T10:28:58.881Z",
  "items": [
+  {
+   "id": "8741a9a4dbf4",
+   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+   "published": "2026-12-03T10:27:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "41d75ab2ac9e",
    "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
@@ -358,14 +368,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "4efe0d9e1b16",
-   "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
-   "published": "2026-12-02T21:00:06.000Z",
-   "coins": []
   }
  ]
 }
