@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T12:43:30.437Z",
+ "updated": "2026-12-03T13:13:34.064Z",
  "items": [
+  {
+   "id": "c0503c39fae3",
+   "title": "Why a stronger yen could put pressure on Bitcoin",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/",
+   "published": "2026-12-03T13:10:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9018158e0323",
    "title": "Bitcoin just hit a price level where previous bear markets lasted for months",
@@ -368,14 +378,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "50bde17c88a1",
-   "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
-   "published": "2026-12-03T04:50:17.000Z",
-   "coins": []
   }
  ]
 }
