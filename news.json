@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T14:05:47.754Z",
+ "updated": "2026-12-03T14:11:49.499Z",
  "items": [
+  {
+   "id": "c85902a76b46",
+   "title": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-swelled/",
+   "published": "2026-12-03T14:10:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "91114f933935",
    "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
@@ -357,16 +367,6 @@
    "published": "2026-12-03T08:40:02.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "7496e8bf9414",
-   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T08:21:03.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
