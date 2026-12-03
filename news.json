@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T10:47:03.224Z",
+ "updated": "2026-12-03T11:03:05.866Z",
  "items": [
+  {
+   "id": "4960df331ad2",
+   "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-can-outperform-stocks-and-still-make-an-investment-portfolio-worse/",
+   "published": "2026-12-03T11:00:48.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0a8b0edcc23c",
    "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
@@ -360,16 +370,6 @@
    "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-02T21:46:10.000Z",
    "coins": []
-  },
-  {
-   "id": "741b24a9391f",
-   "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
-   "published": "2026-12-02T21:42:20.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
