@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T10:14:54.753Z",
+ "updated": "2026-12-03T10:20:56.934Z",
  "items": [
+  {
+   "id": "41d75ab2ac9e",
+   "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
+   "published": "2026-12-03T10:19:29.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "db84238e40a7",
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
@@ -355,14 +365,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
    "published": "2026-12-02T21:00:06.000Z",
-   "coins": []
-  },
-  {
-   "id": "9dd874575432",
-   "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
-   "published": "2026-12-02T20:58:16.000Z",
    "coins": []
   }
  ]
