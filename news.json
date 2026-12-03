@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T09:16:41.500Z",
+ "updated": "2026-12-03T09:22:43.332Z",
  "items": [
+  {
+   "id": "0bcc07919bed",
+   "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+   "published": "2026-12-03T09:20:35.000Z",
+   "coins": []
+  },
   {
    "id": "9d86e629d21a",
    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
@@ -346,16 +354,6 @@
    "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
    "published": "2026-12-02T19:41:58.000Z",
    "coins": []
-  },
-  {
-   "id": "de51b30a18de",
-   "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
-   "published": "2026-12-02T19:37:24.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
