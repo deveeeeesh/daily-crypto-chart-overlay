@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T12:11:22.059Z",
+ "updated": "2026-12-03T12:17:23.845Z",
  "items": [
+  {
+   "id": "9e9c10a402f2",
+   "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+   "published": "2026-12-03T12:10:56.000Z",
+   "coins": []
+  },
   {
    "id": "e2e6d5a97857",
    "title": "Zcash developers line up quantum-resistant upgrades as NSA urges faster shift",
@@ -364,16 +372,6 @@
    "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
    "published": "2026-12-03T03:30:30.000Z",
    "coins": []
-  },
-  {
-   "id": "6db8e263a53a",
-   "title": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-gets-a-new-quantum-defense-that-costs-just-3-in-computing-power-and-needs-no-fork/",
-   "published": "2026-12-03T02:10:57.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
