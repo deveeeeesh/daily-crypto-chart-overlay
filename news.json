@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T18:23:54.806Z",
+ "updated": "2026-12-04T18:47:58.739Z",
  "items": [
+  {
+   "id": "e69ecfed7e89",
+   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+   "published": "2026-12-04T18:44:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7b5ab2a1dcd8",
    "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
@@ -372,14 +382,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "e2979a9f03b0",
-   "title": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury/",
-   "published": "2026-12-04T07:10:15.000Z",
-   "coins": []
   }
  ]
 }
