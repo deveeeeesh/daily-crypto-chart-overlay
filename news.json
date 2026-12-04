@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T10:38:18.167Z",
+ "updated": "2026-12-04T10:54:20.980Z",
  "items": [
+  {
+   "id": "9508945e6cbc",
+   "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+   "published": "2026-12-04T10:52:21.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "8a594f644575",
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
@@ -349,16 +359,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
    "published": "2026-12-03T18:04:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bce4b839436a",
-   "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-   "published": "2026-12-03T17:56:30.000Z",
    "coins": [
     "BTC"
    ]
