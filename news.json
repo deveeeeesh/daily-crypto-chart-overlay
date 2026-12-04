@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T07:11:47.482Z",
+ "updated": "2026-12-04T07:25:50.039Z",
  "items": [
+  {
+   "id": "bb50aece1a6b",
+   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+   "published": "2026-12-04T07:25:25.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e2979a9f03b0",
    "title": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury",
@@ -352,14 +362,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "2ead2202d3af",
-   "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
-   "published": "2026-12-03T16:14:36.000Z",
-   "coins": []
   }
  ]
 }
