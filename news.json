@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T19:22:05.942Z",
+ "updated": "2026-12-04T19:42:09.978Z",
  "items": [
+  {
+   "id": "aacbde5c2746",
+   "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+   "published": "2026-12-04T19:40:40.000Z",
+   "coins": []
+  },
   {
    "id": "f1bfb69fcfdc",
    "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
@@ -371,16 +379,6 @@
    "published": "2026-12-04T08:30:04.000Z",
    "coins": [
     "SOL"
-   ]
-  },
-  {
-   "id": "469328cb6f6f",
-   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T07:52:32.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
