@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T23:09:31.154Z",
+ "updated": "2026-12-04T23:43:36.193Z",
  "items": [
+  {
+   "id": "4e50790f9dcb",
+   "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
+   "published": "2026-12-04T23:40:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b6a131d9d7f1",
    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
@@ -365,16 +375,6 @@
    "published": "2026-12-04T15:45:42.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "ea9779ceb75c",
-   "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-   "published": "2026-12-04T15:41:36.000Z",
-   "coins": [
-    "HYPE"
    ]
   }
  ]
