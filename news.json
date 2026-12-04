@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T12:28:44.686Z",
+ "updated": "2026-12-04T12:40:47.085Z",
  "items": [
+  {
+   "id": "b86b2de81077",
+   "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+   "published": "2026-12-04T12:39:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "cf1aafc350f4",
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
@@ -360,14 +370,6 @@
     "ETH",
     "SOL"
    ]
-  },
-  {
-   "id": "8ac615938863",
-   "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T20:19:09.000Z",
-   "coins": []
   }
  ]
 }
