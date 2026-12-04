@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T16:53:11.490Z",
+ "updated": "2026-12-04T16:59:13.520Z",
  "items": [
+  {
+   "id": "330e37fd06c7",
+   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+   "published": "2026-12-04T16:57:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "c5197b1d4a5c",
    "title": "Bitcoin fear sinks to near-record lows but history shows buying the panic could backfire",
@@ -370,14 +380,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "552b2499223a",
-   "title": "Trump signs law making data centers pay their own grid costs",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T00:37:19.000Z",
-   "coins": []
   }
  ]
 }
