@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-04T12:40:47.085Z",
+ "updated": "2026-12-04T15:50:54.730Z",
  "items": [
+  {
+   "id": "2ffdec69d488",
+   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+   "published": "2026-12-04T15:45:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ea9779ceb75c",
+   "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+   "published": "2026-12-04T15:41:36.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "ae403207ae6e",
+   "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
+   "published": "2026-12-04T15:30:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0c3c510cf2e6",
+   "title": "AI researchers just found a way around one of the hidden costs of building smarter agents",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai2s-research-agents-scored-higher-on-live-web-tests-after-training-on-saved-pages/",
+   "published": "2026-12-04T14:20:40.000Z",
+   "coins": []
+  },
+  {
+   "id": "7e1d132aa01b",
+   "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+   "published": "2026-12-04T13:59:19.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "78e861dc72d6",
+   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T13:49:00.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T13:27:41.000Z",
+   "coins": []
+  },
+  {
+   "id": "79be993280a2",
+   "title": "Bitcoin mining revenue fell short of the Antminer S21’s power bill at 6 cents per kWh",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-mining-revenue-fell-short-of-the-antminer-s21s-power-bill-at-6-cents-per-kwh/",
+   "published": "2026-12-04T13:20:23.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "720e54603fd0",
+   "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+   "published": "2026-12-04T13:17:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e003ce5f3038",
+   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T13:01:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "b86b2de81077",
    "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
@@ -10,6 +106,14 @@
    "coins": [
     "BTC"
    ]
+  },
+  {
+   "id": "6cb0476d00c9",
+   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T12:38:40.000Z",
+   "coins": []
   },
   {
    "id": "cf1aafc350f4",
@@ -144,14 +248,6 @@
    "coins": []
   },
   {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T06:00:00.000Z",
-   "coins": []
-  },
-  {
    "id": "8b23c621bc6e",
    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
    "source": "The Block",
@@ -279,96 +375,6 @@
    "published": "2026-12-03T22:13:44.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "cd743e7a1460",
-   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T22:10:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "6b0fe9bcd4c6",
-   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-   "published": "2026-12-03T22:06:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "f4d187ad98b8",
-   "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T21:58:24.000Z",
-   "coins": []
-  },
-  {
-   "id": "5f0fbf6d703d",
-   "title": "Nevis wants to give crypto finance a privilege traditional banks would not have",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nevis-wants-to-give-crypto-finance-a-privilege-traditional-banks-would-not-have/",
-   "published": "2026-12-03T21:40:21.000Z",
-   "coins": []
-  },
-  {
-   "id": "04de416776fd",
-   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-   "published": "2026-12-03T21:16:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "84919b7707e8",
-   "title": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
-   "published": "2026-12-03T21:10:27.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "4731ac8011df",
-   "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T21:09:19.000Z",
-   "coins": []
-  },
-  {
-   "id": "2e8748e240c9",
-   "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
-   "published": "2026-12-03T20:46:17.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a9cf0072ab3",
-   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-   "published": "2026-12-03T20:36:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e7976fc0129c",
-   "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-   "published": "2026-12-03T20:25:42.000Z",
-   "coins": [
-    "ETH",
-    "SOL"
    ]
   }
  ]
