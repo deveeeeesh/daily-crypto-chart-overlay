@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T20:08:19.258Z",
+ "updated": "2026-12-04T20:22:22.599Z",
  "items": [
+  {
+   "id": "aea7247ede78",
+   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T20:15:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "aea05953fa4c",
    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
@@ -369,16 +379,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
    "published": "2026-12-04T11:00:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5dc85e15db24",
-   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T10:54:21.000Z",
    "coins": [
     "BTC"
    ]
