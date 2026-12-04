@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T19:52:12.688Z",
+ "updated": "2026-12-04T19:58:15.565Z",
  "items": [
+  {
+   "id": "d2a0de942357",
+   "title": "Token Terminal to acquire Artemis’s crypto data business",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T19:52:10.000Z",
+   "coins": []
+  },
   {
    "id": "56836fd0c3d1",
    "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
@@ -371,14 +379,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal/",
    "published": "2026-12-04T09:50:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "36f5a82a41d5",
-   "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T09:40:24.000Z",
    "coins": []
   }
  ]
