@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:48:36.979Z",
+ "updated": "2026-12-04T11:52:38.705Z",
  "items": [
   {
    "id": "1ba2df597b5d",
@@ -114,6 +114,14 @@
    "coins": []
   },
   {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T06:00:00.000Z",
+   "coins": []
+  },
+  {
    "id": "8b23c621bc6e",
    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
    "source": "The Block",
@@ -124,8 +132,8 @@
    ]
   },
   {
-   "id": "f288326bbc17",
-   "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+   "id": "934c9b284966",
+   "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T04:52:59.000Z",
@@ -134,8 +142,8 @@
    ]
   },
   {
-   "id": "934c9b284966",
-   "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+   "id": "f288326bbc17",
+   "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T04:52:59.000Z",
@@ -221,14 +229,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T22:27:13.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T22:21:25.000Z",
    "coins": []
   },
   {
