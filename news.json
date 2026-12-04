@@ -1,371 +1,365 @@
 {
- "updated": "2026-12-03T14:33:53.876Z",
+ "updated": "2026-12-04T06:57:44.816Z",
  "items": [
-  {
-   "id": "e368bcb63a05",
-   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "published": "2026-12-03T14:32:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "efe5078c4a79",
-   "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T14:19:39.000Z",
-   "coins": []
-  },
-  {
-   "id": "c85902a76b46",
-   "title": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-swelled/",
-   "published": "2026-12-03T14:10:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "91114f933935",
-   "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
-   "published": "2026-12-03T14:05:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "914da21ac844",
-   "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-   "published": "2026-12-03T14:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "ec6730dc2a26",
-   "title": "Sequoia backs new crypto trading platform Twilight",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-   "published": "2026-12-03T14:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "13603855c9c0",
-   "title": "Lido expands into lending with checks for stolen crypto collateral",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-   "published": "2026-12-03T14:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "3f0265b37e3f",
-   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-   "published": "2026-12-03T13:52:44.000Z",
-   "coins": []
-  },
-  {
-   "id": "17df4b6ce21d",
-   "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T13:46:01.000Z",
-   "coins": []
-  },
-  {
-   "id": "fe002e05f03c",
-   "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "published": "2026-12-03T13:45:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "a4b7cd44d214",
-   "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-   "published": "2026-12-03T13:19:41.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T13:15:52.000Z",
+   "published": "2026-12-04T06:00:00.000Z",
    "coins": []
   },
   {
-   "id": "c0503c39fae3",
-   "title": "Why a stronger yen could put pressure on Bitcoin",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/",
-   "published": "2026-12-03T13:10:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9018158e0323",
-   "title": "Bitcoin just hit a price level where previous bear markets lasted for months",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-just-hit-a-price-level-where-previous-bear-markets-lasted-for-months/",
-   "published": "2026-12-03T12:40:39.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2da622e06e61",
-   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-   "published": "2026-12-03T12:38:49.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1394b564c916",
-   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+   "id": "8b23c621bc6e",
+   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-   "published": "2026-12-03T12:21:24.000Z",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+   "published": "2026-12-04T06:00:00.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "9e9c10a402f2",
-   "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-   "published": "2026-12-03T12:10:56.000Z",
-   "coins": []
-  },
-  {
-   "id": "e2e6d5a97857",
-   "title": "Zcash developers line up quantum-resistant upgrades as NSA urges faster shift",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-   "published": "2026-12-03T12:10:56.000Z",
-   "coins": []
-  },
-  {
-   "id": "63b950c232d7",
-   "title": "Four years after FTX collapsed, Alameda’s former CEO has a new game to sell",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/four-years-after-ftx-collapsed-alamedas-former-ceo-has-a-new-game-to-sell/",
-   "published": "2026-12-03T12:10:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "122a2e948126",
-   "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+   "id": "934c9b284966",
+   "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T12:02:13.000Z",
+   "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T04:52:59.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "b1d426e33487",
-   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-   "published": "2026-12-03T11:48:26.000Z",
+   "id": "ce0f60f3b62b",
+   "title": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed/",
+   "published": "2026-12-04T04:30:36.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "79c011aaffcd",
-   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+   "id": "8fec084c209a",
+   "title": "South Korea delays its 22% crypto tax until 2029 but transaction reporting starts in 2027",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/",
+   "published": "2026-12-04T02:10:59.000Z",
+   "coins": []
+  },
+  {
+   "id": "c2c0622219c6",
+   "title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers/",
+   "published": "2026-12-04T01:20:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "aa2e5951c609",
+   "title": "XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrp-falls-to-0-85-as-ripplex-engineering-chief-calls-for-faster-quantum-defenses/",
+   "published": "2026-12-04T00:50:26.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "552b2499223a",
+   "title": "Trump signs law making data centers pay their own grid costs",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T00:37:19.000Z",
+   "coins": []
+  },
+  {
+   "id": "396559d8f731",
+   "title": "Bitcoin’s next confidence boost could come from AI companies revealing which attacks failed",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed/",
+   "published": "2026-12-04T00:10:48.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0eacce7ccc4d",
+   "title": "Bitcoin untouched since 2009 moves one day after NSA quantum security warning",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-untouched-since-2009-moves-one-day-after-nsa-quantum-security-warning/",
+   "published": "2026-12-03T23:40:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f8f0be88b5aa",
+   "title": "An iPhone with 12 GB of RAM handled an AI workload spanning 69.5 GB of data",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data/",
+   "published": "2026-12-03T22:50:13.000Z",
+   "coins": []
+  },
+  {
+   "id": "126c675c7884",
+   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T22:27:13.000Z",
+   "coins": []
+  },
+  {
+   "id": "464cf2abc3da",
+   "title": "BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-sees-3-7-billion-trading-frenzy-in-one-hour-as-btc-crashes-to-52000/",
+   "published": "2026-12-03T22:20:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0ccbcc741a85",
+   "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+   "published": "2026-12-03T22:13:44.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "cd743e7a1460",
+   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T22:10:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "6b0fe9bcd4c6",
+   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
    "source": "Decrypt",
-   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-   "published": "2026-12-03T11:28:20.000Z",
+   "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+   "published": "2026-12-03T22:06:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "f4d187ad98b8",
+   "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T21:58:24.000Z",
+   "coins": []
+  },
+  {
+   "id": "5f0fbf6d703d",
+   "title": "Nevis wants to give crypto finance a privilege traditional banks would not have",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/nevis-wants-to-give-crypto-finance-a-privilege-traditional-banks-would-not-have/",
+   "published": "2026-12-03T21:40:21.000Z",
+   "coins": []
+  },
+  {
+   "id": "04de416776fd",
+   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+   "published": "2026-12-03T21:16:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "84919b7707e8",
+   "title": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+   "published": "2026-12-03T21:10:27.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "4731ac8011df",
+   "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T21:09:19.000Z",
+   "coins": []
+  },
+  {
+   "id": "2e8748e240c9",
+   "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+   "published": "2026-12-03T20:46:17.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9a9cf0072ab3",
+   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+   "published": "2026-12-03T20:36:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e7976fc0129c",
+   "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+   "published": "2026-12-03T20:25:42.000Z",
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  {
+   "id": "8ac615938863",
+   "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T20:19:09.000Z",
+   "coins": []
+  },
+  {
+   "id": "d0716f80b46e",
+   "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+   "published": "2026-12-03T20:12:56.000Z",
+   "coins": []
+  },
+  {
+   "id": "e8f7aedc9fac",
+   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+   "published": "2026-12-03T19:38:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8900f4614b18",
+   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T18:49:01.000Z",
+   "coins": []
+  },
+  {
+   "id": "66d3953420b4",
+   "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+   "published": "2026-12-03T18:36:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "79b0999bf452",
+   "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T18:06:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0f80bd9719e0",
+   "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+   "published": "2026-12-03T18:04:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "bce4b839436a",
+   "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+   "published": "2026-12-03T17:56:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "df8ce9ad3204",
+   "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+   "published": "2026-12-03T17:50:49.000Z",
+   "coins": []
+  },
+  {
+   "id": "d0aa3e52ba0e",
+   "title": "Who gets paid when stablecoins reach Jamaica?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T17:21:49.000Z",
+   "coins": []
+  },
+  {
+   "id": "75679137f8d9",
+   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+   "published": "2026-12-03T16:58:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c3020eade899",
+   "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T16:54:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7f07bfdbefe1",
+   "title": "This Week, Crypto Remembered What Its Name Means",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+   "published": "2026-12-03T16:31:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "004aec876ada",
+   "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+   "published": "2026-12-03T16:30:00.000Z",
    "coins": [
     "ETH"
    ]
   },
   {
-   "id": "7513ae2b7d22",
-   "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T11:23:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "50ecdfa022c0",
-   "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T11:23:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "59ad3b905212",
-   "title": "South Korea delays crypto income tax for fourth time",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-   "published": "2026-12-03T11:18:48.000Z",
-   "coins": []
-  },
-  {
-   "id": "bbd41e205b47",
-   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-   "published": "2026-12-03T11:11:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "b3e7cc867efd",
-   "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
+   "id": "2ead2202d3af",
+   "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
-   "published": "2026-12-03T11:03:30.000Z",
+   "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+   "published": "2026-12-03T16:14:36.000Z",
    "coins": []
   },
   {
-   "id": "4960df331ad2",
-   "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-can-outperform-stocks-and-still-make-an-investment-portfolio-worse/",
-   "published": "2026-12-03T11:00:48.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0a8b0edcc23c",
-   "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+   "id": "9416c0b52445",
+   "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-   "published": "2026-12-03T10:45:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8741a9a4dbf4",
-   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-   "published": "2026-12-03T10:27:34.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "41d75ab2ac9e",
-   "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
-   "published": "2026-12-03T10:19:29.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "db84238e40a7",
-   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-   "published": "2026-12-03T10:12:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c6ef1ab9d0e8",
-   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-   "published": "2026-12-03T10:00:49.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c75c39f37498",
-   "title": "Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-   "published": "2026-12-03T09:55:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4d6fea2390b1",
-   "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-   "published": "2026-12-03T09:55:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "50f497c81d03",
-   "title": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nsas-quantum-security-warning-exposes-a-problem-facing-both-banks-and-bitcoin/",
-   "published": "2026-12-03T09:50:29.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0bcc07919bed",
-   "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-   "published": "2026-12-03T09:20:35.000Z",
+   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
+   "published": "2026-12-03T16:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "9d86e629d21a",
-   "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T09:13:18.000Z",
-   "coins": []
-  },
-  {
-   "id": "663770104c64",
-   "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-   "published": "2026-12-03T08:56:27.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ba1b51330602",
-   "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-   "published": "2026-12-03T08:56:27.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
