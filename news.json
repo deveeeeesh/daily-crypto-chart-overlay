@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T09:52:12.423Z",
+ "updated": "2026-12-04T10:38:18.167Z",
  "items": [
+  {
+   "id": "8a594f644575",
+   "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+   "published": "2026-12-04T10:36:15.000Z",
+   "coins": []
+  },
   {
    "id": "ffe6893904a3",
    "title": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal",
@@ -354,14 +362,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "df8ce9ad3204",
-   "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-   "published": "2026-12-03T17:50:49.000Z",
-   "coins": []
   }
  ]
 }
