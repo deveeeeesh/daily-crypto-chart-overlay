@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:25:50.039Z",
+ "updated": "2026-12-04T07:27:51.460Z",
  "items": [
   {
    "id": "bb50aece1a6b",
@@ -9,6 +9,16 @@
    "published": "2026-12-04T07:25:25.000Z",
    "coins": [
     "BTC"
+   ]
+  },
+  {
+   "id": "8a0e76dec2db",
+   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T07:17:55.000Z",
+   "coins": [
+    "ETH"
    ]
   },
   {
@@ -352,16 +362,6 @@
    "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
    "published": "2026-12-03T16:31:02.000Z",
    "coins": []
-  },
-  {
-   "id": "004aec876ada",
-   "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-   "published": "2026-12-03T16:30:00.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
