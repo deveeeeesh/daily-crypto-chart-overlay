@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T19:42:09.978Z",
+ "updated": "2026-12-04T19:52:12.688Z",
  "items": [
+  {
+   "id": "56836fd0c3d1",
+   "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
+   "published": "2026-12-04T19:50:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "aacbde5c2746",
    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
@@ -370,16 +380,6 @@
    "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T09:40:24.000Z",
    "coins": []
-  },
-  {
-   "id": "9c5dedd8ce93",
-   "title": "Jupiter users could see valid swap prices on Solana and still be unable to complete their trades",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/jupiter-users-could-see-valid-swap-prices-on-solana-and-still-be-unable-to-complete-their-trades/",
-   "published": "2026-12-04T08:30:04.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
