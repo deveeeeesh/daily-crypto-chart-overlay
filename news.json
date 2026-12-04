@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T16:51:09.990Z",
+ "updated": "2026-12-04T16:53:11.490Z",
  "items": [
+  {
+   "id": "c5197b1d4a5c",
+   "title": "Bitcoin fear sinks to near-record lows but history shows buying the panic could backfire",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-fear-sinks-to-near-record-lows-but-history-shows-buying-the-panic-could-backfire/",
+   "published": "2026-12-04T16:50:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "d6a445cde7c2",
    "title": "CFTC moves to cement sports betting oversight with public interest rule",
@@ -368,16 +378,6 @@
    "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T00:37:19.000Z",
    "coins": []
-  },
-  {
-   "id": "396559d8f731",
-   "title": "Bitcoin’s next confidence boost could come from AI companies revealing which attacks failed",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed/",
-   "published": "2026-12-04T00:10:48.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
