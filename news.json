@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:32:27.081Z",
+ "updated": "2026-12-04T11:42:35.183Z",
  "items": [
   {
    "id": "1ba2df597b5d",
@@ -114,14 +114,6 @@
    "coins": []
   },
   {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T06:00:00.000Z",
-   "coins": []
-  },
-  {
    "id": "8b23c621bc6e",
    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
    "source": "The Block",
@@ -219,6 +211,14 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T22:27:13.000Z",
+   "coins": []
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-03T22:21:25.000Z",
    "coins": []
   },
   {
