@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T16:00:57.261Z",
+ "updated": "2026-12-04T16:04:59.028Z",
  "items": [
+  {
+   "id": "f074a7227b10",
+   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T16:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "fca5e89c66c4",
    "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
@@ -366,16 +376,6 @@
    "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T22:27:13.000Z",
    "coins": []
-  },
-  {
-   "id": "464cf2abc3da",
-   "title": "BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-sees-3-7-billion-trading-frenzy-in-one-hour-as-btc-crashes-to-52000/",
-   "published": "2026-12-03T22:20:38.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
