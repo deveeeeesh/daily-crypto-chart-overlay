@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T20:22:22.599Z",
+ "updated": "2026-12-04T20:32:25.575Z",
  "items": [
+  {
+   "id": "c960c463b485",
+   "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
+   "published": "2026-12-04T20:30:40.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "aea7247ede78",
    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -369,16 +379,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
    "published": "2026-12-04T11:31:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "726a6fa87862",
-   "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
-   "published": "2026-12-04T11:00:31.000Z",
    "coins": [
     "BTC"
    ]
