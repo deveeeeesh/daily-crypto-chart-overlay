@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T08:01:56.668Z",
+ "updated": "2026-12-04T08:32:00.960Z",
  "items": [
+  {
+   "id": "9c5dedd8ce93",
+   "title": "Jupiter users could see valid swap prices on Solana and still be unable to complete their trades",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/jupiter-users-could-see-valid-swap-prices-on-solana-and-still-be-unable-to-complete-their-trades/",
+   "published": "2026-12-04T08:30:04.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "469328cb6f6f",
    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -351,16 +361,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
    "published": "2026-12-03T16:58:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c3020eade899",
-   "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T16:54:43.000Z",
    "coins": [
     "BTC"
    ]
