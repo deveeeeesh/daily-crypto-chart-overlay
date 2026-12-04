@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T16:04:59.028Z",
+ "updated": "2026-12-04T16:17:01.614Z",
  "items": [
+  {
+   "id": "f2d64b96c29d",
+   "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+   "published": "2026-12-04T16:16:47.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "f074a7227b10",
    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
@@ -367,14 +377,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data/",
    "published": "2026-12-03T22:50:13.000Z",
-   "coins": []
-  },
-  {
-   "id": "126c675c7884",
-   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T22:27:13.000Z",
    "coins": []
   }
  ]
