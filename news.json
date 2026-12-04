@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T08:32:00.960Z",
+ "updated": "2026-12-04T09:48:10.514Z",
  "items": [
+  {
+   "id": "36f5a82a41d5",
+   "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T09:40:24.000Z",
+   "coins": []
+  },
   {
    "id": "9c5dedd8ce93",
    "title": "Jupiter users could see valid swap prices on Solana and still be unable to complete their trades",
@@ -354,16 +362,6 @@
    "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T17:21:49.000Z",
    "coins": []
-  },
-  {
-   "id": "75679137f8d9",
-   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-   "published": "2026-12-03T16:58:47.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
