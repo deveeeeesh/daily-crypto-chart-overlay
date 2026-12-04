@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T17:11:34.023Z",
+ "updated": "2026-12-04T17:25:37.497Z",
  "items": [
+  {
+   "id": "389bc73a12f1",
+   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T17:18:57.000Z",
+   "coins": []
+  },
   {
    "id": "257a62cf58d1",
    "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
@@ -371,14 +379,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/",
    "published": "2026-12-04T02:10:59.000Z",
-   "coins": []
-  },
-  {
-   "id": "c2c0622219c6",
-   "title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers/",
-   "published": "2026-12-04T01:20:00.000Z",
    "coins": []
   }
  ]
