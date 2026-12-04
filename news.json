@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T17:55:45.316Z",
+ "updated": "2026-12-04T18:01:47.986Z",
  "items": [
+  {
+   "id": "6227c2c09c7e",
+   "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+   "published": "2026-12-04T18:00:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "555220d9d68b",
    "title": "CFTC sets out public-interest test for prediction markets",
@@ -364,16 +374,6 @@
   {
    "id": "934c9b284966",
    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T04:52:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f288326bbc17",
-   "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T04:52:59.000Z",
