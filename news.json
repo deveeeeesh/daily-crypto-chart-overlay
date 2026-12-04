@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T06:57:44.816Z",
+ "updated": "2026-12-04T07:11:47.482Z",
  "items": [
+  {
+   "id": "e2979a9f03b0",
+   "title": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury/",
+   "published": "2026-12-04T07:10:15.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -351,14 +359,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
    "published": "2026-12-03T16:14:36.000Z",
-   "coins": []
-  },
-  {
-   "id": "9416c0b52445",
-   "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
-   "published": "2026-12-03T16:00:00.000Z",
    "coins": []
   }
  ]
