@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T11:02:22.930Z",
+ "updated": "2026-12-04T11:32:27.081Z",
  "items": [
+  {
+   "id": "1ba2df597b5d",
+   "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+   "published": "2026-12-04T11:31:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "726a6fa87862",
    "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
@@ -353,14 +363,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T18:49:01.000Z",
-   "coins": []
-  },
-  {
-   "id": "66d3953420b4",
-   "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
-   "published": "2026-12-03T18:36:02.000Z",
    "coins": []
   }
  ]
