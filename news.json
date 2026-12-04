@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T20:48:30.424Z",
+ "updated": "2026-12-04T21:06:34.406Z",
  "items": [
+  {
+   "id": "ef11789c30aa",
+   "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+   "published": "2026-12-04T21:05:03.000Z",
+   "coins": []
+  },
   {
    "id": "1cde171b40ff",
    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
@@ -370,16 +378,6 @@
    "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T12:38:40.000Z",
    "coins": []
-  },
-  {
-   "id": "cf1aafc350f4",
-   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-   "published": "2026-12-04T12:27:35.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
