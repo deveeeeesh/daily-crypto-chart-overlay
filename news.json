@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T07:27:51.460Z",
+ "updated": "2026-12-04T08:01:56.668Z",
  "items": [
+  {
+   "id": "469328cb6f6f",
+   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T07:52:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "bb50aece1a6b",
    "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
@@ -354,14 +364,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "7f07bfdbefe1",
-   "title": "This Week, Crypto Remembered What Its Name Means",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-   "published": "2026-12-03T16:31:02.000Z",
-   "coins": []
   }
  ]
 }
