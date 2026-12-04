@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T12:22:42.805Z",
+ "updated": "2026-12-04T12:28:44.686Z",
  "items": [
+  {
+   "id": "cf1aafc350f4",
+   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+   "published": "2026-12-04T12:27:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "c1de89b6aaa6",
    "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
@@ -357,14 +367,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-03T20:19:09.000Z",
-   "coins": []
-  },
-  {
-   "id": "d0716f80b46e",
-   "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
-   "published": "2026-12-03T20:12:56.000Z",
    "coins": []
   }
  ]
