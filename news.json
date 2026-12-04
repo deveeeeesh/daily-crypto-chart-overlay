@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T15:50:54.730Z",
+ "updated": "2026-12-04T16:00:57.261Z",
  "items": [
+  {
+   "id": "fca5e89c66c4",
+   "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+   "published": "2026-12-04T16:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2ffdec69d488",
    "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
@@ -363,16 +373,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-sees-3-7-billion-trading-frenzy-in-one-hour-as-btc-crashes-to-52000/",
    "published": "2026-12-03T22:20:38.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0ccbcc741a85",
-   "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
-   "published": "2026-12-03T22:13:44.000Z",
    "coins": [
     "BTC"
    ]
