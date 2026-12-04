@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T18:17:52.735Z",
+ "updated": "2026-12-04T18:23:54.806Z",
  "items": [
+  {
+   "id": "7b5ab2a1dcd8",
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "published": "2026-12-04T18:22:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "d274bf29715a",
    "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
@@ -370,16 +380,6 @@
    "link": "https://cryptoslate.com/zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury/",
    "published": "2026-12-04T07:10:15.000Z",
    "coins": []
-  },
-  {
-   "id": "8b23c621bc6e",
-   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-   "published": "2026-12-04T06:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
