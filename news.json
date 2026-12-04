@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T09:48:10.514Z",
+ "updated": "2026-12-04T09:52:12.423Z",
  "items": [
+  {
+   "id": "ffe6893904a3",
+   "title": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal/",
+   "published": "2026-12-04T09:50:27.000Z",
+   "coins": []
+  },
   {
    "id": "36f5a82a41d5",
    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
@@ -353,14 +361,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
    "published": "2026-12-03T17:50:49.000Z",
-   "coins": []
-  },
-  {
-   "id": "d0aa3e52ba0e",
-   "title": "Who gets paid when stablecoins reach Jamaica?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T17:21:49.000Z",
    "coins": []
   }
  ]
