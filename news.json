@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:42:35.183Z",
+ "updated": "2026-12-04T11:48:36.979Z",
  "items": [
   {
    "id": "1ba2df597b5d",
@@ -119,6 +119,16 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
    "published": "2026-12-04T06:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f288326bbc17",
+   "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T04:52:59.000Z",
    "coins": [
     "BTC"
    ]
@@ -356,14 +366,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "8900f4614b18",
-   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T18:49:01.000Z",
-   "coins": []
   }
  ]
 }
