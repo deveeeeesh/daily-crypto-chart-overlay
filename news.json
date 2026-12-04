@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T20:02:17.263Z",
+ "updated": "2026-12-04T20:08:19.258Z",
  "items": [
+  {
+   "id": "aea05953fa4c",
+   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "published": "2026-12-04T20:06:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1b12a33a27f5",
    "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
@@ -371,16 +381,6 @@
    "published": "2026-12-04T10:54:21.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "9508945e6cbc",
-   "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
-   "published": "2026-12-04T10:52:21.000Z",
-   "coins": [
-    "USDC"
    ]
   }
  ]
