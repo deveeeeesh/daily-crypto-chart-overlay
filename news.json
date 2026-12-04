@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T16:17:01.614Z",
+ "updated": "2026-12-04T16:29:04.798Z",
  "items": [
+  {
+   "id": "28fcaadb6df3",
+   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+   "published": "2026-12-04T16:28:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f2d64b96c29d",
    "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
@@ -370,14 +380,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "f8f0be88b5aa",
-   "title": "An iPhone with 12 GB of RAM handled an AI workload spanning 69.5 GB of data",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data/",
-   "published": "2026-12-03T22:50:13.000Z",
-   "coins": []
   }
  ]
 }
