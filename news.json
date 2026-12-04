@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T11:52:38.705Z",
+ "updated": "2026-12-04T12:22:42.805Z",
  "items": [
+  {
+   "id": "c1de89b6aaa6",
+   "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think/",
+   "published": "2026-12-04T12:20:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1ba2df597b5d",
    "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
@@ -356,16 +366,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
    "published": "2026-12-03T20:12:56.000Z",
    "coins": []
-  },
-  {
-   "id": "e8f7aedc9fac",
-   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-   "published": "2026-12-03T19:38:02.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
