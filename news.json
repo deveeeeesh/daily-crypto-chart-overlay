@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T16:29:04.798Z",
+ "updated": "2026-12-04T16:51:09.990Z",
  "items": [
+  {
+   "id": "d6a445cde7c2",
+   "title": "CFTC moves to cement sports betting oversight with public interest rule",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+   "published": "2026-12-04T16:49:11.000Z",
+   "coins": []
+  },
   {
    "id": "28fcaadb6df3",
    "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
@@ -13,7 +21,7 @@
   },
   {
    "id": "f2d64b96c29d",
-   "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+   "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
    "published": "2026-12-04T16:16:47.000Z",
@@ -367,16 +375,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoins-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed/",
    "published": "2026-12-04T00:10:48.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0eacce7ccc4d",
-   "title": "Bitcoin untouched since 2009 moves one day after NSA quantum security warning",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-untouched-since-2009-moves-one-day-after-nsa-quantum-security-warning/",
-   "published": "2026-12-03T23:40:42.000Z",
    "coins": [
     "BTC"
    ]
