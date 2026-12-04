@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-04T10:54:20.980Z",
+ "updated": "2026-12-04T11:02:22.930Z",
  "items": [
+  {
+   "id": "726a6fa87862",
+   "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
+   "published": "2026-12-04T11:00:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5dc85e15db24",
+   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T10:54:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9508945e6cbc",
    "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
@@ -342,26 +362,6 @@
    "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
    "published": "2026-12-03T18:36:02.000Z",
    "coins": []
-  },
-  {
-   "id": "79b0999bf452",
-   "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-03T18:06:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0f80bd9719e0",
-   "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-   "published": "2026-12-03T18:04:54.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
