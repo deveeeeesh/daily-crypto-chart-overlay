@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T17:37:41.067Z",
+ "updated": "2026-12-04T17:55:45.316Z",
  "items": [
+  {
+   "id": "555220d9d68b",
+   "title": "CFTC sets out public-interest test for prediction markets",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T17:48:49.000Z",
+   "coins": []
+  },
   {
    "id": "a3b5554d7cb4",
    "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
@@ -369,16 +377,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T04:52:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ce0f60f3b62b",
-   "title": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed/",
-   "published": "2026-12-04T04:30:36.000Z",
    "coins": [
     "BTC"
    ]
