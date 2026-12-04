@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T19:58:15.565Z",
+ "updated": "2026-12-04T20:02:17.263Z",
  "items": [
+  {
+   "id": "1b12a33a27f5",
+   "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+   "published": "2026-12-04T20:00:48.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "22d074e514af",
+   "title": "Token Terminal to acquire Artemis’ crypto data business",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T19:52:10.000Z",
+   "coins": []
+  },
   {
    "id": "d2a0de942357",
    "title": "Token Terminal to acquire Artemis’s crypto data business",
@@ -364,22 +382,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "8a594f644575",
-   "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-   "published": "2026-12-04T10:36:15.000Z",
-   "coins": []
-  },
-  {
-   "id": "ffe6893904a3",
-   "title": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal/",
-   "published": "2026-12-04T09:50:27.000Z",
-   "coins": []
   }
  ]
 }
