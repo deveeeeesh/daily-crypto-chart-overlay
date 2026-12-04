@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T21:06:34.406Z",
+ "updated": "2026-12-04T21:24:37.875Z",
  "items": [
+  {
+   "id": "f36b51a35d8c",
+   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T21:18:52.000Z",
+   "coins": []
+  },
   {
    "id": "ef11789c30aa",
    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
@@ -370,14 +378,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "6cb0476d00c9",
-   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T12:38:40.000Z",
-   "coins": []
   }
  ]
 }
