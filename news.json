@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T20:38:27.709Z",
+ "updated": "2026-12-04T20:48:30.424Z",
  "items": [
+  {
+   "id": "1cde171b40ff",
+   "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T20:39:45.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "8fb548ab5c63",
    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
@@ -367,16 +377,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
    "published": "2026-12-04T12:27:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c1de89b6aaa6",
-   "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think/",
-   "published": "2026-12-04T12:20:42.000Z",
    "coins": [
     "BTC"
    ]
