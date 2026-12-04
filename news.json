@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T19:18:04.038Z",
+ "updated": "2026-12-04T19:22:05.942Z",
  "items": [
+  {
+   "id": "f1bfb69fcfdc",
+   "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
+   "published": "2026-12-04T19:20:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7f721f0ea4ed",
    "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
@@ -369,16 +379,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T07:52:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bb50aece1a6b",
-   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-   "published": "2026-12-04T07:25:25.000Z",
    "coins": [
     "BTC"
    ]
