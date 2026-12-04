@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-04T21:24:37.875Z",
+ "updated": "2026-12-04T23:09:31.154Z",
  "items": [
+  {
+   "id": "b6a131d9d7f1",
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "published": "2026-12-04T22:50:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3e44390bf764",
+   "title": "Hyperliquid says its blockchain architecture could make quantum security migration easier",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/hyperliquid-says-its-blockchain-architecture-could-make-quantum-security-migration-easier/",
+   "published": "2026-12-04T22:50:36.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "a1cbbdc40fd5",
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T22:46:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T22:28:34.000Z",
+   "coins": []
+  },
+  {
+   "id": "9a1335ab54a1",
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "published": "2026-12-04T22:13:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "79c42c57b32f",
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+   "published": "2026-12-04T22:06:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "85c830001c43",
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T21:48:33.000Z",
+   "coins": []
+  },
+  {
+   "id": "0ae37733c178",
+   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+   "published": "2026-12-04T21:46:45.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "d6ab4c250827",
+   "title": "Uber now offers two driverless robotaxi fleets in Las Vegas without charging riders extra",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/uber-now-offers-two-driverless-robotaxi-fleets-in-las-vegas-without-charging-riders-extra/",
+   "published": "2026-12-04T21:40:36.000Z",
+   "coins": []
+  },
   {
    "id": "f36b51a35d8c",
    "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
@@ -291,92 +375,6 @@
    "published": "2026-12-04T15:41:36.000Z",
    "coins": [
     "HYPE"
-   ]
-  },
-  {
-   "id": "ae403207ae6e",
-   "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
-   "published": "2026-12-04T15:30:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0c3c510cf2e6",
-   "title": "AI researchers just found a way around one of the hidden costs of building smarter agents",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai2s-research-agents-scored-higher-on-live-web-tests-after-training-on-saved-pages/",
-   "published": "2026-12-04T14:20:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "7e1d132aa01b",
-   "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-   "published": "2026-12-04T13:59:19.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "78e861dc72d6",
-   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T13:49:00.000Z",
-   "coins": [
-    "HYPE"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T13:27:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "79be993280a2",
-   "title": "Bitcoin mining revenue fell short of the Antminer S21’s power bill at 6 cents per kWh",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-mining-revenue-fell-short-of-the-antminer-s21s-power-bill-at-6-cents-per-kwh/",
-   "published": "2026-12-04T13:20:23.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "720e54603fd0",
-   "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-   "published": "2026-12-04T13:17:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e003ce5f3038",
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T13:01:00.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "b86b2de81077",
-   "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-   "published": "2026-12-04T12:39:57.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
