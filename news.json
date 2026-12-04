@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T17:25:37.497Z",
+ "updated": "2026-12-04T17:37:41.067Z",
  "items": [
+  {
+   "id": "a3b5554d7cb4",
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "published": "2026-12-04T17:36:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "389bc73a12f1",
    "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
@@ -372,14 +382,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "8fec084c209a",
-   "title": "South Korea delays its 22% crypto tax until 2029 but transaction reporting starts in 2027",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/",
-   "published": "2026-12-04T02:10:59.000Z",
-   "coins": []
   }
  ]
 }
