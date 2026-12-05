@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T07:30:05.788Z",
+ "updated": "2026-12-05T07:54:10.072Z",
  "items": [
+  {
+   "id": "066e8b3ba4c5",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T07:46:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "8aecf89bb861",
    "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
@@ -363,16 +373,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T17:02:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "330e37fd06c7",
-   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-   "published": "2026-12-04T16:57:10.000Z",
    "coins": [
     "BTC"
    ]
