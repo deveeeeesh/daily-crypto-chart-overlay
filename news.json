@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-05T12:02:45.357Z",
+ "updated": "2026-12-05T17:05:41.175Z",
  "items": [
+  {
+   "id": "1f532cde7737",
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "published": "2026-12-05T17:01:02.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "8779d3263043",
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "published": "2026-12-05T16:46:36.000Z",
+   "coins": []
+  },
+  {
+   "id": "fd03d5fb54f8",
+   "title": "AI data centers are reserving electricity years in advance, and households could end up paying for forecasting mistakes",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ohio-data-center-power-costs/",
+   "published": "2026-12-05T16:10:13.000Z",
+   "coins": []
+  },
+  {
+   "id": "0e21ba407479",
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+   "published": "2026-12-05T16:01:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "bc14fc2cab54",
+   "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/",
+   "published": "2026-12-05T15:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T14:31:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "466e4550d8bf",
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T14:23:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "5bb62a2db911",
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "published": "2026-12-05T14:01:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "20d4d59724c1",
+   "title": "I called a $49,000 Bitcoin bottom. It fell below $42,000",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
+   "published": "2026-12-05T14:00:25.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "ecd207310bee",
    "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
@@ -166,14 +246,6 @@
    ]
   },
   {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T22:28:34.000Z",
-   "coins": []
-  },
-  {
    "id": "9a1335ab54a1",
    "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
    "source": "The Block",
@@ -300,82 +372,6 @@
    "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T19:52:10.000Z",
    "coins": []
-  },
-  {
-   "id": "d2a0de942357",
-   "title": "Token Terminal to acquire Artemis’s crypto data business",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T19:52:10.000Z",
-   "coins": []
-  },
-  {
-   "id": "56836fd0c3d1",
-   "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
-   "published": "2026-12-04T19:50:56.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "aacbde5c2746",
-   "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
-   "published": "2026-12-04T19:40:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "f1bfb69fcfdc",
-   "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
-   "published": "2026-12-04T19:20:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7f721f0ea4ed",
-   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-   "published": "2026-12-04T19:15:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e69ecfed7e89",
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-   "published": "2026-12-04T18:44:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7b5ab2a1dcd8",
-   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-   "published": "2026-12-04T18:22:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d274bf29715a",
-   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-   "published": "2026-12-04T18:15:47.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
