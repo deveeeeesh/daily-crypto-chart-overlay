@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T10:30:32.262Z",
+ "updated": "2026-12-05T11:02:37.163Z",
  "items": [
+  {
+   "id": "a07d83c067e9",
+   "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+   "published": "2026-12-05T11:00:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "a4dd3a92d087",
    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -366,14 +376,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "555220d9d68b",
-   "title": "CFTC sets out public-interest test for prediction markets",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T17:48:49.000Z",
-   "coins": []
   }
  ]
 }
