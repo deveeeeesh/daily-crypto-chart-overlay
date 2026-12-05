@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:06:34.980Z",
+ "updated": "2026-12-05T22:14:37.083Z",
  "items": [
   {
    "id": "55a027d3331f",
@@ -279,16 +279,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T22:46:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a1335ab54a1",
-   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-   "published": "2026-12-04T22:13:31.000Z",
    "coins": [
     "BTC"
    ]
