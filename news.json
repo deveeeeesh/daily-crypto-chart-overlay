@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T08:42:17.246Z",
+ "updated": "2026-12-05T10:12:29.090Z",
  "items": [
+  {
+   "id": "6b118104df1d",
+   "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
+   "published": "2026-12-05T10:10:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7d9349dbc363",
    "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
@@ -366,14 +376,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "389bc73a12f1",
-   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T17:18:57.000Z",
-   "coins": []
   }
  ]
 }
