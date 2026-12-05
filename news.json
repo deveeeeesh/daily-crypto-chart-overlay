@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-05T07:54:10.072Z",
+ "updated": "2026-12-05T08:42:17.246Z",
  "items": [
+  {
+   "id": "7d9349dbc363",
+   "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-boom-dot-com-lessons/",
+   "published": "2026-12-05T08:40:41.000Z",
+   "coins": []
+  },
   {
    "id": "066e8b3ba4c5",
    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -366,16 +374,6 @@
    "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T17:18:57.000Z",
    "coins": []
-  },
-  {
-   "id": "257a62cf58d1",
-   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T17:02:57.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
