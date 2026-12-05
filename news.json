@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T18:21:49.731Z",
+ "updated": "2026-12-05T19:27:57.242Z",
  "items": [
+  {
+   "id": "5887a149d94a",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "published": "2026-12-05T19:26:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "79a48e9e6453",
    "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
@@ -361,16 +371,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
    "published": "2026-12-04T20:06:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1b12a33a27f5",
-   "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
-   "published": "2026-12-04T20:00:48.000Z",
    "coins": [
     "BTC"
    ]
