@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-05T10:12:29.090Z",
+ "updated": "2026-12-05T10:30:32.262Z",
  "items": [
+  {
+   "id": "a4dd3a92d087",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T10:23:00.000Z",
+   "coins": []
+  },
   {
    "id": "6b118104df1d",
    "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
@@ -366,16 +374,6 @@
    "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T17:48:49.000Z",
    "coins": []
-  },
-  {
-   "id": "a3b5554d7cb4",
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-   "published": "2026-12-04T17:36:03.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
