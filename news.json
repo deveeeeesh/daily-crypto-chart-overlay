@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:42:29.404Z",
+ "updated": "2026-12-05T21:48:31.018Z",
  "items": [
   {
    "id": "55a027d3331f",
@@ -310,16 +310,6 @@
    "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T21:48:33.000Z",
    "coins": []
-  },
-  {
-   "id": "0ae37733c178",
-   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-   "published": "2026-12-04T21:46:45.000Z",
-   "coins": [
-    "HYPE"
-   ]
   }
  ]
 }
