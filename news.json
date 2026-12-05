@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T00:51:45.306Z",
+ "updated": "2026-12-05T01:50:14.032Z",
  "items": [
+  {
+   "id": "95f1d304856d",
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "published": "2026-12-05T01:48:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0fb0dc9d9316",
    "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
@@ -362,16 +372,6 @@
    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T16:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fca5e89c66c4",
-   "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
    "published": "2026-12-04T16:00:00.000Z",
    "coins": [
     "BTC"
