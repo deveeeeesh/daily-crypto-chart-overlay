@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T01:50:14.032Z",
+ "updated": "2026-12-05T02:12:17.897Z",
  "items": [
+  {
+   "id": "4b31116ad8ca",
+   "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
+   "published": "2026-12-05T02:10:22.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "95f1d304856d",
    "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
@@ -365,16 +375,6 @@
    "published": "2026-12-04T16:16:47.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "f074a7227b10",
-   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T16:00:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
