@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:06:09.886Z",
+ "updated": "2026-12-05T20:16:12.048Z",
  "items": [
   {
    "id": "5887a149d94a",
@@ -351,16 +351,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
    "published": "2026-12-04T20:30:40.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "aea7247ede78",
-   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T20:15:03.000Z",
    "coins": [
     "BTC"
    ]
