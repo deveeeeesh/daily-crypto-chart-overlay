@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:20:23.758Z",
+ "updated": "2026-12-05T21:30:25.832Z",
  "items": [
   {
    "id": "5887a149d94a",
@@ -87,6 +87,16 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
    "published": "2026-12-05T14:01:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "379228366ae9",
+   "title": "Why I called $49,000 for Bitcoin last year before any of this AI cryptography panic",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
+   "published": "2026-12-05T14:00:25.000Z",
    "coins": [
     "BTC"
    ]
