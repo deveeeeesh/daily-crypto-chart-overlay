@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:38:16.481Z",
+ "updated": "2026-12-05T20:40:17.797Z",
  "items": [
   {
    "id": "5887a149d94a",
@@ -326,16 +326,6 @@
    "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
    "published": "2026-12-04T21:05:03.000Z",
    "coins": []
-  },
-  {
-   "id": "1cde171b40ff",
-   "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T20:39:45.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
