@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:48:31.018Z",
+ "updated": "2026-12-05T21:50:32.312Z",
  "items": [
   {
    "id": "55a027d3331f",
@@ -302,14 +302,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "85c830001c43",
-   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T21:48:33.000Z",
-   "coins": []
   }
  ]
 }
