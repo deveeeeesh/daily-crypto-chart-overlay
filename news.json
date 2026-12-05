@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:27:57.242Z",
+ "updated": "2026-12-05T20:06:09.886Z",
  "items": [
   {
    "id": "5887a149d94a",
@@ -361,16 +361,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-04T20:15:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "aea05953fa4c",
-   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-   "published": "2026-12-04T20:06:06.000Z",
    "coins": [
     "BTC"
    ]
