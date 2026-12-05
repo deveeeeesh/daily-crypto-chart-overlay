@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-05T04:51:04.151Z",
+ "updated": "2026-12-05T04:53:05.715Z",
  "items": [
+  {
+   "id": "c49eae80d755",
+   "title": "AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
+   "published": "2026-12-05T04:50:14.000Z",
+   "coins": []
+  },
   {
    "id": "6be3ba657d2b",
    "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
@@ -368,14 +376,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "d6a445cde7c2",
-   "title": "CFTC moves to cement sports betting oversight with public interest rule",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-   "published": "2026-12-04T16:49:11.000Z",
-   "coins": []
   }
  ]
 }
