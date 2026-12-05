@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T17:05:41.175Z",
+ "updated": "2026-12-05T18:21:49.731Z",
  "items": [
+  {
+   "id": "79a48e9e6453",
+   "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+   "published": "2026-12-05T18:20:37.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1f532cde7737",
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
@@ -364,14 +374,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "22d074e514af",
-   "title": "Token Terminal to acquire Artemis’ crypto data business",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T19:52:10.000Z",
-   "coins": []
   }
  ]
 }
