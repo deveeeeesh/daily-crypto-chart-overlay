@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T12:00:25.030Z",
+ "updated": "2026-12-06T12:08:27.160Z",
  "items": [
+  {
+   "id": "df1b178031e9",
+   "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+   "published": "2026-12-06T12:05:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "ce9638621b17",
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
