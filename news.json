@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T04:50:59.324Z",
+ "updated": "2026-12-06T07:18:24.877Z",
  "items": [
+  {
+   "id": "da24cc34b941",
+   "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
+   "published": "2026-12-06T06:30:18.000Z",
+   "coins": []
+  },
   {
    "id": "eb92c9647868",
    "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
@@ -211,16 +219,6 @@
    "published": "2026-12-05T07:46:00.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "8aecf89bb861",
-   "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
-   "published": "2026-12-05T06:30:07.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
