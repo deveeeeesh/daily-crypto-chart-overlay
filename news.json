@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:12:08.480Z",
+ "updated": "2026-12-06T10:24:10.659Z",
  "items": [
   {
    "id": "ff9428be10ea",
@@ -220,14 +220,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "a4dd3a92d087",
-   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-05T10:23:00.000Z",
-   "coins": []
   }
  ]
 }
