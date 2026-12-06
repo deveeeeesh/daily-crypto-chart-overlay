@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T20:43:06.874Z",
+ "updated": "2026-12-06T21:13:10.321Z",
  "items": [
+  {
+   "id": "6b13528ac4f9",
+   "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+   "published": "2026-12-06T21:10:09.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "7b3ea29f2812",
    "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
