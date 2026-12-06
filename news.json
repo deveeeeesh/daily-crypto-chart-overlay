@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:12:51.074Z",
+ "updated": "2026-12-06T19:26:55.990Z",
  "items": [
   {
    "id": "f4ce2033a177",
@@ -242,16 +242,6 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "published": "2026-12-05T21:31:28.000Z",
    "coins": []
-  },
-  {
-   "id": "5887a149d94a",
-   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-   "published": "2026-12-05T19:26:21.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
