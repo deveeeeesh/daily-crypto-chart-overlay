@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:50:08.715Z",
+ "updated": "2026-12-06T02:12:13.467Z",
  "items": [
   {
    "id": "b26f9e5f2966",
@@ -231,16 +231,6 @@
    "published": "2026-12-05T03:30:42.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "4b31116ad8ca",
-   "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
-   "published": "2026-12-05T02:10:22.000Z",
-   "coins": [
-    "SOL"
    ]
   }
  ]
