@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:32:55.682Z",
+ "updated": "2026-12-06T04:50:59.324Z",
  "items": [
   {
    "id": "eb92c9647868",
@@ -222,14 +222,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "c49eae80d755",
-   "title": "AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
-   "published": "2026-12-05T04:50:14.000Z",
-   "coins": []
   }
  ]
 }
