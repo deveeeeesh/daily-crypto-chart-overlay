@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T20:15:03.078Z",
+ "updated": "2026-12-06T20:43:06.874Z",
  "items": [
+  {
+   "id": "7b3ea29f2812",
+   "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
+   "published": "2026-12-06T20:40:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2f7bfc929340",
    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
