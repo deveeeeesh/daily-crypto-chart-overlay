@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:42:04.676Z",
+ "updated": "2026-12-06T10:12:08.480Z",
  "items": [
   {
    "id": "ff9428be10ea",
@@ -228,16 +228,6 @@
    "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-05T10:23:00.000Z",
    "coins": []
-  },
-  {
-   "id": "6b118104df1d",
-   "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
-   "published": "2026-12-05T10:10:21.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
