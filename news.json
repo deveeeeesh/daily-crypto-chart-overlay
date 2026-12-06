@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T19:26:55.990Z",
+ "updated": "2026-12-06T20:13:00.961Z",
  "items": [
+  {
+   "id": "446b42504138",
+   "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
+   "published": "2026-12-06T20:10:56.000Z",
+   "coins": []
+  },
   {
    "id": "f4ce2033a177",
    "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
