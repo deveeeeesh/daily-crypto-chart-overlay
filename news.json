@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T08:42:58.310Z",
+ "updated": "2026-12-06T09:42:04.676Z",
  "items": [
+  {
+   "id": "ff9428be10ea",
+   "title": "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
+   "published": "2026-12-06T09:40:43.000Z",
+   "coins": []
+  },
   {
    "id": "1b6a408a1baa",
    "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
