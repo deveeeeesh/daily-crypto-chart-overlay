@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:39:23.200Z",
+ "updated": "2026-12-06T23:15:33.181Z",
  "items": [
   {
    "id": "62784a608f53",
@@ -287,16 +287,6 @@
    "published": "2026-12-05T23:30:00.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "e5bad9b10004",
-   "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
-   "published": "2026-12-05T22:50:49.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
