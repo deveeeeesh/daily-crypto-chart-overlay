@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:32:17.522Z",
+ "updated": "2026-12-06T03:30:46.021Z",
  "items": [
   {
    "id": "ca9d18be1792",
@@ -227,16 +227,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
    "published": "2026-12-05T04:31:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "104c44929480",
-   "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
-   "published": "2026-12-05T03:30:42.000Z",
    "coins": [
     "BTC"
    ]
