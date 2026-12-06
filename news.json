@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T07:52:31.750Z",
+ "updated": "2026-12-06T08:42:58.310Z",
  "items": [
+  {
+   "id": "1b6a408a1baa",
+   "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+   "published": "2026-12-06T08:40:52.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7cdfb09fecde",
    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
@@ -220,14 +230,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "7d9349dbc363",
-   "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-boom-dot-com-lessons/",
-   "published": "2026-12-05T08:40:41.000Z",
-   "coins": []
   }
  ]
 }
