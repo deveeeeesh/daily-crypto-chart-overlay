@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T03:30:46.021Z",
+ "updated": "2026-12-06T04:32:55.682Z",
  "items": [
+  {
+   "id": "eb92c9647868",
+   "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
+   "published": "2026-12-06T04:30:35.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "ca9d18be1792",
    "title": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market",
@@ -220,16 +230,6 @@
    "link": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
    "published": "2026-12-05T04:50:14.000Z",
    "coins": []
-  },
-  {
-   "id": "6be3ba657d2b",
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "published": "2026-12-05T04:31:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
