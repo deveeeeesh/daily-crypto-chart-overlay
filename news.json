@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:00:31.405Z",
+ "updated": "2026-12-06T17:02:33.254Z",
  "items": [
   {
    "id": "dea4b62b6243",
@@ -221,16 +221,6 @@
    "published": "2026-12-05T18:20:37.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "1f532cde7737",
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-   "published": "2026-12-05T17:01:02.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
