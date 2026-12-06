@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:13:10.321Z",
+ "updated": "2026-12-06T21:33:13.475Z",
  "items": [
   {
    "id": "6b13528ac4f9",
@@ -272,14 +272,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "55a027d3331f",
-   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-   "published": "2026-12-05T21:31:28.000Z",
-   "coins": []
   }
  ]
 }
