@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T21:33:13.475Z",
+ "updated": "2026-12-06T21:55:16.506Z",
  "items": [
+  {
+   "id": "8d4da597fa89",
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "published": "2026-12-06T21:53:21.000Z",
+   "coins": []
+  },
   {
    "id": "6b13528ac4f9",
    "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
