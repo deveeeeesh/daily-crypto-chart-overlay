@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:47:35.505Z",
+ "updated": "2026-12-07T12:07:39.545Z",
  "items": [
   {
    "id": "7fc174f4542c",
@@ -355,16 +355,6 @@
    "link": "https://cryptoslate.com/ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs/",
    "published": "2026-12-06T13:10:52.000Z",
    "coins": []
-  },
-  {
-   "id": "df1b178031e9",
-   "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
-   "published": "2026-12-06T12:05:47.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
