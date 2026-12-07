@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:52:31.062Z",
+ "updated": "2026-12-07T09:42:39.596Z",
  "items": [
   {
    "id": "384761ab9aad",
@@ -280,14 +280,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-06T10:40:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "ff9428be10ea",
-   "title": "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
-   "published": "2026-12-06T09:40:43.000Z",
    "coins": []
   }
  ]
