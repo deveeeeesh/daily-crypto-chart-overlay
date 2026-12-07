@@ -1,12 +1,358 @@
 {
- "updated": "2026-12-07T13:32:01.730Z",
+ "updated": "2026-12-07T21:45:53.373Z",
  "items": [
+  {
+   "id": "2d2f1470f0bf",
+   "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
+   "published": "2026-12-07T21:40:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ea3caddc75c2",
+   "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+   "published": "2026-12-07T21:36:04.000Z",
+   "coins": []
+  },
+  {
+   "id": "8ba3c12399eb",
+   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T21:21:48.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "db21eaacc6f2",
+   "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+   "published": "2026-12-07T21:01:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "1a2c5b375d5a",
+   "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+   "published": "2026-12-07T20:41:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "c0622d0a7f8e",
+   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+   "published": "2026-12-07T20:33:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3f45c62801a1",
+   "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research/",
+   "published": "2026-12-07T20:30:21.000Z",
+   "coins": []
+  },
+  {
+   "id": "e02eb257a3b7",
+   "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T20:21:25.000Z",
+   "coins": []
+  },
+  {
+   "id": "90e76ccf1596",
+   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T19:56:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "605043037834",
+   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+   "published": "2026-12-07T19:33:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "6b9a6f987f85",
+   "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+   "published": "2026-12-07T19:33:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b5ccfde81f28",
+   "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo/",
+   "published": "2026-12-07T19:30:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "222d4b1bc41c",
+   "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+   "published": "2026-12-07T19:02:09.000Z",
+   "coins": []
+  },
+  {
+   "id": "ae6978c6bdbd",
+   "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
+   "published": "2026-12-07T18:55:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c6ee3a6777ad",
+   "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+   "published": "2026-12-07T18:40:03.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "id": "1b5c6d2dce50",
+   "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T18:29:37.000Z",
+   "coins": []
+  },
+  {
+   "id": "462673dcc820",
+   "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
+   "published": "2026-12-07T18:25:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2d5e51362959",
+   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+   "published": "2026-12-07T18:16:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "630773a8e740",
+   "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+   "published": "2026-12-07T17:46:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "061d6b72f375",
+   "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/",
+   "published": "2026-12-07T17:20:45.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "69f35c3138ce",
+   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T17:17:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "536d9677c04d",
+   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T16:52:29.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
+  {
+   "id": "ace131da3c15",
+   "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+   "published": "2026-12-07T16:46:42.000Z",
+   "coins": []
+  },
+  {
+   "id": "221175f92042",
+   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+   "published": "2026-12-07T16:46:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d80ba890f9ab",
+   "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+   "published": "2026-12-07T16:30:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "25f0ad461d10",
+   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+   "published": "2026-12-07T16:25:06.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "167df627c757",
+   "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/vitalik-buterin-says-ai-doesnt-need-to-break-cryptography-to-put-crypto-at-risk/",
+   "published": "2026-12-07T16:20:57.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "6d255f7f82a0",
+   "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+   "published": "2026-12-07T16:17:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f3b7241380f7",
+   "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+   "published": "2026-12-07T15:38:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d018070a40d3",
+   "title": "Michael Saylor opposes freezing anyone’s Bitcoin as quantum security debate heats up",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/michael-saylor-opposes-freezing-anyones-bitcoin-as-quantum-security-debate-heats-up/",
+   "published": "2026-12-07T15:00:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8c8d8904d8ea",
+   "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+   "published": "2026-12-07T14:56:59.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "f84bf15e1323",
+   "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+   "published": "2026-12-07T14:37:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T14:10:09.000Z",
+   "coins": []
+  },
+  {
+   "id": "d8e26ebf92a8",
+   "title": "Kraken’s Tesla and Nvidia futures can cost you money over the weekend",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/kraken-stock-futures-funding-weekend/",
+   "published": "2026-12-07T14:00:34.000Z",
+   "coins": []
+  },
+  {
+   "id": "d9636b04a662",
+   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+   "published": "2026-12-07T13:51:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "42246cdc429d",
+   "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T13:51:07.000Z",
+   "coins": []
+  },
   {
    "id": "12a894d3f148",
    "title": "Bitcoin rebounds 19% from its weekend low, then slips back below $48,000",
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-rebounds-19-from-its-weekend-low-then-slips-back-below-48000/",
    "published": "2026-12-07T13:30:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7c8f7d66ceae",
+   "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T13:29:45.000Z",
    "coins": [
     "BTC"
    ]
@@ -30,345 +376,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e681ef1cc370",
-   "title": "Binance and Coinbase resume ApeCoin transfers but a $9.9 million exploit leaves ApeChain users stranded",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded/",
-   "published": "2026-12-07T13:00:19.000Z",
-   "coins": []
-  },
-  {
-   "id": "7fc174f4542c",
-   "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-   "published": "2026-12-07T11:40:49.000Z",
-   "coins": []
-  },
-  {
-   "id": "d850a089ad18",
-   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T11:38:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "aaa6e374ed83",
-   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-   "published": "2026-12-07T11:28:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "716673e056c1",
-   "title": "Oil rises after five tanker attacks off the UAE as Bitcoin faces a Fed test",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/oil-rises-after-five-tanker-attacks-off-the-uae-as-bitcoin-faces-a-fed-test/",
-   "published": "2026-12-07T11:05:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e92a5f11a4c8",
-   "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
-   "published": "2026-12-07T11:03:45.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "dd9c914fc7b9",
-   "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-   "published": "2026-12-07T10:40:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "1997385ab3d7",
-   "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T10:36:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b2b67742c429",
-   "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
-   "published": "2026-12-07T10:32:16.000Z",
-   "coins": []
-  },
-  {
-   "id": "99e0264c6fd8",
-   "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
-   "published": "2026-12-07T10:21:59.000Z",
-   "coins": []
-  },
-  {
-   "id": "e7cdd78586aa",
-   "title": "UK targets near-final tokenized securities framework by mid-2028",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T10:08:30.000Z",
-   "coins": []
-  },
-  {
-   "id": "a5d5261bf5b6",
-   "title": "Bitcoin is creating 25 fewer BTC every day but that could change on December 12",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/",
-   "published": "2026-12-07T10:00:38.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "384761ab9aad",
-   "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
-   "published": "2026-12-07T08:50:57.000Z",
-   "coins": [
-    "BTC",
-    "USDT"
-   ]
-  },
-  {
-   "id": "f3028fe3f693",
-   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T08:40:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0b98bbba94bb",
-   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-   "published": "2026-12-07T06:11:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5fd3148a725b",
-   "title": "BN254 explained: What Ethereum’s warning means for crypto",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T06:00:11.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "adfc06cf5a17",
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T00:57:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "e526307faf2c",
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T23:49:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "f78fb50c7b43",
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T23:18:18.000Z",
-   "coins": []
-  },
-  {
-   "id": "62784a608f53",
-   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-   "published": "2026-12-06T22:39:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "12c7a20ee600",
-   "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
-   "published": "2026-12-06T22:10:21.000Z",
-   "coins": []
-  },
-  {
-   "id": "8d4da597fa89",
-   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-   "published": "2026-12-06T21:53:21.000Z",
-   "coins": []
-  },
-  {
-   "id": "6b13528ac4f9",
-   "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
-   "published": "2026-12-06T21:10:09.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "7b3ea29f2812",
-   "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
-   "published": "2026-12-06T20:40:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2f7bfc929340",
-   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-   "published": "2026-12-06T20:13:40.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "446b42504138",
-   "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
-   "published": "2026-12-06T20:10:56.000Z",
-   "coins": []
-  },
-  {
-   "id": "f4ce2033a177",
-   "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
-   "published": "2026-12-06T19:10:17.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "af4a1612d42d",
-   "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
-   "published": "2026-12-06T18:10:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "48fca008bd24",
-   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-   "published": "2026-12-06T17:14:44.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "28b4ec1e7e6b",
-   "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
-   "published": "2026-12-06T17:10:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "dea4b62b6243",
-   "title": "A $10,000 investment in Strategy and BitMine stocks generates three wildly different dividend payouts",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/crypto-treasury-stocks-compared/",
-   "published": "2026-12-06T16:10:46.000Z",
-   "coins": []
-  },
-  {
-   "id": "8ec69f7bc80e",
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "published": "2026-12-06T16:01:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "274d22938eae",
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "published": "2026-12-06T15:18:20.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "fabe662df9b1",
-   "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
-   "published": "2026-12-06T15:10:12.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T14:20:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "906205a0db01",
-   "title": "Binance plans to move crypto to new wallets. Here’s what customers will see",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/binance-plans-to-move-crypto-to-new-wallets-heres-what-customers-will-see/",
-   "published": "2026-12-06T14:10:56.000Z",
-   "coins": []
-  },
-  {
-   "id": "8543f77a0d38",
-   "title": "Payward wins conditional OCC approval for US national trust bank",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T14:08:00.000Z",
-   "coins": []
   }
  ]
 }
