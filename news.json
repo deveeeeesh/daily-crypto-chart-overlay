@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07T22:11:58.765Z",
+ "updated": "2026-12-07T22:32:03.699Z",
  "items": [
+  {
+   "id": "a1275f61da86",
+   "title": "Bitcoin treasury firms split on strategy amid market downturn",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T22:18:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "56ee6c8189c0",
    "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
@@ -361,16 +371,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-07T13:29:45.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c2e227e75d1f",
-   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-   "published": "2026-12-07T13:09:43.000Z",
    "coins": [
     "BTC"
    ]
