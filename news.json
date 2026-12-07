@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-07T08:46:28.578Z",
+ "updated": "2026-12-07T08:52:31.062Z",
  "items": [
+  {
+   "id": "384761ab9aad",
+   "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
+   "published": "2026-12-07T08:50:57.000Z",
+   "coins": [
+    "BTC",
+    "USDT"
+   ]
+  },
   {
    "id": "f3028fe3f693",
    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
