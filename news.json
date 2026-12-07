@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:31:52.704Z",
+ "updated": "2026-12-07T04:30:44.202Z",
  "items": [
   {
    "id": "adfc06cf5a17",
@@ -284,16 +284,6 @@
    "link": "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
    "published": "2026-12-06T06:30:18.000Z",
    "coins": []
-  },
-  {
-   "id": "eb92c9647868",
-   "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
-   "published": "2026-12-06T04:30:35.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
