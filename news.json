@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:29:27.822Z",
+ "updated": "2026-12-07T11:39:30.904Z",
  "items": [
   {
    "id": "aaa6e374ed83",
@@ -347,14 +347,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ce9638621b17",
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "published": "2026-12-06T11:37:58.000Z",
-   "coins": []
   }
  ]
 }
