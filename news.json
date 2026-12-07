@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07T08:42:26.035Z",
+ "updated": "2026-12-07T08:46:28.578Z",
  "items": [
+  {
+   "id": "f3028fe3f693",
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T08:40:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0b98bbba94bb",
    "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
