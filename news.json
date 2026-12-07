@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:52:14.826Z",
+ "updated": "2026-12-07T08:42:26.035Z",
  "items": [
   {
    "id": "0b98bbba94bb",
@@ -268,16 +268,6 @@
    "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
    "published": "2026-12-06T09:40:43.000Z",
    "coins": []
-  },
-  {
-   "id": "1b6a408a1baa",
-   "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
-   "published": "2026-12-06T08:40:52.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
