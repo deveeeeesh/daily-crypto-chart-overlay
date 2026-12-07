@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:09:54.491Z",
+ "updated": "2026-12-07T13:17:57.796Z",
  "items": [
   {
    "id": "c2e227e75d1f",
@@ -7,6 +7,16 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
    "published": "2026-12-07T13:09:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "232375549223",
+   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T13:08:46.000Z",
    "coins": [
     "BTC"
    ]
@@ -356,14 +366,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
    "published": "2026-12-06T14:01:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "84a7ca980ab9",
-   "title": "France’s DeFi liability proposal could leave platforms paying",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T14:00:00.000Z",
    "coins": []
   }
  ]
