@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-07T04:30:44.202Z",
+ "updated": "2026-12-07T07:52:14.826Z",
  "items": [
+  {
+   "id": "0b98bbba94bb",
+   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "published": "2026-12-07T06:11:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5fd3148a725b",
+   "title": "BN254 explained: What Ethereum’s warning means for crypto",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T06:00:11.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "adfc06cf5a17",
    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -258,32 +278,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "7cdfb09fecde",
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T07:40:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "e461ed8d464b",
-   "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/",
-   "published": "2026-12-06T07:30:39.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "da24cc34b941",
-   "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
-   "published": "2026-12-06T06:30:18.000Z",
-   "coins": []
   }
  ]
 }
