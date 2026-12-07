@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:41:32.841Z",
+ "updated": "2026-12-07T11:47:35.505Z",
  "items": [
   {
    "id": "7fc174f4542c",
@@ -8,6 +8,16 @@
    "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
    "published": "2026-12-07T11:40:49.000Z",
    "coins": []
+  },
+  {
+   "id": "d850a089ad18",
+   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T11:38:28.000Z",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "id": "aaa6e374ed83",
