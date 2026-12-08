@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T22:38:07.873Z",
+ "updated": "2026-12-08T23:23:46.890Z",
  "items": [
+  {
+   "id": "1d05a195c1e4",
+   "title": "Crypto’s quantum security deadlines are piling up and investors need to know what they actually deliver",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cryptos-quantum-security-deadlines-are-piling-up-and-investors-need-to-know-what-they-actually-deliver/",
+   "published": "2026-12-08T23:20:41.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -350,16 +358,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
    "published": "2026-12-08T13:31:02.000Z",
    "coins": []
-  },
-  {
-   "id": "d293bbaff945",
-   "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/",
-   "published": "2026-12-08T13:30:07.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
