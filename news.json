@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07T23:02:12.952Z",
+ "updated": "2026-12-08T00:12:44.213Z",
  "items": [
+  {
+   "id": "f5bce3fdd900",
+   "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
+   "published": "2026-12-08T00:10:27.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "3c3200d2796d",
    "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
@@ -366,14 +376,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "42246cdc429d",
-   "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T13:51:07.000Z",
-   "coins": []
   }
  ]
 }
