@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T21:01:33.898Z",
+ "updated": "2026-12-08T21:21:57.654Z",
  "items": [
+  {
+   "id": "2bc9f153ce4d",
+   "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T21:19:13.000Z",
+   "coins": []
+  },
   {
    "id": "98c1ba428535",
    "title": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why",
@@ -349,16 +357,6 @@
    "published": "2026-12-08T13:10:21.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "3b8b5f4c6a48",
-   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T12:33:11.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
