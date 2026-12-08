@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T20:20:03.512Z",
+ "updated": "2026-12-08T20:40:06.409Z",
  "items": [
+  {
+   "id": "846964b81ecc",
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+   "published": "2026-12-08T20:36:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "75ec7740d797",
    "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
@@ -349,14 +359,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust/",
    "published": "2026-12-08T12:30:49.000Z",
-   "coins": []
-  },
-  {
-   "id": "6409c822a161",
-   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T12:11:06.000Z",
    "coins": []
   }
  ]
