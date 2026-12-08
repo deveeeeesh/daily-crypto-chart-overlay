@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T07:36:43.602Z",
+ "updated": "2026-12-08T07:38:45.381Z",
  "items": [
+  {
+   "id": "2b21ace877d0",
+   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+   "published": "2026-12-08T07:38:25.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "cf9471ae3295",
    "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
@@ -363,16 +373,6 @@
    "published": "2026-12-07T17:17:35.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "536d9677c04d",
-   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T16:52:29.000Z",
-   "coins": [
-    "USDC"
    ]
   }
  ]
