@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T08:44:56.742Z",
+ "updated": "2026-12-08T09:11:00.131Z",
  "items": [
+  {
+   "id": "bb49d5b3c357",
+   "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave/",
+   "published": "2026-12-08T09:10:01.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "0a2fea4cead8",
    "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
@@ -362,16 +372,6 @@
    "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-07T18:29:37.000Z",
    "coins": []
-  },
-  {
-   "id": "462673dcc820",
-   "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
-   "published": "2026-12-07T18:25:59.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
