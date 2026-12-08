@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T12:15:31.828Z",
+ "updated": "2026-12-08T12:31:34.453Z",
  "items": [
+  {
+   "id": "6009f6fb32d4",
+   "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust/",
+   "published": "2026-12-08T12:30:49.000Z",
+   "coins": []
+  },
   {
    "id": "6409c822a161",
    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
@@ -357,14 +365,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
    "published": "2026-12-07T21:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "1a2c5b375d5a",
-   "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-   "published": "2026-12-07T20:41:02.000Z",
    "coins": []
   }
  ]
