@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T01:20:13.946Z",
+ "updated": "2026-12-08T01:32:56.596Z",
  "items": [
+  {
+   "id": "3e20e13273f8",
+   "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/",
+   "published": "2026-12-08T01:30:23.000Z",
+   "coins": []
+  },
   {
    "id": "ba53fe8eee41",
    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
@@ -367,14 +375,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-07T14:10:09.000Z",
-   "coins": []
-  },
-  {
-   "id": "d8e26ebf92a8",
-   "title": "Kraken’s Tesla and Nvidia futures can cost you money over the weekend",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/kraken-stock-futures-funding-weekend/",
-   "published": "2026-12-07T14:00:34.000Z",
    "coins": []
   }
  ]
