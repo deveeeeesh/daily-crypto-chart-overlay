@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T10:41:16.946Z",
+ "updated": "2026-12-08T10:55:19.639Z",
  "items": [
+  {
+   "id": "080b528021c7",
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "published": "2026-12-08T10:52:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "58bdb335c988",
    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
@@ -357,16 +367,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-07T19:56:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "605043037834",
-   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-   "published": "2026-12-07T19:33:43.000Z",
    "coins": [
     "BTC"
    ]
