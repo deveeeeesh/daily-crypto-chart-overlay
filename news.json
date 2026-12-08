@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T10:11:08.033Z",
+ "updated": "2026-12-08T10:15:10.177Z",
  "items": [
+  {
+   "id": "d2146ff82bb3",
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "published": "2026-12-08T10:12:57.000Z",
+   "coins": []
+  },
   {
    "id": "c020ef8a4b98",
    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
@@ -362,16 +370,6 @@
    "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
    "published": "2026-12-07T19:02:09.000Z",
    "coins": []
-  },
-  {
-   "id": "ae6978c6bdbd",
-   "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
-   "published": "2026-12-07T18:55:03.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
