@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T13:11:40.568Z",
+ "updated": "2026-12-08T13:13:42.198Z",
  "items": [
+  {
+   "id": "e79fdbf6911d",
+   "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+   "published": "2026-12-08T13:12:08.000Z",
+   "coins": []
+  },
   {
    "id": "d73806c0f9f2",
    "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
@@ -360,14 +368,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ea3caddc75c2",
-   "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-   "published": "2026-12-07T21:36:04.000Z",
-   "coins": []
   }
  ]
 }
