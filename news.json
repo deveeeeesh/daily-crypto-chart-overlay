@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T12:31:34.453Z",
+ "updated": "2026-12-08T12:39:36.571Z",
  "items": [
+  {
+   "id": "3b8b5f4c6a48",
+   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T12:33:11.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "6009f6fb32d4",
    "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
@@ -358,14 +368,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "db21eaacc6f2",
-   "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
-   "published": "2026-12-07T21:01:03.000Z",
-   "coins": []
   }
  ]
 }
