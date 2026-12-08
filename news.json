@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-08T02:41:47.136Z",
+ "updated": "2026-12-08T07:36:43.602Z",
  "items": [
+  {
+   "id": "cf9471ae3295",
+   "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+   "published": "2026-12-08T06:30:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T06:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "6a8116dbb6c5",
+   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T05:57:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7c5ee952fb87",
+   "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+   "published": "2026-12-08T05:40:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "98fd8fa0309b",
+   "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+   "published": "2026-12-08T05:13:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "a887c60175fd",
+   "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+   "published": "2026-12-08T05:11:37.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "85d4bc7310f1",
+   "title": "ECB wants Europeans to spend digital euros without draining their bank deposits",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits/",
+   "published": "2026-12-08T05:10:16.000Z",
+   "coins": []
+  },
+  {
+   "id": "b8e59726c728",
+   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T04:57:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "567bc033dd15",
+   "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/",
+   "published": "2026-12-08T03:50:48.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "faad643210ed",
+   "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T03:22:43.000Z",
+   "coins": []
+  },
   {
    "id": "52558e7ba23e",
    "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
@@ -282,102 +374,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "ace131da3c15",
-   "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
-   "published": "2026-12-07T16:46:42.000Z",
-   "coins": []
-  },
-  {
-   "id": "221175f92042",
-   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-   "published": "2026-12-07T16:46:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d80ba890f9ab",
-   "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-   "published": "2026-12-07T16:30:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "25f0ad461d10",
-   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-   "published": "2026-12-07T16:25:06.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "167df627c757",
-   "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/vitalik-buterin-says-ai-doesnt-need-to-break-cryptography-to-put-crypto-at-risk/",
-   "published": "2026-12-07T16:20:57.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "6d255f7f82a0",
-   "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
-   "published": "2026-12-07T16:17:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f3b7241380f7",
-   "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-   "published": "2026-12-07T15:38:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d018070a40d3",
-   "title": "Michael Saylor opposes freezing anyone’s Bitcoin as quantum security debate heats up",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/michael-saylor-opposes-freezing-anyones-bitcoin-as-quantum-security-debate-heats-up/",
-   "published": "2026-12-07T15:00:39.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8c8d8904d8ea",
-   "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-   "published": "2026-12-07T14:56:59.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "f84bf15e1323",
-   "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
-   "published": "2026-12-07T14:37:02.000Z",
-   "coins": []
   }
  ]
 }
