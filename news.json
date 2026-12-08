@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T10:15:10.177Z",
+ "updated": "2026-12-08T10:31:13.094Z",
  "items": [
+  {
+   "id": "e4f94b71cade",
+   "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal/",
+   "published": "2026-12-08T10:30:46.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "d2146ff82bb3",
    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
@@ -362,14 +372,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "222d4b1bc41c",
-   "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-   "published": "2026-12-07T19:02:09.000Z",
-   "coins": []
   }
  ]
 }
