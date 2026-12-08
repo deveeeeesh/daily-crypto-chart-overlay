@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T21:21:57.654Z",
+ "updated": "2026-12-08T21:48:56.933Z",
  "items": [
+  {
+   "id": "be9ca0c241da",
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+   "published": "2026-12-08T21:46:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2bc9f153ce4d",
    "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
@@ -348,16 +358,6 @@
    "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
    "published": "2026-12-08T13:12:08.000Z",
    "coins": []
-  },
-  {
-   "id": "d73806c0f9f2",
-   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-   "published": "2026-12-08T13:10:21.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
