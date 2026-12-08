@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T07:38:45.381Z",
+ "updated": "2026-12-08T07:50:47.781Z",
  "items": [
+  {
+   "id": "b80fc5ca8ab6",
+   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T07:43:49.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2b21ace877d0",
    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
@@ -361,16 +371,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/",
    "published": "2026-12-07T17:20:45.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "69f35c3138ce",
-   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T17:17:35.000Z",
    "coins": [
     "BTC"
    ]
