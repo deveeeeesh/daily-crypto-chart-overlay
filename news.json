@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T12:01:29.354Z",
+ "updated": "2026-12-08T12:15:31.828Z",
  "items": [
+  {
+   "id": "6409c822a161",
+   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T12:11:06.000Z",
+   "coins": []
+  },
   {
    "id": "a806e4af1ae6",
    "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
@@ -358,16 +366,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
    "published": "2026-12-07T20:41:02.000Z",
    "coins": []
-  },
-  {
-   "id": "c0622d0a7f8e",
-   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-   "published": "2026-12-07T20:33:41.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
