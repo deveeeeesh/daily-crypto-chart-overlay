@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T10:55:19.639Z",
+ "updated": "2026-12-08T11:11:22.809Z",
  "items": [
+  {
+   "id": "5d330df263df",
+   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T11:00:47.000Z",
+   "coins": []
+  },
   {
    "id": "080b528021c7",
    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
@@ -360,16 +368,6 @@
    "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-07T20:21:25.000Z",
    "coins": []
-  },
-  {
-   "id": "90e76ccf1596",
-   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T19:56:18.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
