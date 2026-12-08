@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T21:48:56.933Z",
+ "updated": "2026-12-08T22:05:00.679Z",
  "items": [
+  {
+   "id": "7eea3c2b4b84",
+   "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+   "published": "2026-12-08T22:04:15.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "be9ca0c241da",
    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
@@ -350,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e79fdbf6911d",
-   "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
-   "published": "2026-12-08T13:12:08.000Z",
-   "coins": []
   }
  ]
 }
