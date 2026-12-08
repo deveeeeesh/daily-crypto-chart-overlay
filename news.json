@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T08:16:52.712Z",
+ "updated": "2026-12-08T08:44:56.742Z",
  "items": [
+  {
+   "id": "0a2fea4cead8",
+   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T08:31:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "a5b21d376e2d",
    "title": "DBS launches tokenized physical gold from as little as 1 gram",
@@ -359,16 +369,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
    "published": "2026-12-07T18:25:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2d5e51362959",
-   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-   "published": "2026-12-07T18:16:03.000Z",
    "coins": [
     "BTC"
    ]
