@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T22:05:00.679Z",
+ "updated": "2026-12-08T22:13:03.416Z",
  "items": [
+  {
+   "id": "35606ae81db0",
+   "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists/",
+   "published": "2026-12-08T22:10:14.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "7eea3c2b4b84",
    "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
@@ -347,16 +357,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T13:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4f250e2e7585",
-   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-   "published": "2026-12-08T13:18:00.000Z",
    "coins": [
     "BTC"
    ]
