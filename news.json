@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T12:39:36.571Z",
+ "updated": "2026-12-08T13:11:40.568Z",
  "items": [
+  {
+   "id": "d73806c0f9f2",
+   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+   "published": "2026-12-08T13:10:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "3b8b5f4c6a48",
    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
@@ -358,16 +368,6 @@
    "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
    "published": "2026-12-07T21:36:04.000Z",
    "coins": []
-  },
-  {
-   "id": "8ba3c12399eb",
-   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T21:21:48.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
