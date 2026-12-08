@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T07:50:47.781Z",
+ "updated": "2026-12-08T07:52:49.332Z",
  "items": [
+  {
+   "id": "86d9cd29e3c2",
+   "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrowers-and-sharply-higher-rates/",
+   "published": "2026-12-08T07:50:39.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "b80fc5ca8ab6",
    "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
@@ -361,16 +371,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
    "published": "2026-12-07T17:46:04.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "061d6b72f375",
-   "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/",
-   "published": "2026-12-07T17:20:45.000Z",
    "coins": [
     "BTC"
    ]
