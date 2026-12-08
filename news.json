@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T20:40:06.409Z",
+ "updated": "2026-12-08T21:01:33.898Z",
  "items": [
+  {
+   "id": "98c1ba428535",
+   "title": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why/",
+   "published": "2026-12-08T21:00:42.000Z",
+   "coins": []
+  },
   {
    "id": "846964b81ecc",
    "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
@@ -352,14 +360,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "6009f6fb32d4",
-   "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust/",
-   "published": "2026-12-08T12:30:49.000Z",
-   "coins": []
   }
  ]
 }
