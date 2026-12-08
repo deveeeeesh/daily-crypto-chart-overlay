@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T13:13:42.198Z",
+ "updated": "2026-12-08T13:19:43.981Z",
  "items": [
+  {
+   "id": "4f250e2e7585",
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "published": "2026-12-08T13:18:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e79fdbf6911d",
    "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
@@ -358,16 +368,6 @@
    "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-07T22:05:31.000Z",
    "coins": []
-  },
-  {
-   "id": "2d2f1470f0bf",
-   "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
-   "published": "2026-12-07T21:40:18.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
