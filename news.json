@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T23:23:46.890Z",
+ "updated": "2026-12-08T23:43:50.866Z",
  "items": [
+  {
+   "id": "c3f16d02c77c",
+   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T23:35:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1d05a195c1e4",
    "title": "Crypto’s quantum security deadlines are piling up and investors need to know what they actually deliver",
@@ -349,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T13:43:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "269663179e57",
-   "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
-   "published": "2026-12-08T13:31:02.000Z",
    "coins": []
   }
  ]
