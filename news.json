@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T22:13:03.416Z",
+ "updated": "2026-12-08T22:17:45.267Z",
  "items": [
+  {
+   "id": "1022b2f6c4a4",
+   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+   "published": "2026-12-08T22:16:53.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "35606ae81db0",
    "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
@@ -349,16 +359,6 @@
    "published": "2026-12-08T13:30:07.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "4dbf1fd52ed6",
-   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T13:30:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
