@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T01:32:56.596Z",
+ "updated": "2026-12-08T02:41:47.136Z",
  "items": [
+  {
+   "id": "52558e7ba23e",
+   "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
+   "published": "2026-12-08T02:40:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "3e20e13273f8",
    "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
@@ -367,14 +377,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
    "published": "2026-12-07T14:37:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T14:10:09.000Z",
    "coins": []
   }
  ]
