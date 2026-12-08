@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T11:33:25.856Z",
+ "updated": "2026-12-08T12:01:29.354Z",
  "items": [
+  {
+   "id": "a806e4af1ae6",
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "published": "2026-12-08T11:59:29.000Z",
+   "coins": []
+  },
   {
    "id": "e38439a4bd66",
    "title": "Can crypto win over a Democratic Congress in 2027? Stand With Crypto’s Mason Lynaugh sees an opening for CLARITY",
@@ -360,14 +368,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "3f45c62801a1",
-   "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research/",
-   "published": "2026-12-07T20:30:21.000Z",
-   "coins": []
   }
  ]
 }
