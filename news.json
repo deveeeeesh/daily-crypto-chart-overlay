@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T22:28:23.029Z",
+ "updated": "2026-12-09T22:42:26.355Z",
  "items": [
+  {
+   "id": "2f8d4ddca5de",
+   "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api/",
+   "published": "2026-12-09T22:40:48.000Z",
+   "coins": [
+    "ADA"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -344,16 +354,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
    "published": "2026-12-09T14:40:04.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4b37e0f49903",
-   "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T14:16:46.000Z",
    "coins": [
     "BTC"
    ]
