@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T05:36:00.691Z",
+ "updated": "2026-12-09T05:53:08.372Z",
  "items": [
+  {
+   "id": "a5c8f771a58b",
+   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T05:44:07.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "f69f6724d073",
    "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
@@ -345,16 +355,6 @@
    "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
    "published": "2026-12-08T16:18:00.000Z",
    "coins": []
-  },
-  {
-   "id": "d81cdb2bcd9a",
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-   "published": "2026-12-08T16:17:19.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
