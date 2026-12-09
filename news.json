@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T22:48:28.419Z",
+ "updated": "2026-12-09T23:14:32.962Z",
  "items": [
+  {
+   "id": "21cda5acc337",
+   "title": "Broadridge pilots stock tokenization for employee shareholders",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T23:10:25.000Z",
+   "coins": []
+  },
   {
    "id": "05f3d74c583e",
    "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
@@ -347,14 +355,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "ed5adec5db49",
-   "title": "Polymarket says secured funds and pledges top fundraising target",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T14:41:15.000Z",
-   "coins": []
   }
  ]
 }
