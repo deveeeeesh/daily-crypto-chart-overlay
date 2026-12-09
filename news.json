@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T10:07:59.922Z",
+ "updated": "2026-12-09T10:46:03.832Z",
  "items": [
+  {
+   "id": "d90163d01833",
+   "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+   "published": "2026-12-09T10:45:27.000Z",
+   "coins": []
+  },
   {
    "id": "a6018546ba60",
    "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
@@ -353,14 +361,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
    "published": "2026-12-08T18:36:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "814976251dd1",
-   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T18:14:25.000Z",
    "coins": []
   }
  ]
