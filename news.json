@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T20:39:51.998Z",
+ "updated": "2026-12-09T20:47:54.619Z",
  "items": [
+  {
+   "id": "d4e364af7dfb",
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "published": "2026-12-09T20:46:04.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "a89b25936e3a",
    "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
@@ -357,14 +367,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T13:24:23.000Z",
-   "coins": []
   }
  ]
 }
