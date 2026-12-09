@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-09T08:53:46.268Z",
+ "updated": "2026-12-09T09:01:48.000Z",
  "items": [
+  {
+   "id": "a76e8203d8e1",
+   "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+   "published": "2026-12-09T09:01:05.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ae3229147b80",
+   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T08:56:39.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "cb071080dbb8",
    "title": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
@@ -341,26 +361,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
    "published": "2026-12-08T17:21:09.000Z",
    "coins": []
-  },
-  {
-   "id": "85d08ed19180",
-   "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T17:01:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "65fa24e8977c",
-   "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/",
-   "published": "2026-12-08T17:00:14.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
