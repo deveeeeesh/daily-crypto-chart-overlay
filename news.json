@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-09T11:02:07.094Z",
+ "updated": "2026-12-09T11:12:09.330Z",
  "items": [
+  {
+   "id": "3cdf646c3c9a",
+   "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses/",
+   "published": "2026-12-09T11:10:22.000Z",
+   "coins": []
+  },
+  {
+   "id": "abef7f254577",
+   "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T11:05:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0533ba5f9a87",
    "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
@@ -345,22 +363,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
    "published": "2026-12-08T19:16:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "bf13e3827ec6",
-   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
-   "published": "2026-12-08T19:14:01.000Z",
-   "coins": []
-  },
-  {
-   "id": "e479da3574af",
-   "title": "Japanese investors sold a net ¥728 billion of foreign bonds in 10 days, then switched to buying",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/japanese-investors-sold-a-net-%c2%a5728-billion-of-foreign-bonds-in-10-days-then-switched-to-buying/",
-   "published": "2026-12-08T19:00:04.000Z",
    "coins": []
   }
  ]
