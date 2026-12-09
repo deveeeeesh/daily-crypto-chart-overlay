@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:32:04.849Z",
+ "updated": "2026-12-09T21:36:07.030Z",
  "items": [
   {
    "id": "b2ef71c7a63a",
@@ -10,6 +10,14 @@
    "coins": [
     "USDC"
    ]
+  },
+  {
+   "id": "f98a6e41f0a2",
+   "title": "Cypherpunk moves to shore up share price with reverse stock split",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T21:19:34.000Z",
+   "coins": []
   },
   {
    "id": "10826dd559e0",
@@ -354,16 +362,6 @@
    "published": "2026-12-09T13:40:57.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "3ae270c609a8",
-   "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-   "published": "2026-12-09T13:40:05.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
