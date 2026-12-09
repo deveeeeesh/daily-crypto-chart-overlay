@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T22:42:26.355Z",
+ "updated": "2026-12-09T22:48:28.419Z",
  "items": [
+  {
+   "id": "05f3d74c583e",
+   "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-agents-trading-verification/",
+   "published": "2026-12-09T22:45:37.000Z",
+   "coins": []
+  },
   {
    "id": "2f8d4ddca5de",
    "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
@@ -347,16 +355,6 @@
    "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-09T14:41:15.000Z",
    "coins": []
-  },
-  {
-   "id": "323c3aaccf2f",
-   "title": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
-   "published": "2026-12-09T14:40:04.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
