@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T09:01:48.000Z",
+ "updated": "2026-12-09T09:17:52.573Z",
  "items": [
+  {
+   "id": "43be96cbf599",
+   "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+   "published": "2026-12-09T09:16:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "a76e8203d8e1",
    "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
@@ -353,14 +363,6 @@
     "BTC",
     "ETH"
    ]
-  },
-  {
-   "id": "c1a8473fba23",
-   "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-   "published": "2026-12-08T17:21:09.000Z",
-   "coins": []
   }
  ]
 }
