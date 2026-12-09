@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-09T01:32:45.522Z",
+ "updated": "2026-12-09T05:36:00.691Z",
  "items": [
+  {
+   "id": "f69f6724d073",
+   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+   "published": "2026-12-09T05:25:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "17b4f9ee051d",
+   "title": "Tokenized bonds could trade around the clock in Britain while their payments still have to wait",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/tokenized-bonds-could-trade-around-the-clock-in-britain-while-their-payments-still-have-to-wait/",
+   "published": "2026-12-09T05:10:16.000Z",
+   "coins": []
+  },
+  {
+   "id": "00c365475d2b",
+   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+   "published": "2026-12-09T04:14:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "eb59d705ef18",
+   "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-cryptography-gets-a-new-stress-test-without-a-quantum-computer/",
+   "published": "2026-12-09T03:40:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "594a4a94d89f",
+   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+   "published": "2026-12-09T03:29:33.000Z",
+   "coins": []
+  },
+  {
+   "id": "b4b1bf7a708d",
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T03:20:41.000Z",
+   "coins": []
+  },
+  {
+   "id": "eb61260ae016",
+   "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage/",
+   "published": "2026-12-09T02:10:04.000Z",
+   "coins": []
+  },
   {
    "id": "4ef03bea9e45",
    "title": "Anthropic restricts frontier AI models from code-breaking research",
@@ -82,6 +144,14 @@
    "coins": [
     "BTC"
    ]
+  },
+  {
+   "id": "cddc30bf0cd5",
+   "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T21:19:13.000Z",
+   "coins": []
   },
   {
    "id": "2bc9f153ce4d",
@@ -285,81 +355,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ad735f343f07",
-   "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
-   "published": "2026-12-08T16:00:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ed5d122f4227",
-   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T15:43:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3583161cecac",
-   "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T15:29:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "832fa8693621",
-   "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
-   "published": "2026-12-08T15:20:45.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3d4fae29fee3",
-   "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/",
-   "published": "2026-12-08T14:50:39.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b4577cbe2101",
-   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-   "published": "2026-12-08T14:43:16.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "c71425531935",
-   "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
-   "published": "2026-12-08T14:31:14.000Z",
-   "coins": []
-  },
-  {
-   "id": "cfc6e0805b8f",
-   "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T14:20:01.000Z",
-   "coins": []
   }
  ]
 }
