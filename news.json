@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T23:43:50.866Z",
+ "updated": "2026-12-09T00:52:39.432Z",
  "items": [
+  {
+   "id": "2dc1d20a69fa",
+   "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays/",
+   "published": "2026-12-09T00:50:15.000Z",
+   "coins": []
+  },
   {
    "id": "c3f16d02c77c",
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
@@ -351,14 +359,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
    "published": "2026-12-08T14:01:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "03d2954b5947",
-   "title": "Zcash poll sees near-unanimous support for quantum security measures",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T13:43:40.000Z",
    "coins": []
   }
  ]
