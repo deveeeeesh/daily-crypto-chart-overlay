@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T10:01:58.248Z",
+ "updated": "2026-12-09T10:07:59.922Z",
  "items": [
+  {
+   "id": "a6018546ba60",
+   "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T10:01:29.000Z",
+   "coins": []
+  },
   {
    "id": "2ccb79bbbb9b",
    "title": "Bitcoin can already process quantum-resistant payments, so why does it still need an upgrade?",
@@ -354,16 +362,6 @@
    "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T18:14:25.000Z",
    "coins": []
-  },
-  {
-   "id": "fc2807206a08",
-   "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
-   "published": "2026-12-08T18:09:18.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
