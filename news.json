@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T06:43:18.006Z",
+ "updated": "2026-12-09T08:27:41.433Z",
  "items": [
+  {
+   "id": "c75b27b6eb0f",
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T08:20:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -348,14 +358,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
    "published": "2026-12-08T16:35:39.000Z",
-   "coins": []
-  },
-  {
-   "id": "31a4d439ea99",
-   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T16:18:59.000Z",
    "coins": []
   }
  ]
