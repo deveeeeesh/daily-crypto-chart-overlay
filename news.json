@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T09:53:56.245Z",
+ "updated": "2026-12-09T10:01:58.248Z",
  "items": [
+  {
+   "id": "2ccb79bbbb9b",
+   "title": "Bitcoin can already process quantum-resistant payments, so why does it still need an upgrade?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-can-already-process-quantum-resistant-payments-so-why-does-it-still-need-an-upgrade/",
+   "published": "2026-12-09T10:00:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "d37fcb72ba89",
    "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
@@ -354,14 +364,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "a38bfc62301a",
-   "title": "Mathematician claims Claude-assisted discovery of a Rosetta Stone for numbers",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/mathematician-claims-a-claude-assisted-proof-of-the-abc-conjecture/",
-   "published": "2026-12-08T18:00:35.000Z",
-   "coins": []
   }
  ]
 }
