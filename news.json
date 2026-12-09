@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T22:02:15.687Z",
+ "updated": "2026-12-09T22:22:20.791Z",
  "items": [
+  {
+   "id": "495ab42982af",
+   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+   "published": "2026-12-09T22:20:42.000Z",
+   "coins": []
+  },
   {
    "id": "cd3875e56b44",
    "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
@@ -352,16 +360,6 @@
    "published": "2026-12-09T14:00:00.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "f775b8d92986",
-   "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
-   "published": "2026-12-09T13:45:02.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
