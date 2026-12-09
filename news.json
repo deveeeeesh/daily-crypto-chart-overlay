@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T21:38:08.982Z",
+ "updated": "2026-12-09T22:02:15.687Z",
  "items": [
+  {
+   "id": "cd3875e56b44",
+   "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
+   "published": "2026-12-09T22:00:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "bef39fd22097",
    "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
@@ -353,14 +363,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "eae9bbaa78c4",
-   "title": "Quantum Resistance: Why the Future of Mining Is About More Than Hashrate",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/quantum-resistance-why-the-future-of-mining-is-about-more-than-hashrate/",
-   "published": "2026-12-09T13:43:49.000Z",
-   "coins": []
   }
  ]
 }
