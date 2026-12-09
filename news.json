@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T21:01:58.943Z",
+ "updated": "2026-12-09T21:32:04.849Z",
  "items": [
+  {
+   "id": "b2ef71c7a63a",
+   "title": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed/",
+   "published": "2026-12-09T21:30:01.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "10826dd559e0",
    "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
@@ -352,16 +362,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
    "published": "2026-12-09T13:40:05.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "467df1568ee3",
-   "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T13:30:00.000Z",
    "coins": [
     "BTC"
    ]
