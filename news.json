@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:07:14.341Z",
+ "updated": "2026-12-09T06:43:18.006Z",
  "items": [
   {
    "id": "99462c0b12ea",
@@ -8,6 +8,16 @@
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-09T06:00:00.000Z",
    "coins": []
+  },
+  {
+   "id": "2dbd53974cee",
+   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T05:44:07.000Z",
+   "coins": [
+    "ETH"
+   ]
   },
   {
    "id": "a5c8f771a58b",
@@ -346,14 +356,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T16:18:59.000Z",
-   "coins": []
-  },
-  {
-   "id": "c326c2837fc9",
-   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-   "published": "2026-12-08T16:18:00.000Z",
    "coins": []
   }
  ]
