@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T08:27:41.433Z",
+ "updated": "2026-12-09T08:53:46.268Z",
  "items": [
+  {
+   "id": "cb071080dbb8",
+   "title": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/wall-street-is-buying-bitcoins-historic-crash-but-the-fed-could-ruin-the-rebound/",
+   "published": "2026-12-09T08:50:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "c75b27b6eb0f",
    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
@@ -351,14 +361,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "13b3e5ea2f34",
-   "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
-   "published": "2026-12-08T16:35:39.000Z",
-   "coins": []
   }
  ]
 }
