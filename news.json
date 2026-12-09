@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T10:46:03.832Z",
+ "updated": "2026-12-09T10:58:05.727Z",
  "items": [
+  {
+   "id": "8fcd78a1146e",
+   "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T10:51:03.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
   {
    "id": "d90163d01833",
    "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
@@ -354,14 +364,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "fb1f62caf575",
-   "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
-   "published": "2026-12-08T18:36:03.000Z",
-   "coins": []
   }
  ]
 }
