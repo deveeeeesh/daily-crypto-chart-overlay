@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T00:52:39.432Z",
+ "updated": "2026-12-09T01:32:45.522Z",
  "items": [
+  {
+   "id": "4ef03bea9e45",
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T01:27:31.000Z",
+   "coins": []
+  },
   {
    "id": "2dc1d20a69fa",
    "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
@@ -351,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T14:20:01.000Z",
-   "coins": []
-  },
-  {
-   "id": "76f9021c22f7",
-   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-   "published": "2026-12-08T14:01:02.000Z",
    "coins": []
   }
  ]
