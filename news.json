@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T09:17:52.573Z",
+ "updated": "2026-12-09T09:53:56.245Z",
  "items": [
+  {
+   "id": "d37fcb72ba89",
+   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+   "published": "2026-12-09T09:49:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "43be96cbf599",
    "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
@@ -352,17 +362,6 @@
    "link": "https://cryptoslate.com/mathematician-claims-a-claude-assisted-proof-of-the-abc-conjecture/",
    "published": "2026-12-08T18:00:35.000Z",
    "coins": []
-  },
-  {
-   "id": "6dd323d942f2",
-   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-   "published": "2026-12-08T17:54:43.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
   }
  ]
 }
