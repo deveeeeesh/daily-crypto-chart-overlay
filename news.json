@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T14:17:23.106Z",
+ "updated": "2026-12-10T14:33:26.673Z",
  "items": [
+  {
+   "id": "f372b04fc8aa",
+   "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
+   "published": "2026-12-10T14:30:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "97b7cd86ce62",
    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
@@ -346,16 +356,6 @@
    "link": "https://cryptoslate.com/ai-agents-trading-verification/",
    "published": "2026-12-09T22:45:37.000Z",
    "coins": []
-  },
-  {
-   "id": "2f8d4ddca5de",
-   "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api/",
-   "published": "2026-12-09T22:40:48.000Z",
-   "coins": [
-    "ADA"
-   ]
   }
  ]
 }
