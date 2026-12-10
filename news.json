@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-10T12:14:09.829Z",
+ "updated": "2026-12-10T12:32:33.228Z",
  "items": [
+  {
+   "id": "fde19a664280",
+   "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+   "published": "2026-12-10T12:31:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "aaece5007807",
+   "title": "Cboe and Ondo explore a US venue for tokenized stocks",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cboe-and-ondo-explore-a-us-venue-for-tokenized-stocks/",
+   "published": "2026-12-10T12:30:51.000Z",
+   "coins": []
+  },
   {
    "id": "435f14bd25d0",
    "title": "US bill targets anonymous access to foreign AI hacking tools",
@@ -334,26 +352,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-miners-need-a-55700-btc-price-just-to-recover-to-novembers-record-low-revenue/",
    "published": "2026-12-09T20:10:41.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "649f9ff312d3",
-   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-   "published": "2026-12-09T19:46:03.000Z",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "id": "b6f03888ee4e",
-   "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-   "published": "2026-12-09T19:41:09.000Z",
    "coins": [
     "BTC"
    ]
