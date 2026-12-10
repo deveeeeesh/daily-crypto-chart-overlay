@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T11:48:05.479Z",
+ "updated": "2026-12-10T12:14:09.829Z",
  "items": [
+  {
+   "id": "435f14bd25d0",
+   "title": "US bill targets anonymous access to foreign AI hacking tools",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-10T12:06:40.000Z",
+   "coins": []
+  },
   {
    "id": "6389d3e49829",
    "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
@@ -348,16 +356,6 @@
    "published": "2026-12-09T19:41:09.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "c1b7a8070348",
-   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-   "published": "2026-12-09T19:28:03.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
