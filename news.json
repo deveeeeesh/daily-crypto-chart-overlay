@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T10:03:31.754Z",
+ "updated": "2026-12-10T10:09:33.818Z",
  "items": [
+  {
+   "id": "61183580564e",
+   "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+   "published": "2026-12-10T10:09:13.000Z",
+   "coins": []
+  },
   {
    "id": "3bf5ed6ed247",
    "title": "EU Council and Parliament reach agreement on digital euro rules",
@@ -348,14 +356,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
    "published": "2026-12-09T17:46:55.000Z",
-   "coins": []
-  },
-  {
-   "id": "f19024b48531",
-   "title": "Robinhood is coming for crypto’s $61 trillion offshore trading market",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/robinhood-is-coming-for-cryptos-61-trillion-offshore-trading-market/",
-   "published": "2026-12-09T17:30:25.000Z",
    "coins": []
   }
  ]
