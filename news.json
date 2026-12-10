@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T10:45:42.934Z",
+ "updated": "2026-12-10T10:51:50.484Z",
  "items": [
+  {
+   "id": "d20eb9780c99",
+   "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+   "published": "2026-12-10T10:51:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "fc0c5755f98f",
    "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
@@ -142,6 +152,14 @@
    "coins": [
     "BTC"
    ]
+  },
+  {
+   "id": "ee3fe9985081",
+   "title": "Targeted Cloudflare “hack” rumours swamp social media after CEO Matthew Prince’s crypto posts",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
+   "published": "2026-12-09T23:50:41.000Z",
+   "coins": []
   },
   {
    "id": "e255bf75a2a9",
@@ -342,22 +360,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/a-960-person-study-exposes-the-limits-of-ais-productivity-promise/",
    "published": "2026-12-09T18:50:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "6cbff0901ae4",
-   "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-   "published": "2026-12-09T18:43:49.000Z",
-   "coins": []
-  },
-  {
-   "id": "48b815d4fca4",
-   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T18:21:30.000Z",
    "coins": []
   }
  ]
