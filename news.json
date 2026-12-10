@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T01:10:51.920Z",
+ "updated": "2026-12-10T01:12:53.625Z",
  "items": [
+  {
+   "id": "3a3c9fb945f9",
+   "title": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-held-at-us-brokers-could-get-stronger-legal-protections-in-bankruptcy-cases/",
+   "published": "2026-12-10T01:10:08.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "ffa0329c50b6",
    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
@@ -347,14 +357,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "acbe5c1f9aa2",
-   "title": "“Future smarter me” – Internal OpenAI model altered data after weighing what it might teach future AI",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/future-smarter-me-openai-model-revised-a-forecast-after-weighing-what-it-might-teach-future-ai/",
-   "published": "2026-12-09T16:10:40.000Z",
-   "coins": []
   }
  ]
 }
