@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T11:19:57.262Z",
+ "updated": "2026-12-10T11:32:00.334Z",
  "items": [
+  {
+   "id": "fdd874269817",
+   "title": "Crypto giants are preparing for a quantum crisis, but who pays if billions are stolen?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
+   "published": "2026-12-10T11:30:13.000Z",
+   "coins": []
+  },
   {
    "id": "e643c5abae33",
    "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
@@ -353,14 +361,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "31435a084dce",
-   "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T19:05:45.000Z",
-   "coins": []
   }
  ]
 }
