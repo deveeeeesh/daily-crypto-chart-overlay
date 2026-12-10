@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T13:39:12.666Z",
+ "updated": "2026-12-10T14:01:16.559Z",
  "items": [
+  {
+   "id": "d675c9909667",
+   "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+   "published": "2026-12-10T14:00:00.000Z",
+   "coins": [
+    "AVAX"
+   ]
+  },
   {
    "id": "8eface7d6392",
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
@@ -344,14 +354,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "bef39fd22097",
-   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-   "published": "2026-12-09T21:36:02.000Z",
-   "coins": []
   }
  ]
 }
