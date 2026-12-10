@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T12:54:57.079Z",
+ "updated": "2026-12-10T13:02:59.315Z",
  "items": [
+  {
+   "id": "271bd2fde7bd",
+   "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+   "published": "2026-12-10T13:01:19.000Z",
+   "coins": []
+  },
   {
    "id": "c48fcef4521e",
    "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
@@ -340,17 +348,6 @@
    "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
    "published": "2026-12-09T20:46:04.000Z",
    "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "a89b25936e3a",
-   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-   "published": "2026-12-09T20:23:39.000Z",
-   "coins": [
-    "BTC",
     "ETH"
    ]
   }
