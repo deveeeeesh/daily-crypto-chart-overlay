@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T10:33:39.730Z",
+ "updated": "2026-12-10T10:45:42.934Z",
  "items": [
+  {
+   "id": "fc0c5755f98f",
+   "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+   "published": "2026-12-10T10:39:26.000Z",
+   "coins": []
+  },
   {
    "id": "11f186ce0d36",
    "title": "Japan’s SBI is building an XRP distribution network hiding in plain sight",
@@ -350,14 +358,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-09T18:21:30.000Z",
-   "coins": []
-  },
-  {
-   "id": "b689c1f69cbd",
-   "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-   "published": "2026-12-09T18:15:03.000Z",
    "coins": []
   }
  ]
