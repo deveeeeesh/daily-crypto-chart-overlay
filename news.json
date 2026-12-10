@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T13:02:59.315Z",
+ "updated": "2026-12-10T13:27:04.928Z",
  "items": [
+  {
+   "id": "52a05d6380db",
+   "title": "Crypto Regulation Explained",
+   "source": "The Block",
+   "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+   "published": "2026-12-10T13:26:20.000Z",
+   "coins": []
+  },
   {
    "id": "271bd2fde7bd",
    "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
@@ -340,16 +348,6 @@
    "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-09T20:54:53.000Z",
    "coins": []
-  },
-  {
-   "id": "d4e364af7dfb",
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-   "published": "2026-12-09T20:46:04.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
