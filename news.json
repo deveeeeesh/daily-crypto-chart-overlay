@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T14:07:20.455Z",
+ "updated": "2026-12-10T14:17:23.106Z",
  "items": [
+  {
+   "id": "97b7cd86ce62",
+   "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+   "published": "2026-12-10T14:11:40.000Z",
+   "coins": []
+  },
   {
    "id": "210ae6c48c30",
    "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
@@ -348,14 +356,6 @@
    "coins": [
     "ADA"
    ]
-  },
-  {
-   "id": "a3c094a509d8",
-   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T22:23:37.000Z",
-   "coins": []
   }
  ]
 }
