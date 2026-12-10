@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T14:01:16.559Z",
+ "updated": "2026-12-10T14:03:18.521Z",
  "items": [
+  {
+   "id": "530fb18aa57e",
+   "title": "Bitcoin’s path back to $50,000 faces a $22 billion obstacle",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-path-back-to-50000-faces-a-22-billion-obstacle/",
+   "published": "2026-12-10T14:00:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "d675c9909667",
    "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
@@ -344,16 +354,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
    "published": "2026-12-09T22:20:42.000Z",
    "coins": []
-  },
-  {
-   "id": "cd3875e56b44",
-   "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
-   "published": "2026-12-09T22:00:24.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
