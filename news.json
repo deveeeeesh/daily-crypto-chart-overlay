@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T09:27:16.562Z",
+ "updated": "2026-12-10T09:37:25.523Z",
  "items": [
+  {
+   "id": "91995210d591",
+   "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+   "published": "2026-12-10T09:37:13.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -349,14 +357,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "520bdf90b1d6",
-   "title": "Crypto’s Quantum Selloff",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
-   "published": "2026-12-09T17:01:58.000Z",
-   "coins": []
   }
  ]
 }
