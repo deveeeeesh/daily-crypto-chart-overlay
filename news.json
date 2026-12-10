@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T12:32:33.228Z",
+ "updated": "2026-12-10T12:54:57.079Z",
  "items": [
+  {
+   "id": "c48fcef4521e",
+   "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-10T12:49:50.000Z",
+   "coins": []
+  },
   {
    "id": "fde19a664280",
    "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -344,16 +352,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ]
-  },
-  {
-   "id": "155a2b5c8a69",
-   "title": "Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-miners-need-a-55700-btc-price-just-to-recover-to-novembers-record-low-revenue/",
-   "published": "2026-12-09T20:10:41.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
