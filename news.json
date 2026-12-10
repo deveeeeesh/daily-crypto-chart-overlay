@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T23:52:39.109Z",
+ "updated": "2026-12-10T00:42:46.944Z",
  "items": [
+  {
+   "id": "03f230f4071e",
+   "title": "Why the US cannot simply sell $6.4 billion in seized Bitcoin to protect scam victims",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-the-us-cannot-simply-sell-6-4-billion-in-seized-bitcoin-to-protect-scam-victims/",
+   "published": "2026-12-10T00:40:53.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e255bf75a2a9",
    "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
@@ -345,16 +355,6 @@
    "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
    "published": "2026-12-09T15:56:52.000Z",
    "coins": []
-  },
-  {
-   "id": "a740e00ce6b9",
-   "title": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/the-economist-asks-is-bitcoin-dead-for-real-this-time-as-btc-rebounds-22-from-its-weekend-low/",
-   "published": "2026-12-09T15:35:58.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
