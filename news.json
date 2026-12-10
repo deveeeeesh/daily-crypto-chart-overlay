@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T14:33:26.673Z",
+ "updated": "2026-12-10T15:01:31.065Z",
  "items": [
+  {
+   "id": "17f854c09825",
+   "title": "‘Fear is easing’: Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+   "published": "2026-12-10T15:01:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f372b04fc8aa",
    "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
@@ -347,14 +357,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-09T23:10:25.000Z",
-   "coins": []
-  },
-  {
-   "id": "05f3d74c583e",
-   "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-agents-trading-verification/",
-   "published": "2026-12-09T22:45:37.000Z",
    "coins": []
   }
  ]
