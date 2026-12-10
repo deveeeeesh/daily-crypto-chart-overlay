@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-10T10:51:50.484Z",
+ "updated": "2026-12-10T11:03:53.213Z",
  "items": [
+  {
+   "id": "85d5790e18e3",
+   "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+   "published": "2026-12-10T11:02:06.000Z",
+   "coins": []
+  },
   {
    "id": "d20eb9780c99",
    "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
@@ -351,14 +359,6 @@
    "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T18:50:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "89ccc5755701",
-   "title": "A 960-person study exposes the limits of AI’s productivity promise",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-960-person-study-exposes-the-limits-of-ais-productivity-promise/",
    "published": "2026-12-09T18:50:41.000Z",
    "coins": []
   }
