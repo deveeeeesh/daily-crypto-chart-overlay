@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T15:01:31.065Z",
+ "updated": "2026-12-10T15:05:32.953Z",
  "items": [
+  {
+   "id": "7f72e0147861",
+   "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+   "published": "2026-12-10T15:01:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "17f854c09825",
    "title": "‘Fear is easing’: Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
@@ -350,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "21cda5acc337",
-   "title": "Broadridge pilots stock tokenization for employee shareholders",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T23:10:25.000Z",
-   "coins": []
   }
  ]
 }
