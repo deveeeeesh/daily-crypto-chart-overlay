@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:37:10.670Z",
+ "updated": "2026-12-10T13:39:12.666Z",
  "items": [
   {
    "id": "8eface7d6392",
@@ -20,6 +20,14 @@
    "coins": [
     "BTC"
    ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-10T13:30:36.000Z",
+   "coins": []
   },
   {
    "id": "52a05d6380db",
@@ -191,14 +199,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
    "published": "2026-12-10T09:37:13.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-10T06:00:00.000Z",
    "coins": []
   },
   {
