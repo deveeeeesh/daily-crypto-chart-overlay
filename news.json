@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T03:19:18.018Z",
+ "updated": "2026-12-11T03:58:41.385Z",
  "items": [
+  {
+   "id": "5c0b0149a16c",
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T03:51:23.000Z",
+   "coins": []
+  },
   {
    "id": "979db79ac154",
    "title": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks",
@@ -350,16 +358,6 @@
    "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-10T16:30:00.000Z",
    "coins": []
-  },
-  {
-   "id": "7f72e0147861",
-   "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-   "published": "2026-12-10T15:01:13.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
