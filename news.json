@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T05:37:01.021Z",
+ "updated": "2026-12-11T06:02:43.154Z",
  "items": [
+  {
+   "id": "e8fcf8a28e46",
+   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "published": "2026-12-11T06:00:20.000Z",
+   "coins": []
+  },
   {
    "id": "6fddd5ef6ea4",
    "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
@@ -349,14 +357,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
    "published": "2026-12-10T17:06:15.000Z",
-   "coins": []
-  },
-  {
-   "id": "0487c8c7ea30",
-   "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-   "published": "2026-12-10T17:00:00.000Z",
    "coins": []
   }
  ]
