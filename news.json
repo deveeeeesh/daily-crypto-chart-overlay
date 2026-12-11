@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11T05:32:59.228Z",
+ "updated": "2026-12-11T05:37:01.021Z",
  "items": [
+  {
+   "id": "6fddd5ef6ea4",
+   "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+   "published": "2026-12-11T05:35:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "abf9e53a51bc",
    "title": "Zcash’s emergency vote exposes a divide over who controls its network during a crisis",
@@ -348,16 +358,6 @@
    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
    "published": "2026-12-10T17:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "50205b2c35ae",
-   "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-   "published": "2026-12-10T16:58:31.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
