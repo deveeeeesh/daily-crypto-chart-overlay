@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T21:01:53.695Z",
+ "updated": "2026-12-11T21:40:00.035Z",
  "items": [
+  {
+   "id": "3279b7040a5b",
+   "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T21:32:38.000Z",
+   "coins": []
+  },
   {
    "id": "f175b67debbe",
    "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
@@ -354,16 +362,6 @@
    "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
    "published": "2026-12-11T06:00:20.000Z",
    "coins": []
-  },
-  {
-   "id": "6fddd5ef6ea4",
-   "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
-   "published": "2026-12-11T05:35:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
