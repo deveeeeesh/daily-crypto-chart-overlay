@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11T08:07:53.051Z",
+ "updated": "2026-12-11T09:02:17.878Z",
  "items": [
+  {
+   "id": "a2d68172e312",
+   "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+   "published": "2026-12-11T09:01:13.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "248af30bfdbf",
    "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
@@ -351,14 +361,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-10T17:30:39.000Z",
-   "coins": []
-  },
-  {
-   "id": "f36764061eb4",
-   "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
-   "published": "2026-12-10T17:28:01.000Z",
    "coins": []
   }
  ]
