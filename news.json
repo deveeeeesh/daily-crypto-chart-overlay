@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T21:40:00.035Z",
+ "updated": "2026-12-11T22:00:03.752Z",
  "items": [
+  {
+   "id": "511801e63394",
+   "title": "US lawmaker moves to block CFTC’s prediction market framework",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T21:52:25.000Z",
+   "coins": []
+  },
   {
    "id": "3279b7040a5b",
    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
@@ -354,14 +362,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e8fcf8a28e46",
-   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-   "published": "2026-12-11T06:00:20.000Z",
-   "coins": []
   }
  ]
 }
