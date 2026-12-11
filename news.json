@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:58:41.385Z",
+ "updated": "2026-12-11T04:53:05.667Z",
  "items": [
   {
    "id": "5c0b0149a16c",
@@ -62,6 +62,16 @@
    "link": "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/",
    "published": "2026-12-11T00:40:06.000Z",
    "coins": []
+  },
+  {
+   "id": "47f3190014fa",
+   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T00:11:47.000Z",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "id": "9ef4242cd1e7",
@@ -350,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "37bfda115739",
-   "title": "Aptos Labs names new CTO to lead post-quantum push",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-10T16:30:00.000Z",
-   "coins": []
   }
  ]
 }
