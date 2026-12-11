@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T22:06:05.837Z",
+ "updated": "2026-12-11T22:12:47.638Z",
  "items": [
+  {
+   "id": "e29f8e02c9c7",
+   "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
+   "published": "2026-12-11T22:10:12.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -349,16 +357,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-11T07:58:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "51712f9b02a7",
-   "title": "Bitcoin’s proposed quantum-resistant signatures come with a trade-off between size and wallet complexity",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-proposed-quantum-resistant-signatures-come-with-a-trade-off-between-size-and-wallet-complexity/",
-   "published": "2026-12-11T07:40:50.000Z",
    "coins": [
     "BTC"
    ]
