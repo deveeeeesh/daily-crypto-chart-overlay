@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:02:43.154Z",
+ "updated": "2026-12-11T06:07:24.630Z",
  "items": [
   {
    "id": "e8fcf8a28e46",
@@ -7,6 +7,14 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
    "published": "2026-12-11T06:00:20.000Z",
+   "coins": []
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T06:00:00.000Z",
    "coins": []
   },
   {
@@ -141,14 +149,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/",
    "published": "2026-12-10T22:10:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-10T21:51:43.000Z",
    "coins": []
   },
   {
