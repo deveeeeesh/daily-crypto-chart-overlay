@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T04:53:05.667Z",
+ "updated": "2026-12-11T05:32:59.228Z",
  "items": [
+  {
+   "id": "abf9e53a51bc",
+   "title": "Zcash’s emergency vote exposes a divide over who controls its network during a crisis",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/zcashs-emergency-vote-exposes-a-divide-over-who-controls-its-network-during-a-crisis/",
+   "published": "2026-12-11T05:30:48.000Z",
+   "coins": []
+  },
   {
    "id": "5c0b0149a16c",
    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -347,16 +355,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
    "published": "2026-12-10T16:58:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5e74595cdddf",
-   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-10T16:45:07.000Z",
    "coins": [
     "BTC"
    ]
