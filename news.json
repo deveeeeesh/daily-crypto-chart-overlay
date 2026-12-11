@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11T06:07:24.630Z",
+ "updated": "2026-12-11T07:43:10.586Z",
  "items": [
+  {
+   "id": "51712f9b02a7",
+   "title": "Bitcoin’s proposed quantum-resistant signatures come with a trade-off between size and wallet complexity",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-proposed-quantum-resistant-signatures-come-with-a-trade-off-between-size-and-wallet-complexity/",
+   "published": "2026-12-11T07:40:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e8fcf8a28e46",
    "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
@@ -350,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "be66a974c374",
-   "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-   "published": "2026-12-10T17:06:15.000Z",
-   "coins": []
   }
  ]
 }
