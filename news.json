@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11T22:12:47.638Z",
+ "updated": "2026-12-11T23:33:10.520Z",
  "items": [
+  {
+   "id": "5f315fd7c477",
+   "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
+   "published": "2026-12-11T23:30:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e29f8e02c9c7",
    "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
@@ -349,16 +359,6 @@
    "published": "2026-12-11T09:01:13.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "248af30bfdbf",
-   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T07:58:36.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
