@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T22:00:03.752Z",
+ "updated": "2026-12-11T22:06:05.837Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T21:57:21.000Z",
+   "coins": []
+  },
   {
    "id": "511801e63394",
    "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -178,14 +186,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T13:38:21.000Z",
-   "coins": []
   },
   {
    "id": "fa3f4e973f0b",
