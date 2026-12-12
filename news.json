@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-12T14:50:49.274Z",
+ "updated": "2026-12-12T15:04:52.107Z",
  "items": [
+  {
+   "id": "47c08b9318f7",
+   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+   "published": "2026-12-12T15:01:03.000Z",
+   "coins": []
+  },
   {
    "id": "b3af124dc6ea",
    "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
@@ -269,16 +277,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
    "published": "2026-12-11T15:39:24.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0a21a9ab173c",
-   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-   "published": "2026-12-11T15:03:37.000Z",
    "coins": [
     "BTC"
    ]
