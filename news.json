@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:31:35.312Z",
+ "updated": "2026-12-12T11:35:37.642Z",
  "items": [
   {
    "id": "8f71825f2cd7",
@@ -359,16 +359,6 @@
    "published": "2026-12-11T11:45:59.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "be99bb03f6ba",
-   "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-   "published": "2026-12-11T11:35:15.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
