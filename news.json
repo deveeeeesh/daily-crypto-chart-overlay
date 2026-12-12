@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-12T14:04:14.006Z",
+ "updated": "2026-12-12T14:32:18.741Z",
  "items": [
+  {
+   "id": "b3af124dc6ea",
+   "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
+   "published": "2026-12-12T14:30:29.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
