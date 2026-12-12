@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:34:07.691Z",
+ "updated": "2026-12-12T13:52:11.241Z",
  "items": [
   {
    "id": "99462c0b12ea",
@@ -290,16 +290,6 @@
    "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
    "published": "2026-12-11T14:02:30.000Z",
    "coins": []
-  },
-  {
-   "id": "e9f5e314a463",
-   "title": "Reusing a ‘bc1p’ Bitcoin Taproot address on an older Ledger could put the whole account at risk",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/reusing-a-bc1p-bitcoin-taproot-address-on-an-older-ledger-could-put-the-whole-account-at-risk/",
-   "published": "2026-12-11T13:50:55.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
