@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:59:29.031Z",
+ "updated": "2026-12-12T11:09:31.417Z",
  "items": [
   {
    "id": "9adeb7492aea",
@@ -360,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "2264c36fe6c1",
-   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T11:08:00.000Z",
-   "coins": []
   }
  ]
 }
