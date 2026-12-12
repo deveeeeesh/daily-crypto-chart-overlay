@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:51:42.728Z",
+ "updated": "2026-12-12T11:53:44.346Z",
  "items": [
   {
    "id": "8f71825f2cd7",
@@ -332,16 +332,6 @@
    "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
    "published": "2026-12-11T12:37:49.000Z",
    "coins": []
-  },
-  {
-   "id": "0b03f806f413",
-   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T11:52:08.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
