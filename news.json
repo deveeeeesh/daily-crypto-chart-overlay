@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:01:59.859Z",
+ "updated": "2026-12-12T13:16:02.810Z",
  "items": [
   {
    "id": "1ebe21057b66",
@@ -308,24 +308,6 @@
    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
    "published": "2026-12-11T13:33:44.000Z",
    "coins": []
-  },
-  {
-   "id": "d966812a2b4f",
-   "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T13:15:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "52870a942e4a",
-   "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-   "published": "2026-12-11T13:14:57.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
