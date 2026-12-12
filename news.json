@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:40:58.751Z",
+ "updated": "2026-12-12T15:51:01.393Z",
  "items": [
   {
    "id": "b5f6819c09cb",
@@ -265,16 +265,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future/",
    "published": "2026-12-11T17:00:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "25778c1dd4a1",
-   "title": "Bitcoin may have a $6 billion quantum blind spot hiding on another blockchain",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain/",
-   "published": "2026-12-11T15:50:53.000Z",
    "coins": [
     "BTC"
    ]
