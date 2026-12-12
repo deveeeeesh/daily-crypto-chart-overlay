@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:22:04.876Z",
+ "updated": "2026-12-12T13:34:07.691Z",
  "items": [
   {
    "id": "99462c0b12ea",
@@ -300,14 +300,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "fa3f4e973f0b",
-   "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-   "published": "2026-12-11T13:33:44.000Z",
-   "coins": []
   }
  ]
 }
