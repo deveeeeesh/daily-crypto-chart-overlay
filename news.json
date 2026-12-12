@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:37:52.425Z",
+ "updated": "2026-12-12T12:41:54.527Z",
  "items": [
   {
    "id": "6e3193283268",
@@ -323,14 +323,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/anthropic-doubts-its-controls-can-stop-unreleased-ai-model-7-from-deploying-itself-without-permission/",
    "published": "2026-12-11T12:50:05.000Z",
-   "coins": []
-  },
-  {
-   "id": "679cda3e171b",
-   "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T12:41:31.000Z",
    "coins": []
   }
  ]
