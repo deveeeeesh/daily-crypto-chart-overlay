@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-12T00:43:20.647Z",
+ "updated": "2026-12-12T01:51:30.335Z",
  "items": [
+  {
+   "id": "558dbe6cfa7a",
+   "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
+   "published": "2026-12-12T01:50:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "fa7c19e94c25",
    "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
@@ -351,14 +361,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns/",
    "published": "2026-12-11T09:10:48.000Z",
-   "coins": []
-  },
-  {
-   "id": "71236a5548bd",
-   "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-   "published": "2026-12-11T09:10:43.000Z",
    "coins": []
   }
  ]
