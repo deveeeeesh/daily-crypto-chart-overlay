@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:41:54.527Z",
+ "updated": "2026-12-12T12:51:57.168Z",
  "items": [
   {
    "id": "6e3193283268",
@@ -316,14 +316,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "6835f1fa2189",
-   "title": "Anthropic doubts its controls can stop unreleased AI Model 7 from deploying itself without permission",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/anthropic-doubts-its-controls-can-stop-unreleased-ai-model-7-from-deploying-itself-without-permission/",
-   "published": "2026-12-11T12:50:05.000Z",
-   "coins": []
   }
  ]
 }
