@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-12T01:51:30.335Z",
+ "updated": "2026-12-12T10:59:29.031Z",
  "items": [
+  {
+   "id": "9adeb7492aea",
+   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-12T09:13:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "17b2811ed3ea",
+   "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
+   "published": "2026-12-12T08:30:52.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "17261eb4274f",
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-12T06:44:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "68487df452e5",
+   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+   "published": "2026-12-12T05:40:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0a5837fe2962",
+   "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
+   "published": "2026-12-12T03:30:58.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "558dbe6cfa7a",
    "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
@@ -319,48 +367,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-11T11:08:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "0301c9f0936c",
-   "title": "Binance’s European withdrawal exposes an unintended consequence of MiCA",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/binances-european-withdrawal-exposes-an-unintended-consequence-of-mica/",
-   "published": "2026-12-11T10:30:36.000Z",
-   "coins": []
-  },
-  {
-   "id": "67fc8ab46ad7",
-   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T10:02:35.000Z",
-   "coins": []
-  },
-  {
-   "id": "502c62b783a5",
-   "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-   "published": "2026-12-11T10:01:56.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6dbca6d1b770",
-   "title": "Washington state judge rules Coinbase staking is not a security",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T09:14:53.000Z",
-   "coins": []
-  },
-  {
-   "id": "0fc65076aeda",
-   "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns/",
-   "published": "2026-12-11T09:10:48.000Z",
    "coins": []
   }
  ]
