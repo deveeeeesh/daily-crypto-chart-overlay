@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:32:18.741Z",
+ "updated": "2026-12-12T14:50:49.274Z",
  "items": [
   {
    "id": "b3af124dc6ea",
@@ -279,16 +279,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
    "published": "2026-12-11T15:03:37.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fb1c17ae2fa1",
-   "title": "How Bitcoin traders can get liquidated even when their bets break even",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even/",
-   "published": "2026-12-11T14:50:02.000Z",
    "coins": [
     "BTC"
    ]
