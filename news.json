@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:11:31.002Z",
+ "updated": "2026-12-13T21:13:32.689Z",
  "items": [
   {
    "id": "1cc9bc6d95ba",
@@ -157,16 +157,6 @@
    "published": "2026-12-12T22:10:42.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "9794018c1516",
-   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-   "published": "2026-12-12T21:12:07.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
