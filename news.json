@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:11:22.204Z",
+ "updated": "2026-12-13T21:11:31.002Z",
  "items": [
   {
    "id": "1cc9bc6d95ba",
@@ -165,16 +165,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
    "published": "2026-12-12T21:12:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d9493fa14e03",
-   "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
-   "published": "2026-12-12T21:10:11.000Z",
    "coins": [
     "BTC"
    ]
