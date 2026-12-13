@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:13:32.689Z",
+ "updated": "2026-12-13T22:11:45.412Z",
  "items": [
   {
    "id": "1cc9bc6d95ba",
@@ -147,16 +147,6 @@
    "published": "2026-12-12T23:10:21.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "9ae1d540e112",
-   "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
-   "published": "2026-12-12T22:10:42.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
