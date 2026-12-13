@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:47:07.399Z",
+ "updated": "2026-12-13T03:31:12.863Z",
  "items": [
   {
    "id": "d0c17982a3eb",
@@ -193,16 +193,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
    "published": "2026-12-12T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0a5837fe2962",
-   "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
-   "published": "2026-12-12T03:30:58.000Z",
    "coins": [
     "BTC"
    ]
