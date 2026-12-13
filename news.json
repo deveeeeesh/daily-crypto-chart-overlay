@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-12T16:13:06.797Z",
+ "updated": "2026-12-13T02:47:07.399Z",
  "items": [
+  {
+   "id": "d0c17982a3eb",
+   "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+   "published": "2026-12-12T23:10:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9ae1d540e112",
+   "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
+   "published": "2026-12-12T22:10:42.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "9794018c1516",
+   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+   "published": "2026-12-12T21:12:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d9493fa14e03",
+   "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
+   "published": "2026-12-12T21:10:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a14083e6f72a",
+   "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/",
+   "published": "2026-12-12T20:10:50.000Z",
+   "coins": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "6d034afb13a6",
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "published": "2026-12-12T19:01:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b9ee1601e0c1",
+   "title": "Utah could let AI send prescription renewals in a doctor’s name before individual review",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/utah-could-let-ai-send-prescription-renewals-in-a-doctors-name-before-individual-review/",
+   "published": "2026-12-12T18:50:35.000Z",
+   "coins": []
+  },
+  {
+   "id": "2f5d428b4646",
+   "title": "The SEC’s own restrictions could make blockchain stock trading more expensive",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/",
+   "published": "2026-12-12T17:30:15.000Z",
+   "coins": []
+  },
   {
    "id": "e88154b56ec7",
    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
@@ -127,164 +203,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
    "published": "2026-12-12T03:30:58.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "558dbe6cfa7a",
-   "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
-   "published": "2026-12-12T01:50:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fa7c19e94c25",
-   "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
-   "published": "2026-12-12T00:40:40.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "5f315fd7c477",
-   "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
-   "published": "2026-12-11T23:30:24.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e29f8e02c9c7",
-   "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
-   "published": "2026-12-11T22:10:12.000Z",
-   "coins": []
-  },
-  {
-   "id": "511801e63394",
-   "title": "US lawmaker moves to block CFTC’s prediction market framework",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T21:52:25.000Z",
-   "coins": []
-  },
-  {
-   "id": "3279b7040a5b",
-   "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T21:32:38.000Z",
-   "coins": []
-  },
-  {
-   "id": "f175b67debbe",
-   "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-   "published": "2026-12-11T21:00:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d79a4cc7b7a4",
-   "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-   "published": "2026-12-11T20:16:59.000Z",
-   "coins": []
-  },
-  {
-   "id": "b3bbaf480211",
-   "title": "Ledger finds 7 more apps affected by private key vulnerability",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T19:59:39.000Z",
-   "coins": []
-  },
-  {
-   "id": "626640cb5528",
-   "title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/an-experiment-with-claude-reveals-why-giving-ai-agents-more-freedom-may-backfire/",
-   "published": "2026-12-11T19:40:12.000Z",
-   "coins": []
-  },
-  {
-   "id": "bee4fa168f1b",
-   "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-   "published": "2026-12-11T18:39:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99c7adcd7160",
-   "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
-   "published": "2026-12-11T18:20:07.000Z",
-   "coins": [
-    "HYPE"
-   ]
-  },
-  {
-   "id": "efcae0c28f26",
-   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-   "published": "2026-12-11T17:51:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a559374cc1ad",
-   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T17:43:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d9e3ce2c2a13",
-   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T17:05:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e6e3392309cc",
-   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-   "published": "2026-12-11T17:00:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a7096eaa197",
-   "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future/",
-   "published": "2026-12-11T17:00:01.000Z",
    "coins": [
     "BTC"
    ]
