@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-13T08:31:45.101Z",
+ "updated": "2026-12-13T17:26:53.329Z",
  "items": [
+  {
+   "id": "2b21771eaa95",
+   "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+   "published": "2026-12-13T17:01:42.000Z",
+   "coins": [
+    "USDT"
+   ]
+  },
+  {
+   "id": "d5bf449981e8",
+   "title": "Why moving 340,526 Bitcoin may have said little about selling",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/",
+   "published": "2026-12-13T16:15:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "19fd9c4bb7d5",
+   "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
+   "published": "2026-12-13T15:15:58.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "id": "34555c0d60e6",
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+   "published": "2026-12-13T15:01:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T14:25:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "3d4d526950c5",
+   "title": "A Stanford robot learned to pour wine in 22 minutes and passed all 16 pouring tests",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
+   "published": "2026-12-13T14:15:14.000Z",
+   "coins": []
+  },
+  {
+   "id": "23daecdc2c10",
+   "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
+   "published": "2026-12-13T13:15:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e5b4ab6d3890",
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T12:15:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "ea8953cb2ce4",
+   "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+   "published": "2026-12-13T11:30:00.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "0995143a90ac",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T10:11:00.000Z",
+   "coins": []
+  },
   {
    "id": "d9adcee41f49",
    "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
@@ -96,98 +186,6 @@
    "link": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/",
    "published": "2026-12-12T17:30:15.000Z",
    "coins": []
-  },
-  {
-   "id": "e88154b56ec7",
-   "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-   "published": "2026-12-12T16:12:33.000Z",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "id": "5bc75caff7e0",
-   "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/",
-   "published": "2026-12-12T16:00:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b5f6819c09cb",
-   "title": "EchoTrade Completed 200 Token Launches in 2026: Numbers and Growth Report",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/",
-   "published": "2026-12-12T15:19:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "47c08b9318f7",
-   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-   "published": "2026-12-12T15:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "b3af124dc6ea",
-   "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
-   "published": "2026-12-12T14:30:29.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-12T13:19:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "1ebe21057b66",
-   "title": "How a Bitcoin income ETF lost 23% in November even after paying investors",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/",
-   "published": "2026-12-12T13:00:26.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6e3193283268",
-   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-12T12:02:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "8f71825f2cd7",
-   "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
-   "published": "2026-12-12T11:30:40.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9adeb7492aea",
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-12T09:13:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
