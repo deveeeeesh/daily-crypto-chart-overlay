@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-13T07:17:36.952Z",
+ "updated": "2026-12-13T08:31:45.101Z",
  "items": [
+  {
+   "id": "d9adcee41f49",
+   "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
+   "published": "2026-12-13T08:30:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "4ac88e1e8d35",
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -175,16 +185,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-12T09:13:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "17b2811ed3ea",
-   "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
-   "published": "2026-12-12T08:30:52.000Z",
    "coins": [
     "BTC"
    ]
