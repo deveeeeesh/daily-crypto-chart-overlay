@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:33:04.929Z",
+ "updated": "2026-12-13T18:51:08.569Z",
  "items": [
   {
    "id": "78a2fdd1abf6",
@@ -188,14 +188,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "b9ee1601e0c1",
-   "title": "Utah could let AI send prescription renewals in a doctor’s name before individual review",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/utah-could-let-ai-send-prescription-renewals-in-a-doctors-name-before-individual-review/",
-   "published": "2026-12-12T18:50:35.000Z",
-   "coins": []
   }
  ]
 }
