@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:19:53.615Z",
+ "updated": "2026-12-14T08:31:56.130Z",
  "items": [
   {
    "id": "bf1a78028bec",
@@ -195,16 +195,6 @@
    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-13T10:11:00.000Z",
    "coins": []
-  },
-  {
-   "id": "d9adcee41f49",
-   "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
-   "published": "2026-12-13T08:30:56.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
