@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-14T08:57:59.419Z",
+ "updated": "2026-12-14T10:12:06.385Z",
  "items": [
+  {
+   "id": "a2269b4eb6d0",
+   "title": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cardanos-520-million-ada-spending-plan-faces-a-revolt-as-opposition-outweighs-support-24-to-one/",
+   "published": "2026-12-14T10:10:41.000Z",
+   "coins": [
+    "ADA"
+   ]
+  },
   {
    "id": "56d1bc7fccc7",
    "title": "Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook",
@@ -197,14 +207,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "0995143a90ac",
-   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T10:11:00.000Z",
-   "coins": []
   }
  ]
 }
