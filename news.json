@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:12:17.615Z",
+ "updated": "2026-12-14T11:30:20.745Z",
  "items": [
   {
    "id": "6eb45b179ca4",
@@ -231,16 +231,6 @@
    "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-13T12:15:00.000Z",
    "coins": []
-  },
-  {
-   "id": "ea8953cb2ce4",
-   "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
-   "published": "2026-12-13T11:30:00.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
