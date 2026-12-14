@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T11:30:20.745Z",
+ "updated": "2026-12-14T11:32:22.430Z",
  "items": [
+  {
+   "id": "48d6923ba1a7",
+   "title": "Bitcoin miners have never earned so little, and Christmas Day could make things worse",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-miners-have-never-earned-so-little-and-christmas-day-could-make-things-worse/",
+   "published": "2026-12-14T11:30:19.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "841f45f031ae",
+   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+   "published": "2026-12-14T11:28:37.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "6eb45b179ca4",
    "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
