@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-14T10:12:06.385Z",
+ "updated": "2026-12-14T10:26:09.021Z",
  "items": [
+  {
+   "id": "83c51b8fdc62",
+   "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+   "published": "2026-12-14T10:24:52.000Z",
+   "coins": []
+  },
   {
    "id": "a2269b4eb6d0",
    "title": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one",
