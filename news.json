@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-13T22:11:45.412Z",
+ "updated": "2026-12-14T07:43:48.968Z",
  "items": [
+  {
+   "id": "354e47ea8272",
+   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T07:36:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a6bba8845856",
+   "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+   "published": "2026-12-14T07:26:27.000Z",
+   "coins": []
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T05:54:37.000Z",
+   "coins": []
+  },
+  {
+   "id": "49319afbd289",
+   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+   "published": "2026-12-14T04:34:37.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2743f3da33ba",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T02:25:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9f9bbad97d99",
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T00:02:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "22db39035a4a",
+   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T23:16:27.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
   {
    "id": "1cc9bc6d95ba",
    "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
@@ -68,14 +135,6 @@
    "coins": []
   },
   {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T14:25:00.000Z",
-   "coins": []
-  },
-  {
    "id": "3d4d526950c5",
    "title": "A Stanford robot learned to pour wine in 22 minutes and passed all 16 pouring tests",
    "source": "CryptoSlate",
@@ -125,26 +184,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
    "published": "2026-12-13T08:30:56.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4ac88e1e8d35",
-   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T07:07:00.000Z",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "id": "d0c17982a3eb",
-   "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-   "published": "2026-12-12T23:10:21.000Z",
    "coins": [
     "BTC"
    ]
