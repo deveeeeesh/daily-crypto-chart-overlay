@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-14T07:43:48.968Z",
+ "updated": "2026-12-14T08:19:53.615Z",
  "items": [
+  {
+   "id": "bf1a78028bec",
+   "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+   "published": "2026-12-14T08:18:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "89c953350d6f",
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T08:13:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "354e47ea8272",
    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
