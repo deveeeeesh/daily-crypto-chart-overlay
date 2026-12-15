@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T05:21:42.494Z",
+ "updated": "2026-12-15T05:43:45.031Z",
  "items": [
+  {
+   "id": "e8fc36b120b8",
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T05:38:11.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "6c3eb42fbe7d",
    "title": "Chinese PhD student claims he cracked an AI architecture that could help robots learn and act",
@@ -344,16 +354,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
    "published": "2026-12-14T13:28:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2e1096905cef",
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T13:22:54.000Z",
    "coins": [
     "BTC"
    ]
