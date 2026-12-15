@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T08:40:01.563Z",
+ "updated": "2026-12-15T09:12:06.051Z",
  "items": [
+  {
+   "id": "6e6a8e2333f4",
+   "title": "The next generation of crypto speculators may no longer need altcoins",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/",
+   "published": "2026-12-15T09:10:52.000Z",
+   "coins": []
+  },
   {
    "id": "e6cfe0d29a4c",
    "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
@@ -345,16 +353,6 @@
    "published": "2026-12-14T16:23:12.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "9808c21a329c",
-   "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-   "published": "2026-12-14T16:06:08.000Z",
-   "coins": [
-    "USDT"
    ]
   }
  ]
