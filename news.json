@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T07:21:53.378Z",
+ "updated": "2026-12-15T07:31:55.234Z",
  "items": [
+  {
+   "id": "47c9ab21ffec",
+   "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/",
+   "published": "2026-12-15T07:30:57.000Z",
+   "coins": []
+  },
   {
    "id": "3c02fab440b0",
    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
@@ -346,16 +354,6 @@
    "coins": [
     "BTC",
     "USDC"
-   ]
-  },
-  {
-   "id": "f19f5c51ef1f",
-   "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-   "published": "2026-12-14T14:39:11.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
