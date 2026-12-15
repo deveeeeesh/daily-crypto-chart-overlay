@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T05:49:46.758Z",
+ "updated": "2026-12-15T07:21:53.378Z",
  "items": [
+  {
+   "id": "3c02fab440b0",
+   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+   "published": "2026-12-15T07:20:59.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -346,16 +356,6 @@
    "published": "2026-12-14T14:39:11.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "7bed04ac98aa",
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "published": "2026-12-14T13:28:36.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
