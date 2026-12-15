@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T07:53:57.650Z",
+ "updated": "2026-12-15T08:40:01.563Z",
  "items": [
+  {
+   "id": "e6cfe0d29a4c",
+   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "published": "2026-12-15T08:38:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "6d455d87cfff",
    "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
@@ -346,14 +356,6 @@
    "coins": [
     "USDT"
    ]
-  },
-  {
-   "id": "6ca872a32a0f",
-   "title": "Trezor shipping partner leak widens to include 114,000 customers",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
-   "published": "2026-12-14T15:23:36.000Z",
-   "coins": []
   }
  ]
 }
