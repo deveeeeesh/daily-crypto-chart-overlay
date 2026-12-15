@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T04:57:38.403Z",
+ "updated": "2026-12-15T05:11:40.533Z",
  "items": [
+  {
+   "id": "00e02c14f8cc",
+   "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+   "published": "2026-12-15T05:11:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e0e953137b5b",
    "title": "Bitcoin home miners could bypass mining pools with a new proposal",
@@ -349,14 +359,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "fd0dfaa7bf91",
-   "title": "Morning Minute: Washington Turns AI on the Hackers",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-   "published": "2026-12-14T13:03:28.000Z",
-   "coins": []
   }
  ]
 }
