@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T05:43:45.031Z",
+ "updated": "2026-12-15T05:49:46.758Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T05:43:28.000Z",
+   "coins": []
+  },
   {
    "id": "e8fc36b120b8",
    "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
@@ -87,14 +95,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/nears-buyback-wallet-is-growing-more-than-12-times-faster-than-its-network-burns/",
    "published": "2026-12-14T23:30:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T22:52:54.000Z",
    "coins": []
   },
   {
