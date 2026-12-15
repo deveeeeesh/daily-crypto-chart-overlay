@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T05:11:40.533Z",
+ "updated": "2026-12-15T05:21:42.494Z",
  "items": [
+  {
+   "id": "6c3eb42fbe7d",
+   "title": "Chinese PhD student claims he cracked an AI architecture that could help robots learn and act",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/chinese-phd-student-claims-he-cracked-an-ai-architecture-that-could-help-robots-learn-and-act/",
+   "published": "2026-12-15T05:20:27.000Z",
+   "coins": []
+  },
   {
    "id": "00e02c14f8cc",
    "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
@@ -346,16 +354,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-14T13:22:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a5571655090e",
-   "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-   "published": "2026-12-14T13:08:05.000Z",
    "coins": [
     "BTC"
    ]
