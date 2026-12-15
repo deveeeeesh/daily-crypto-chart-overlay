@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T10:20:12.857Z",
+ "updated": "2026-12-15T10:22:14.319Z",
  "items": [
+  {
+   "id": "7abfd0ec5008",
+   "title": "Trezor says thousands more customers were exposed but its website still tells some they are safe",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/trezor-says-thousands-more-customers-were-exposed-but-its-website-still-tells-some-they-are-safe/",
+   "published": "2026-12-15T10:20:51.000Z",
+   "coins": []
+  },
   {
    "id": "2ab95f6560e0",
    "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
@@ -345,14 +353,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
    "published": "2026-12-14T17:21:18.000Z",
-   "coins": []
-  },
-  {
-   "id": "1afed1b41275",
-   "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-   "published": "2026-12-14T17:06:54.000Z",
    "coins": []
   }
  ]
