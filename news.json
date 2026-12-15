@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T07:31:55.234Z",
+ "updated": "2026-12-15T07:53:57.650Z",
  "items": [
+  {
+   "id": "6d455d87cfff",
+   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T07:49:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "47c9ab21ffec",
    "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
@@ -344,17 +354,6 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
    "published": "2026-12-14T15:23:36.000Z",
    "coins": []
-  },
-  {
-   "id": "2adc248f61da",
-   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-   "published": "2026-12-14T15:16:32.000Z",
-   "coins": [
-    "BTC",
-    "USDC"
-   ]
   }
  ]
 }
