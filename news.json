@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T05:41:30.256Z",
+ "updated": "2026-12-16T06:05:32.998Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T05:54:59.000Z",
+   "coins": []
+  },
   {
    "id": "6b86dc36e129",
    "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
@@ -107,14 +115,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
    "published": "2026-12-15T22:32:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T22:31:49.000Z",
    "coins": []
   },
   {
