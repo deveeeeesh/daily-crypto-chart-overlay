@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T13:32:10.840Z",
+ "updated": "2026-12-16T13:46:13.138Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T13:44:09.000Z",
+   "coins": []
+  },
   {
    "id": "2f359c8e8f82",
    "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
@@ -138,14 +146,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T05:54:59.000Z",
-   "coins": []
   },
   {
    "id": "6b86dc36e129",
