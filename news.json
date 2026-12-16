@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T06:05:32.998Z",
+ "updated": "2026-12-16T06:35:35.857Z",
  "items": [
+  {
+   "id": "8e57d9adc140",
+   "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+   "published": "2026-12-16T06:34:54.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -345,14 +355,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "2aee2d1dcd66",
-   "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/geminis-election-forecasts-moved-toward-polymarket-odds-and-rarely-said-so/",
-   "published": "2026-12-15T16:00:22.000Z",
-   "coins": []
   }
  ]
 }
