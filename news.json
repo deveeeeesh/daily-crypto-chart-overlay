@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T01:02:59.416Z",
+ "updated": "2026-12-16T01:27:02.217Z",
  "items": [
+  {
+   "id": "66d2b6f427ce",
+   "title": "The quantum sell-off and what’s next for crypto liquid funds",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+   "published": "2026-12-16T01:25:00.000Z",
+   "coins": []
+  },
   {
    "id": "a9dae7881720",
    "title": "Circle plans quantum-proof wallet registry with no guarantee of USDC recovery",
@@ -346,16 +354,6 @@
    "published": "2026-12-15T13:35:02.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "dcfcfba7aa9e",
-   "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
-   "published": "2026-12-15T13:31:02.000Z",
-   "coins": [
-    "LINK"
    ]
   }
  ]
