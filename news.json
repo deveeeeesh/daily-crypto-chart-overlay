@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T13:06:05.490Z",
+ "updated": "2026-12-16T13:12:07.216Z",
  "items": [
+  {
+   "id": "b2eac14f6bdc",
+   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T13:05:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "10934adaba00",
    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
@@ -343,14 +353,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/",
    "published": "2026-12-15T19:05:47.000Z",
-   "coins": []
-  },
-  {
-   "id": "ee72fb2bbd4b",
-   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-   "published": "2026-12-15T18:46:03.000Z",
    "coins": []
   }
  ]
