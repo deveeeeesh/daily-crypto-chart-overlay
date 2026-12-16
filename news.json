@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T13:46:13.138Z",
+ "updated": "2026-12-16T13:56:15.082Z",
  "items": [
+  {
+   "id": "b58ef3a9699e",
+   "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+   "published": "2026-12-16T13:55:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -346,14 +356,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "f7b9685d4eef",
-   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-   "published": "2026-12-15T19:16:03.000Z",
-   "coins": []
   }
  ]
 }
