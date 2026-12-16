@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T12:17:58.644Z",
+ "updated": "2026-12-16T12:32:00.674Z",
  "items": [
+  {
+   "id": "38695cba4e85",
+   "title": "Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
+   "published": "2026-12-16T12:30:13.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "f2b3b9ef4d6c",
    "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
@@ -343,16 +353,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
    "published": "2026-12-15T18:16:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8691ec459e11",
-   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T18:03:32.000Z",
    "coins": [
     "BTC"
    ]
