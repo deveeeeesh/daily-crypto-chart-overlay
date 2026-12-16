@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T13:56:15.082Z",
+ "updated": "2026-12-16T14:32:18.903Z",
  "items": [
+  {
+   "id": "57d31d5ccad2",
+   "title": "Singapore hospital recorded 17 fewer specialist follow-ups per 100 patients in AI-assisted allergy care",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care/",
+   "published": "2026-12-16T14:30:28.000Z",
+   "coins": []
+  },
   {
    "id": "b58ef3a9699e",
    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
@@ -346,16 +354,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
    "published": "2026-12-15T20:21:25.000Z",
    "coins": []
-  },
-  {
-   "id": "2f6ee36c657b",
-   "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/",
-   "published": "2026-12-15T19:40:16.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
