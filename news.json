@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T21:40:03.888Z",
+ "updated": "2026-12-16T21:54:06.648Z",
  "items": [
+  {
+   "id": "2e4a8d7c3b5d",
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T21:44:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9f5a0965577a",
    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -353,14 +363,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ed34e4f93ed9",
-   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T08:07:29.000Z",
-   "coins": []
   }
  ]
 }
