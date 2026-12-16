@@ -1,6 +1,120 @@
 {
- "updated": "2026-12-16T17:32:43.452Z",
+ "updated": "2026-12-16T21:40:03.888Z",
  "items": [
+  {
+   "id": "9f5a0965577a",
+   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T21:19:53.000Z",
+   "coins": []
+  },
+  {
+   "id": "826ceb7d978f",
+   "title": "An AI robot controller went from 97% success to 18% when researchers put obstacles in its way",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/an-ai-robot-controller-went-from-97-success-to-18-when-researchers-put-obstacles-in-its-way/",
+   "published": "2026-12-16T21:10:25.000Z",
+   "coins": []
+  },
+  {
+   "id": "88b2461c462e",
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "published": "2026-12-16T20:36:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4ebfd3c8a3cb",
+   "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T20:20:56.000Z",
+   "coins": []
+  },
+  {
+   "id": "0cdf6f306950",
+   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+   "published": "2026-12-16T19:46:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "51aeaf92d12e",
+   "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/nearly-6-5-million-in-bitcoin-exposed-by-signing-errors-the-network-could-not-detect/",
+   "published": "2026-12-16T19:40:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8bf3e8c906b2",
+   "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+   "published": "2026-12-16T19:21:42.000Z",
+   "coins": []
+  },
+  {
+   "id": "1993c051cd00",
+   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+   "published": "2026-12-16T19:17:12.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
+  {
+   "id": "b7fa65d9856c",
+   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T18:54:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "280e5e4b9bf0",
+   "title": "Anthropic’s AI agents could match March’s work volume in 3.8 hours by October",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/anthropic-estimates-a-195-fold-jump-in-ai-agent-output-what-did-it-count/",
+   "published": "2026-12-16T18:30:10.000Z",
+   "coins": []
+  },
+  {
+   "id": "671f38961233",
+   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "published": "2026-12-16T18:19:29.000Z",
+   "coins": []
+  },
+  {
+   "id": "0b1089a5bb0b",
+   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T18:17:25.000Z",
+   "coins": []
+  },
+  {
+   "id": "b3ad49b03100",
+   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+   "published": "2026-12-16T18:12:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9225d42b254b",
    "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
@@ -246,124 +360,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T08:07:29.000Z",
-   "coins": []
-  },
-  {
-   "id": "8e57d9adc140",
-   "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-   "published": "2026-12-16T06:34:54.000Z",
-   "coins": [
-    "USDC"
-   ]
-  },
-  {
-   "id": "6b86dc36e129",
-   "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-   "published": "2026-12-16T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fd5d62577980",
-   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T04:32:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "f1d0342dd6cb",
-   "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-   "published": "2026-12-16T04:23:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "b509267e80cf",
-   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-   "published": "2026-12-16T03:49:09.000Z",
-   "coins": []
-  },
-  {
-   "id": "2fcf95825691",
-   "title": "Tether has frozen $7.2 billion in USDT but how much has reached victims?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/",
-   "published": "2026-12-16T03:30:51.000Z",
-   "coins": [
-    "USDT"
-   ]
-  },
-  {
-   "id": "82c7d38b896c",
-   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T03:29:45.000Z",
-   "coins": []
-  },
-  {
-   "id": "75ac3578265d",
-   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T01:55:33.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "7e480cb53483",
-   "title": "Kraken warns liquidation alerts for its new Bitcoin loans may come too late",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/",
-   "published": "2026-12-16T01:50:10.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "66d2b6f427ce",
-   "title": "The quantum sell-off and what’s next for crypto liquid funds",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
-   "published": "2026-12-16T01:25:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "a9dae7881720",
-   "title": "Circle plans quantum-proof wallet registry with no guarantee of USDC recovery",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/",
-   "published": "2026-12-16T00:40:33.000Z",
-   "coins": [
-    "USDC"
-   ]
-  },
-  {
-   "id": "ce05faa8c4da",
-   "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
-   "published": "2026-12-15T23:30:28.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "b19747d7e449",
-   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-   "published": "2026-12-15T22:32:00.000Z",
    "coins": []
   }
  ]
