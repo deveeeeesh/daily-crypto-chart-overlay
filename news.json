@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T16:08:29.560Z",
+ "updated": "2026-12-16T16:22:31.859Z",
  "items": [
+  {
+   "id": "4292bc0a9fae",
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+   "published": "2026-12-16T16:18:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1101a5a712fd",
    "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -349,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-15T21:10:26.000Z",
-   "coins": []
-  },
-  {
-   "id": "765e7817f0e5",
-   "title": "Claude agents started enforcing approval rules that humans never intended",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/",
-   "published": "2026-12-15T20:50:11.000Z",
    "coins": []
   }
  ]
