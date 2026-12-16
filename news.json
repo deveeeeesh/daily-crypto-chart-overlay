@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T17:22:41.448Z",
+ "updated": "2026-12-16T17:32:43.452Z",
  "items": [
+  {
+   "id": "9225d42b254b",
+   "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-a-faster-theoretical-attack-on-bitcoin-keys-still-falls-short/",
+   "published": "2026-12-16T17:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2020549997c2",
    "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
@@ -354,14 +364,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
    "published": "2026-12-15T22:32:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "da538b0efe27",
-   "title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
-   "published": "2026-12-15T22:10:58.000Z",
    "coins": []
   }
  ]
