@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T22:16:11.743Z",
+ "updated": "2026-12-16T22:24:13.509Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T22:18:37.000Z",
+   "coins": []
+  },
   {
    "id": "96d96b80ce24",
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
@@ -243,14 +251,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T13:44:09.000Z",
-   "coins": []
   },
   {
    "id": "2f359c8e8f82",
