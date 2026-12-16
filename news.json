@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T01:59:07.321Z",
+ "updated": "2026-12-16T03:33:14.480Z",
  "items": [
+  {
+   "id": "2fcf95825691",
+   "title": "Tether has frozen $7.2 billion in USDT but how much has reached victims?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/",
+   "published": "2026-12-16T03:30:51.000Z",
+   "coins": [
+    "USDT"
+   ]
+  },
   {
    "id": "75ac3578265d",
    "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
@@ -345,16 +355,6 @@
    "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
    "published": "2026-12-15T14:01:02.000Z",
    "coins": []
-  },
-  {
-   "id": "b09a09951335",
-   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
-   "published": "2026-12-15T13:59:32.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
