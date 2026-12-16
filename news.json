@@ -1,360 +1,361 @@
 {
- "updated": "2026-12-15T10:42:16.603Z",
+ "updated": "2026-12-16T01:02:59.416Z",
  "items": [
   {
-   "id": "3ef8b9a57461",
-   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-   "published": "2026-12-15T10:40:27.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7abfd0ec5008",
-   "title": "Trezor says thousands more customers were exposed but its website still tells some they are safe",
+   "id": "a9dae7881720",
+   "title": "Circle plans quantum-proof wallet registry with no guarantee of USDC recovery",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/trezor-says-thousands-more-customers-were-exposed-but-its-website-still-tells-some-they-are-safe/",
-   "published": "2026-12-15T10:20:51.000Z",
-   "coins": []
-  },
-  {
-   "id": "2ab95f6560e0",
-   "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
-   "published": "2026-12-15T10:18:41.000Z",
+   "link": "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/",
+   "published": "2026-12-16T00:40:33.000Z",
    "coins": [
     "USDC"
    ]
   },
   {
-   "id": "50b86b41c38c",
-   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T09:48:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "6e6a8e2333f4",
-   "title": "The next generation of crypto speculators may no longer need altcoins",
+   "id": "ce05faa8c4da",
+   "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/",
-   "published": "2026-12-15T09:10:52.000Z",
+   "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
+   "published": "2026-12-15T23:30:28.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "b19747d7e449",
+   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+   "published": "2026-12-15T22:32:00.000Z",
    "coins": []
-  },
-  {
-   "id": "e6cfe0d29a4c",
-   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-   "published": "2026-12-15T08:38:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6d455d87cfff",
-   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T07:49:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "47c9ab21ffec",
-   "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/",
-   "published": "2026-12-15T07:30:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "3c02fab440b0",
-   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-   "published": "2026-12-15T07:20:59.000Z",
-   "coins": [
-    "ETH"
-   ]
   },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T05:43:28.000Z",
+   "published": "2026-12-15T22:31:49.000Z",
    "coins": []
   },
   {
-   "id": "e8fc36b120b8",
-   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "id": "da538b0efe27",
+   "title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
+   "published": "2026-12-15T22:10:58.000Z",
+   "coins": []
+  },
+  {
+   "id": "d17e4aa688fc",
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T05:38:11.000Z",
+   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T22:02:20.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9fa56461e689",
+   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+   "published": "2026-12-15T21:56:53.000Z",
+   "coins": []
+  },
+  {
+   "id": "a29e4a93cd30",
+   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T21:47:40.000Z",
+   "coins": []
+  },
+  {
+   "id": "65c6d314e167",
+   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T21:10:26.000Z",
+   "coins": []
+  },
+  {
+   "id": "765e7817f0e5",
+   "title": "Claude agents started enforcing approval rules that humans never intended",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/",
+   "published": "2026-12-15T20:50:11.000Z",
+   "coins": []
+  },
+  {
+   "id": "3d49920352c6",
+   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+   "published": "2026-12-15T20:46:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "2778e6ea478e",
+   "title": "Bank of England lays out final terms for sterling stablecoins",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T20:44:48.000Z",
+   "coins": []
+  },
+  {
+   "id": "299dfc93a42e",
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+   "published": "2026-12-15T20:26:28.000Z",
+   "coins": []
+  },
+  {
+   "id": "550680a677a5",
+   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+   "published": "2026-12-15T20:21:25.000Z",
+   "coins": []
+  },
+  {
+   "id": "2f6ee36c657b",
+   "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/",
+   "published": "2026-12-15T19:40:16.000Z",
    "coins": [
     "ETH"
    ]
   },
   {
-   "id": "6c3eb42fbe7d",
-   "title": "Chinese PhD student claims he cracked an AI architecture that could help robots learn and act",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/chinese-phd-student-claims-he-cracked-an-ai-architecture-that-could-help-robots-learn-and-act/",
-   "published": "2026-12-15T05:20:27.000Z",
+   "id": "f7b9685d4eef",
+   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "published": "2026-12-15T19:16:03.000Z",
    "coins": []
   },
   {
-   "id": "00e02c14f8cc",
-   "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
-   "published": "2026-12-15T05:11:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e0e953137b5b",
-   "title": "Bitcoin home miners could bypass mining pools with a new proposal",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-home-miners-could-bypass-mining-pools-with-a-new-proposal/",
-   "published": "2026-12-15T03:10:25.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ce433cf88a49",
-   "title": "Businesses using multiple AI models may be diversifying less than they think",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/",
-   "published": "2026-12-15T01:50:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "c57e9d91b051",
-   "title": "US states sue to block CFTC’s new prediction market rule",
+   "id": "5b123f6439d5",
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T01:43:07.000Z",
-   "coins": []
-  },
-  {
-   "id": "12c1b14c9941",
-   "title": "Etherscan confirms server exploitation as Ethereum users await answers on data exposure",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/",
-   "published": "2026-12-15T00:40:37.000Z",
+   "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T19:10:43.000Z",
    "coins": [
     "ETH"
    ]
   },
   {
-   "id": "f72addd4534c",
-   "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+   "id": "a1a7b3e08eef",
+   "title": "GPT 6.3 Astra just proved to me that humans are still relevant",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/",
+   "published": "2026-12-15T19:05:47.000Z",
+   "coins": []
+  },
+  {
+   "id": "ee72fb2bbd4b",
+   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+   "published": "2026-12-15T18:46:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "8ae471e3dd0c",
+   "title": "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/",
+   "published": "2026-12-15T18:20:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "fe82fc195a53",
+   "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T18:19:39.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
+  {
+   "id": "3e080791ba6a",
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+   "published": "2026-12-15T18:16:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8691ec459e11",
+   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T18:03:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "41c83e2cc87d",
+   "title": "Google Cloud shuts down blockchain node services amid institutional push",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T17:38:26.000Z",
+   "coins": []
+  },
+  {
+   "id": "447a24109bc9",
+   "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
-   "published": "2026-12-14T23:59:32.000Z",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+   "published": "2026-12-15T17:37:29.000Z",
    "coins": []
   },
   {
-   "id": "2b86733d2cb4",
-   "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T23:39:02.000Z",
-   "coins": []
+   "id": "cc8c7c371b26",
+   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+   "published": "2026-12-15T17:29:27.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
   },
   {
-   "id": "1636f35a0f0b",
-   "title": "NEAR’s buyback wallet is growing more than 12 times faster than its network burns",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nears-buyback-wallet-is-growing-more-than-12-times-faster-than-its-network-burns/",
-   "published": "2026-12-14T23:30:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "dfbdecc87fd6",
-   "title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
-   "published": "2026-12-14T22:50:14.000Z",
+   "id": "67f127671c05",
+   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+   "published": "2026-12-15T17:15:36.000Z",
    "coins": [
     "BTC"
    ]
   },
   {
-   "id": "8fb4f6009f3d",
-   "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-   "published": "2026-12-14T22:36:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "86db8a8d2f7a",
-   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T22:29:25.000Z",
-   "coins": []
-  },
-  {
-   "id": "934955fa35cf",
-   "title": "If I move my Bitcoin off an exchange what happens to the photos of my passport used for KYC?",
+   "id": "5640a4d84b78",
+   "title": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/i-can-move-my-bitcoin-off-an-exchange-who-still-has-a-copy-of-my-passport/",
-   "published": "2026-12-14T22:20:12.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bc52e4b0601b",
-   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-   "published": "2026-12-14T22:09:44.000Z",
+   "link": "https://cryptoslate.com/us-banks-are-pushing-for-stricter-crypto-leverage-limits-and-even-4x-may-be-too-high/",
+   "published": "2026-12-15T17:00:59.000Z",
    "coins": []
   },
   {
-   "id": "fa72edc75a2f",
-   "title": "US regulator kicks off stablecoin licensing under new federal rules",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T21:51:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "f8a95a1777d3",
-   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T21:27:06.000Z",
-   "coins": [
-    "USDT"
-   ]
-  },
-  {
-   "id": "90f08a3a8a27",
-   "title": "Strategy’s $5 billion buyback spree could leave half its original STRC shares in circulation",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/",
-   "published": "2026-12-14T21:20:06.000Z",
-   "coins": []
-  },
-  {
-   "id": "7129a5ff9999",
-   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-   "published": "2026-12-14T20:36:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "84eb0fd20687",
-   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "id": "ee2796c64e67",
+   "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-   "published": "2026-12-14T20:32:08.000Z",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+   "published": "2026-12-15T16:39:55.000Z",
    "coins": []
   },
   {
-   "id": "b2ab34c7f02b",
-   "title": "AI is changing the world while we’re all busy making video games",
+   "id": "70b5d421f1be",
+   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+   "published": "2026-12-15T16:05:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2aee2d1dcd66",
+   "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
    "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ai-is-changing-the-world-while-were-all-busy-making-video-games/",
-   "published": "2026-12-14T20:10:12.000Z",
+   "link": "https://cryptoslate.com/geminis-election-forecasts-moved-toward-polymarket-odds-and-rarely-said-so/",
+   "published": "2026-12-15T16:00:22.000Z",
    "coins": []
   },
   {
-   "id": "455e28c6ac16",
-   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T20:08:57.000Z",
+   "id": "6640d236c91f",
+   "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+   "published": "2026-12-15T16:00:00.000Z",
    "coins": []
   },
   {
-   "id": "3a32328c77b1",
-   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+   "id": "d748173cca4b",
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
    "source": "Decrypt",
-   "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-   "published": "2026-12-14T19:36:04.000Z",
+   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "published": "2026-12-15T15:54:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "082082738279",
+   "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+   "published": "2026-12-15T15:10:47.000Z",
+   "coins": []
+  },
+  {
+   "id": "daa0a5d6d778",
+   "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
+   "published": "2026-12-15T15:00:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e64fe3a70c91",
+   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+   "published": "2026-12-15T14:01:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "b09a09951335",
+   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+   "published": "2026-12-15T13:59:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "21d21d4a82d6",
+   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+   "published": "2026-12-15T13:38:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d308f9bb213c",
+   "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+   "published": "2026-12-15T13:35:02.000Z",
    "coins": [
     "ETH"
    ]
   },
   {
-   "id": "9468f3b9b1f2",
-   "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-shorts-have-tripled-but-two-catalysts-could-turn-the-tables-on-the-bears/",
-   "published": "2026-12-14T19:10:08.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3f74d33da859",
-   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-   "published": "2026-12-14T19:09:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "72479f74f757",
-   "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T18:18:19.000Z",
-   "coins": []
-  },
-  {
-   "id": "b53ecde038d5",
-   "title": "Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it/",
-   "published": "2026-12-14T18:00:58.000Z",
-   "coins": []
-  },
-  {
-   "id": "29400dfa4896",
-   "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-   "published": "2026-12-14T17:46:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8b122ae1f765",
-   "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+   "id": "dcfcfba7aa9e",
+   "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
    "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
-   "published": "2026-12-14T17:40:15.000Z",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+   "published": "2026-12-15T13:31:02.000Z",
    "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "00072031c2eb",
-   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T17:27:42.000Z",
-   "coins": [
-    "BTC"
+    "LINK"
    ]
   }
  ]
