@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:33:14.480Z",
+ "updated": "2026-12-16T03:35:15.962Z",
  "items": [
   {
    "id": "2fcf95825691",
@@ -10,6 +10,14 @@
    "coins": [
     "USDT"
    ]
+  },
+  {
+   "id": "82c7d38b896c",
+   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T03:29:45.000Z",
+   "coins": []
   },
   {
    "id": "75ac3578265d",
@@ -347,14 +355,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e64fe3a70c91",
-   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "published": "2026-12-15T14:01:02.000Z",
-   "coins": []
   }
  ]
 }
