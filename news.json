@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T16:46:37.452Z",
+ "updated": "2026-12-16T17:22:41.448Z",
  "items": [
+  {
+   "id": "2020549997c2",
+   "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+   "published": "2026-12-16T17:15:02.000Z",
+   "coins": []
+  },
   {
    "id": "5b91331b5650",
    "title": "Stablecoin Supply Lowest Level Since 2025",
@@ -355,16 +363,6 @@
    "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
    "published": "2026-12-15T22:10:58.000Z",
    "coins": []
-  },
-  {
-   "id": "d17e4aa688fc",
-   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T22:02:20.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
