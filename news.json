@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T03:49:19.882Z",
+ "updated": "2026-12-16T04:23:23.281Z",
  "items": [
+  {
+   "id": "f1d0342dd6cb",
+   "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+   "published": "2026-12-16T04:23:00.000Z",
+   "coins": []
+  },
   {
    "id": "b509267e80cf",
    "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
@@ -345,14 +353,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "082082738279",
-   "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-   "published": "2026-12-15T15:10:47.000Z",
-   "coins": []
   }
  ]
 }
