@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T16:32:35.044Z",
+ "updated": "2026-12-16T16:46:37.452Z",
  "items": [
+  {
+   "id": "5b91331b5650",
+   "title": "Stablecoin Supply Lowest Level Since 2025",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+   "published": "2026-12-16T16:45:04.000Z",
+   "coins": []
+  },
   {
    "id": "d137d79ef39e",
    "title": "Tether overtakes Ethereum even as USDT shrinks",
@@ -357,14 +365,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "9fa56461e689",
-   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-   "published": "2026-12-15T21:56:53.000Z",
-   "coins": []
   }
  ]
 }
