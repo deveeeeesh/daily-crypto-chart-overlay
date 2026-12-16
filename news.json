@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T22:24:13.509Z",
+ "updated": "2026-12-16T22:32:15.293Z",
  "items": [
+  {
+   "id": "4e52fb074a90",
+   "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+   "published": "2026-12-16T22:30:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -353,14 +363,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "c18cda2852b6",
-   "title": "StarkWare CEO reveals how he would build a blockchain to survive 100 years of AI breakthroughs",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/starkware-ceo-reveals-how-he-would-build-a-blockchain-to-survive-100-years-of-ai-breakthroughs/",
-   "published": "2026-12-16T08:50:16.000Z",
-   "coins": []
   }
  ]
 }
