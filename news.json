@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T15:16:23.100Z",
+ "updated": "2026-12-16T15:32:25.358Z",
  "items": [
+  {
+   "id": "cb2232bbf5c9",
+   "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/",
+   "published": "2026-12-16T15:30:20.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "c264b9227d43",
    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
@@ -347,14 +357,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
    "published": "2026-12-15T20:46:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "2778e6ea478e",
-   "title": "Bank of England lays out final terms for sterling stablecoins",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T20:44:48.000Z",
    "coins": []
   }
  ]
