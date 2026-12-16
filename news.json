@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T16:30:33.687Z",
+ "updated": "2026-12-16T16:32:35.044Z",
  "items": [
+  {
+   "id": "d137d79ef39e",
+   "title": "Tether overtakes Ethereum even as USDT shrinks",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/",
+   "published": "2026-12-16T16:30:47.000Z",
+   "coins": [
+    "ETH",
+    "USDT"
+   ]
+  },
   {
    "id": "a47097227795",
    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -353,14 +364,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
    "published": "2026-12-15T21:56:53.000Z",
-   "coins": []
-  },
-  {
-   "id": "a29e4a93cd30",
-   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T21:47:40.000Z",
    "coins": []
   }
  ]
