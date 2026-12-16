@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T22:32:15.293Z",
+ "updated": "2026-12-16T22:36:16.847Z",
  "items": [
+  {
+   "id": "c7210be0052e",
+   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+   "published": "2026-12-16T22:35:09.000Z",
+   "coins": []
+  },
   {
    "id": "4e52fb074a90",
    "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
@@ -350,16 +358,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T10:05:34.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4fb7c802a25a",
-   "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-   "published": "2026-12-16T10:00:09.000Z",
    "coins": [
     "BTC"
    ]
