@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T21:54:06.648Z",
+ "updated": "2026-12-16T22:16:11.743Z",
  "items": [
+  {
+   "id": "96d96b80ce24",
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+   "published": "2026-12-16T22:15:02.000Z",
+   "coins": []
+  },
   {
    "id": "2e4a8d7c3b5d",
    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -353,16 +361,6 @@
    "link": "https://cryptoslate.com/starkware-ceo-reveals-how-he-would-build-a-blockchain-to-survive-100-years-of-ai-breakthroughs/",
    "published": "2026-12-16T08:50:16.000Z",
    "coins": []
-  },
-  {
-   "id": "26a37b120183",
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T08:43:09.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
