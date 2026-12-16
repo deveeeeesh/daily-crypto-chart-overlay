@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T04:23:23.281Z",
+ "updated": "2026-12-16T04:35:25.270Z",
  "items": [
+  {
+   "id": "fd5d62577980",
+   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T04:32:00.000Z",
+   "coins": []
+  },
   {
    "id": "f1d0342dd6cb",
    "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
@@ -343,16 +351,6 @@
    "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
    "published": "2026-12-15T16:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "d748173cca4b",
-   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-   "published": "2026-12-15T15:54:09.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
