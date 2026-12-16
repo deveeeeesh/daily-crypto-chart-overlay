@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T16:22:31.859Z",
+ "updated": "2026-12-16T16:30:33.687Z",
  "items": [
+  {
+   "id": "a47097227795",
+   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T16:24:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "4292bc0a9fae",
    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
@@ -351,14 +361,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-15T21:47:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "65c6d314e167",
-   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T21:10:26.000Z",
    "coins": []
   }
  ]
