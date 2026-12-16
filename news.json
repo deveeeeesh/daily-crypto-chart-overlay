@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T03:35:15.962Z",
+ "updated": "2026-12-16T03:49:19.882Z",
  "items": [
+  {
+   "id": "b509267e80cf",
+   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+   "published": "2026-12-16T03:49:09.000Z",
+   "coins": []
+  },
   {
    "id": "2fcf95825691",
    "title": "Tether has frozen $7.2 billion in USDT but how much has reached victims?",
@@ -345,16 +353,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
    "published": "2026-12-15T15:10:47.000Z",
    "coins": []
-  },
-  {
-   "id": "daa0a5d6d778",
-   "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
-   "published": "2026-12-15T15:00:10.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
