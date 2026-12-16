@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T01:27:02.217Z",
+ "updated": "2026-12-16T01:53:05.876Z",
  "items": [
+  {
+   "id": "7e480cb53483",
+   "title": "Kraken warns liquidation alerts for its new Bitcoin loans may come too late",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/",
+   "published": "2026-12-16T01:50:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "66d2b6f427ce",
    "title": "The quantum sell-off and what’s next for crypto liquid funds",
@@ -344,16 +354,6 @@
    "published": "2026-12-15T13:38:39.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "d308f9bb213c",
-   "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-   "published": "2026-12-15T13:35:02.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
