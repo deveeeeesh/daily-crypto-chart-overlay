@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T13:02:03.929Z",
+ "updated": "2026-12-16T13:06:05.490Z",
  "items": [
+  {
+   "id": "10934adaba00",
+   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+   "published": "2026-12-16T13:01:02.000Z",
+   "coins": []
+  },
   {
    "id": "dd0310e47cdb",
    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
@@ -344,16 +352,6 @@
    "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
    "published": "2026-12-15T18:46:03.000Z",
    "coins": []
-  },
-  {
-   "id": "8ae471e3dd0c",
-   "title": "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/",
-   "published": "2026-12-15T18:20:54.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
