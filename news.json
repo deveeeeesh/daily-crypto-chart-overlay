@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T15:32:25.358Z",
+ "updated": "2026-12-16T16:08:29.560Z",
  "items": [
+  {
+   "id": "1101a5a712fd",
+   "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+   "published": "2026-12-16T16:07:03.000Z",
+   "coins": []
+  },
   {
    "id": "cb2232bbf5c9",
    "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
@@ -349,14 +357,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/",
    "published": "2026-12-15T20:50:11.000Z",
-   "coins": []
-  },
-  {
-   "id": "3d49920352c6",
-   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-   "published": "2026-12-15T20:46:03.000Z",
    "coins": []
   }
  ]
