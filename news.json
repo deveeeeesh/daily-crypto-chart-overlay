@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T21:41:55.448Z",
+ "updated": "2026-12-17T21:47:57.709Z",
  "items": [
+  {
+   "id": "247fa0448fa5",
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T21:44:08.000Z",
+   "coins": []
+  },
   {
    "id": "61ea96c507f5",
    "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
@@ -352,14 +360,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "327567b4f38c",
-   "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
-   "published": "2026-12-17T11:08:57.000Z",
-   "coins": []
   }
  ]
 }
