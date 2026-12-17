@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T13:05:03.459Z",
+ "updated": "2026-12-17T13:19:06.748Z",
  "items": [
+  {
+   "id": "299a566db4af",
+   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T13:13:17.000Z",
+   "coins": []
+  },
   {
    "id": "11a232ca4944",
    "title": "Tokenized stocks find an unlikely growth engine in memecoins",
@@ -339,14 +347,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
    "published": "2026-12-16T17:15:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "5b91331b5650",
-   "title": "Stablecoin Supply Lowest Level Since 2025",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-   "published": "2026-12-16T16:45:04.000Z",
    "coins": []
   }
  ]
