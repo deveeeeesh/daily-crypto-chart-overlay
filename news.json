@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T14:01:20.653Z",
+ "updated": "2026-12-17T14:05:22.685Z",
  "items": [
+  {
+   "id": "1b6dea559eb2",
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T14:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "d293e9d4bb3f",
    "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
@@ -341,14 +349,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
    "published": "2026-12-16T18:19:29.000Z",
-   "coins": []
-  },
-  {
-   "id": "0b1089a5bb0b",
-   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T18:17:25.000Z",
    "coins": []
   }
  ]
