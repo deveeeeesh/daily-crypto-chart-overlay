@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:05:13.798Z",
+ "updated": "2026-12-17T18:07:16.093Z",
  "items": [
   {
    "id": "b4085552dec8",
@@ -9,6 +9,16 @@
    "published": "2026-12-17T18:05:02.000Z",
    "coins": [
     "LINK"
+   ]
+  },
+  {
+   "id": "d5fa2cd15b4a",
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+   "published": "2026-12-17T18:01:58.000Z",
+   "coins": [
+    "BTC"
    ]
   },
   {
@@ -349,14 +359,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "0133d0779a53",
-   "title": "SEC staff says certain DeFi lending activities don’t require registration",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T00:44:15.000Z",
-   "coins": []
   }
  ]
 }
