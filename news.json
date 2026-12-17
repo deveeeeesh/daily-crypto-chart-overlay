@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T21:31:52.799Z",
+ "updated": "2026-12-17T21:41:55.448Z",
  "items": [
+  {
+   "id": "61ea96c507f5",
+   "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+   "published": "2026-12-17T21:35:52.000Z",
+   "coins": []
+  },
   {
    "id": "a1466f99e19b",
    "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
@@ -351,14 +359,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
    "published": "2026-12-17T11:08:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "64236a43dd84",
-   "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/",
-   "published": "2026-12-17T11:04:22.000Z",
    "coins": []
   }
  ]
