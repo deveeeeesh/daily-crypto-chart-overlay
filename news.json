@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T21:03:48.071Z",
+ "updated": "2026-12-17T21:31:52.799Z",
  "items": [
+  {
+   "id": "a1466f99e19b",
+   "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
+   "published": "2026-12-17T21:30:02.000Z",
+   "coins": []
+  },
   {
    "id": "d2c506cbaf8c",
    "title": "Japan’s megabanks near stablecoin trading approval: Report",
@@ -351,14 +359,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/",
    "published": "2026-12-17T11:04:22.000Z",
-   "coins": []
-  },
-  {
-   "id": "344184e0aff1",
-   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T10:51:54.000Z",
    "coins": []
   }
  ]
