@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T19:01:26.908Z",
+ "updated": "2026-12-17T19:09:29.251Z",
  "items": [
+  {
+   "id": "e2ea075c1864",
+   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+   "published": "2026-12-17T19:08:48.000Z",
+   "coins": []
+  },
   {
    "id": "37ab288af862",
    "title": "Ripple released 3.6 billion XRP during one of the token’s toughest years",
@@ -348,16 +356,6 @@
    "published": "2026-12-17T08:10:45.000Z",
    "coins": [
     "ADA"
-   ]
-  },
-  {
-   "id": "48cdfe7417c4",
-   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-   "published": "2026-12-17T07:16:27.000Z",
-   "coins": [
-    "SOL"
    ]
   }
  ]
