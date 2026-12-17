@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T17:12:33.648Z",
+ "updated": "2026-12-17T17:18:35.902Z",
  "items": [
+  {
+   "id": "48c546394d9b",
+   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T17:12:06.000Z",
+   "coins": []
+  },
   {
    "id": "80c6ed8ce3a7",
    "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
@@ -345,14 +353,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "96d96b80ce24",
-   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-   "published": "2026-12-16T22:15:02.000Z",
-   "coins": []
   }
  ]
 }
