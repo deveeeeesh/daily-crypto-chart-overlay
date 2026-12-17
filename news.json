@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T11:06:39.184Z",
+ "updated": "2026-12-17T11:10:41.109Z",
  "items": [
+  {
+   "id": "327567b4f38c",
+   "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+   "published": "2026-12-17T11:08:57.000Z",
+   "coins": []
+  },
   {
    "id": "64236a43dd84",
    "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
@@ -343,16 +351,6 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
    "published": "2026-12-16T16:07:03.000Z",
    "coins": []
-  },
-  {
-   "id": "cb2232bbf5c9",
-   "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/",
-   "published": "2026-12-16T15:30:20.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
