@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T16:30:15.760Z",
+ "updated": "2026-12-17T16:32:17.659Z",
  "items": [
+  {
+   "id": "21bd7a6742c3",
+   "title": "Drift’s comeback fails as victims of its $285 million hack face one cent on the dollar",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
+   "published": "2026-12-17T16:30:02.000Z",
+   "coins": []
+  },
   {
    "id": "93f50a00d8ce",
    "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
@@ -8,6 +16,17 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
    "published": "2026-12-17T16:28:17.000Z",
    "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "381350db2823",
+   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "published": "2026-12-17T16:26:58.000Z",
+   "coins": [
+    "BTC",
     "ETH"
    ]
   },
@@ -336,24 +355,6 @@
    "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T21:19:53.000Z",
    "coins": []
-  },
-  {
-   "id": "826ceb7d978f",
-   "title": "An AI robot controller went from 97% success to 18% when researchers put obstacles in its way",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/an-ai-robot-controller-went-from-97-success-to-18-when-researchers-put-obstacles-in-its-way/",
-   "published": "2026-12-16T21:10:25.000Z",
-   "coins": []
-  },
-  {
-   "id": "88b2461c462e",
-   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-   "published": "2026-12-16T20:36:03.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
