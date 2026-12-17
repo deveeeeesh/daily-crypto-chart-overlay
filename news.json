@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T14:05:22.685Z",
+ "updated": "2026-12-17T14:27:27.309Z",
  "items": [
+  {
+   "id": "994d33b29958",
+   "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
+   "published": "2026-12-17T14:25:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1b6dea559eb2",
    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
@@ -341,14 +351,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/anthropic-estimates-a-195-fold-jump-in-ai-agent-output-what-did-it-count/",
    "published": "2026-12-16T18:30:10.000Z",
-   "coins": []
-  },
-  {
-   "id": "671f38961233",
-   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-   "published": "2026-12-16T18:19:29.000Z",
    "coins": []
   }
  ]
