@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T13:25:09.173Z",
+ "updated": "2026-12-17T13:27:11.098Z",
  "items": [
+  {
+   "id": "08bf93fbcad6",
+   "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
+   "published": "2026-12-17T13:25:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -340,14 +350,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "2020549997c2",
-   "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-   "published": "2026-12-16T17:15:02.000Z",
-   "coins": []
   }
  ]
 }
