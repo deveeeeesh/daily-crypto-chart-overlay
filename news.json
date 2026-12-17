@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T12:26:54.837Z",
+ "updated": "2026-12-17T12:40:58.550Z",
  "items": [
+  {
+   "id": "eb4b38c34d10",
+   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T12:30:46.000Z",
+   "coins": []
+  },
   {
    "id": "fb283d582e05",
    "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
@@ -342,16 +350,6 @@
    "coins": [
     "ETH",
     "USDT"
-   ]
-  },
-  {
-   "id": "a47097227795",
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T16:24:15.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
