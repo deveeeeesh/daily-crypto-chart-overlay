@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T00:04:25.372Z",
+ "updated": "2026-12-17T00:12:27.599Z",
  "items": [
+  {
+   "id": "1a6944b7c9e0",
+   "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
+   "published": "2026-12-17T00:10:07.000Z",
+   "coins": []
+  },
   {
    "id": "40f6406d81c0",
    "title": "Robinhood joins crypto firms seeking US national bank charters",
@@ -351,14 +359,6 @@
    "coins": [
     "LINK"
    ]
-  },
-  {
-   "id": "b7c465e4f692",
-   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T10:26:07.000Z",
-   "coins": []
   }
  ]
 }
