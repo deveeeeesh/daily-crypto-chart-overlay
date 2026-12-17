@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T17:51:08.717Z",
+ "updated": "2026-12-17T17:53:10.906Z",
  "items": [
+  {
+   "id": "e625c9033271",
+   "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/",
+   "published": "2026-12-17T17:50:20.000Z",
+   "coins": []
+  },
   {
    "id": "298340ee7533",
    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
@@ -129,6 +137,14 @@
    ]
   },
   {
+   "id": "1b6dea559eb2",
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T14:00:00.000Z",
+   "coins": []
+  },
+  {
    "id": "d293e9d4bb3f",
    "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
    "source": "The Block",
@@ -137,14 +153,6 @@
    "coins": [
     "AVAX"
    ]
-  },
-  {
-   "id": "1b6dea559eb2",
-   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T14:00:00.000Z",
-   "coins": []
   },
   {
    "id": "354483831d13",
@@ -344,14 +352,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T23:54:23.000Z",
-   "coins": []
-  },
-  {
-   "id": "c7210be0052e",
-   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-   "published": "2026-12-16T22:35:09.000Z",
    "coins": []
   }
  ]
