@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T17:53:10.906Z",
+ "updated": "2026-12-17T18:05:13.798Z",
  "items": [
+  {
+   "id": "b4085552dec8",
+   "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+   "published": "2026-12-17T18:05:02.000Z",
+   "coins": [
+    "LINK"
+   ]
+  },
   {
    "id": "e625c9033271",
    "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
@@ -34,6 +44,16 @@
    "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "published": "2026-12-17T17:06:05.000Z",
    "coins": []
+  },
+  {
+   "id": "1a2ad192785d",
+   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+   "published": "2026-12-17T17:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
   },
   {
    "id": "59f669c0eefa",
@@ -336,22 +356,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T00:44:15.000Z",
-   "coins": []
-  },
-  {
-   "id": "1a6944b7c9e0",
-   "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
-   "published": "2026-12-17T00:10:07.000Z",
-   "coins": []
-  },
-  {
-   "id": "40f6406d81c0",
-   "title": "Robinhood joins crypto firms seeking US national bank charters",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T23:54:23.000Z",
    "coins": []
   }
  ]
