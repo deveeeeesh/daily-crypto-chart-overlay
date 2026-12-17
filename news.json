@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T22:14:19.096Z",
+ "updated": "2026-12-17T22:42:23.016Z",
  "items": [
+  {
+   "id": "811803bbc6f6",
+   "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+   "published": "2026-12-17T22:40:30.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "ea67e7a96870",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -347,14 +357,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T13:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "eb4b38c34d10",
-   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T12:30:46.000Z",
    "coins": []
   }
  ]
