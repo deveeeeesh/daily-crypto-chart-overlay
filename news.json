@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:42:46.433Z",
+ "updated": "2026-12-17T17:51:08.717Z",
  "items": [
   {
    "id": "298340ee7533",
@@ -129,14 +129,6 @@
    ]
   },
   {
-   "id": "1b6dea559eb2",
-   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T14:00:00.000Z",
-   "coins": []
-  },
-  {
    "id": "d293e9d4bb3f",
    "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
    "source": "The Block",
@@ -145,6 +137,14 @@
    "coins": [
     "AVAX"
    ]
+  },
+  {
+   "id": "1b6dea559eb2",
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T14:00:00.000Z",
+   "coins": []
   },
   {
    "id": "354483831d13",
