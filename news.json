@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T14:27:27.309Z",
+ "updated": "2026-12-17T15:11:34.953Z",
  "items": [
+  {
+   "id": "845ef83c50d7",
+   "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+   "published": "2026-12-17T15:09:30.000Z",
+   "coins": []
+  },
   {
    "id": "994d33b29958",
    "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
@@ -344,14 +352,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "280e5e4b9bf0",
-   "title": "Anthropic’s AI agents could match March’s work volume in 3.8 hours by October",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/anthropic-estimates-a-195-fold-jump-in-ai-agent-output-what-did-it-count/",
-   "published": "2026-12-16T18:30:10.000Z",
-   "coins": []
   }
  ]
 }
