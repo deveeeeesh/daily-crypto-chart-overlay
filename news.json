@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T04:36:48.398Z",
+ "updated": "2026-12-17T05:10:55.608Z",
  "items": [
+  {
+   "id": "9eb34ec5b6ff",
+   "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "published": "2026-12-17T05:09:21.000Z",
+   "coins": []
+  },
   {
    "id": "0d36a62c88c3",
    "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
@@ -347,16 +355,6 @@
    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
    "published": "2026-12-16T13:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "38695cba4e85",
-   "title": "Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
-   "published": "2026-12-16T12:30:13.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
