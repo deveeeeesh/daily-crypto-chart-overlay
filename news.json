@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T20:23:42.307Z",
+ "updated": "2026-12-17T21:03:48.071Z",
  "items": [
+  {
+   "id": "d2c506cbaf8c",
+   "title": "Japan’s megabanks near stablecoin trading approval: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T20:55:43.000Z",
+   "coins": []
+  },
   {
    "id": "c586f19ff90e",
    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
@@ -351,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T10:51:54.000Z",
-   "coins": []
-  },
-  {
-   "id": "629ade70a718",
-   "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
-   "published": "2026-12-17T09:56:37.000Z",
    "coins": []
   }
  ]
