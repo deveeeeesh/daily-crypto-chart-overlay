@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T22:42:23.016Z",
+ "updated": "2026-12-17T22:46:24.897Z",
  "items": [
+  {
+   "id": "7d4116a56dfa",
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+   "published": "2026-12-17T22:41:13.000Z",
+   "coins": []
+  },
   {
    "id": "811803bbc6f6",
    "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
@@ -349,14 +357,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T13:13:17.000Z",
-   "coins": []
-  },
-  {
-   "id": "11a232ca4944",
-   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T13:00:00.000Z",
    "coins": []
   }
  ]
