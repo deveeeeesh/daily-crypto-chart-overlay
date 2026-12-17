@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T06:05:04.878Z",
+ "updated": "2026-12-17T07:17:33.982Z",
  "items": [
+  {
+   "id": "48cdfe7417c4",
+   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+   "published": "2026-12-17T07:16:27.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -347,14 +357,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "10934adaba00",
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-   "published": "2026-12-16T13:01:02.000Z",
-   "coins": []
   }
  ]
 }
