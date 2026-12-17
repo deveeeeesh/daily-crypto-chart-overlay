@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T16:32:17.659Z",
+ "updated": "2026-12-17T16:56:29.683Z",
  "items": [
+  {
+   "id": "59f669c0eefa",
+   "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+   "published": "2026-12-17T16:55:02.000Z",
+   "coins": []
+  },
   {
    "id": "21bd7a6742c3",
    "title": "Drift’s comeback fails as victims of its $285 million hack face one cent on the dollar",
@@ -347,14 +355,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "9f5a0965577a",
-   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T21:19:53.000Z",
-   "coins": []
   }
  ]
 }
