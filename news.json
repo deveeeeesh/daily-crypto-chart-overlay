@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T00:12:27.599Z",
+ "updated": "2026-12-17T00:48:31.876Z",
  "items": [
+  {
+   "id": "0133d0779a53",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T00:44:15.000Z",
+   "coins": []
+  },
   {
    "id": "1a6944b7c9e0",
    "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
@@ -348,16 +356,6 @@
    "published": "2026-12-16T11:10:20.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "0dd642dc291c",
-   "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-   "published": "2026-12-16T11:00:00.000Z",
-   "coins": [
-    "LINK"
    ]
   }
  ]
