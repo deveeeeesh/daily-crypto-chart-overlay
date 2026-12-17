@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T08:22:04.026Z",
+ "updated": "2026-12-17T09:38:22.528Z",
  "items": [
+  {
+   "id": "56c3d5493924",
+   "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
+   "published": "2026-12-17T09:30:26.000Z",
+   "coins": []
+  },
+  {
+   "id": "091e3a5c8178",
+   "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T09:26:02.000Z",
+   "coins": []
+  },
   {
    "id": "e0c9fe0269b6",
    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
@@ -338,24 +354,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
    "published": "2026-12-16T14:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "b58ef3a9699e",
-   "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-   "published": "2026-12-16T13:55:46.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2f359c8e8f82",
-   "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-the-uks-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday/",
-   "published": "2026-12-16T13:30:20.000Z",
    "coins": []
   }
  ]
