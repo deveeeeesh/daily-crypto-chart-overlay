@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T22:08:02.974Z",
+ "updated": "2026-12-17T22:14:19.096Z",
  "items": [
+  {
+   "id": "ea67e7a96870",
+   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T22:02:28.000Z",
+   "coins": []
+  },
   {
    "id": "68f4ffeae0be",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest",
@@ -348,16 +356,6 @@
    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T12:30:46.000Z",
    "coins": []
-  },
-  {
-   "id": "fb283d582e05",
-   "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
-   "published": "2026-12-17T12:25:46.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
