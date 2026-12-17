@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T12:40:58.550Z",
+ "updated": "2026-12-17T13:05:03.459Z",
  "items": [
+  {
+   "id": "11a232ca4944",
+   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T13:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "eb4b38c34d10",
    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
@@ -340,17 +348,6 @@
    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
    "published": "2026-12-16T16:45:04.000Z",
    "coins": []
-  },
-  {
-   "id": "d137d79ef39e",
-   "title": "Tether overtakes Ethereum even as USDT shrinks",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/",
-   "published": "2026-12-16T16:30:47.000Z",
-   "coins": [
-    "ETH",
-    "USDT"
-   ]
   }
  ]
 }
