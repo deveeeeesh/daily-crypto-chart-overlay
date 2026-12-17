@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T15:11:34.953Z",
+ "updated": "2026-12-17T15:19:37.609Z",
  "items": [
+  {
+   "id": "b9c1b5942d43",
+   "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+   "published": "2026-12-17T15:17:39.000Z",
+   "coins": []
+  },
   {
    "id": "845ef83c50d7",
    "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
@@ -341,16 +349,6 @@
    "published": "2026-12-16T19:17:12.000Z",
    "coins": [
     "USDC"
-   ]
-  },
-  {
-   "id": "b7fa65d9856c",
-   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T18:54:11.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
