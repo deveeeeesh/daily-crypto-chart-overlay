@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T13:33:15.051Z",
+ "updated": "2026-12-17T14:01:20.653Z",
  "items": [
+  {
+   "id": "d293e9d4bb3f",
+   "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+   "published": "2026-12-17T14:00:00.000Z",
+   "coins": [
+    "AVAX"
+   ]
+  },
   {
    "id": "354483831d13",
    "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
@@ -340,16 +350,6 @@
    "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T18:17:25.000Z",
    "coins": []
-  },
-  {
-   "id": "b3ad49b03100",
-   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "published": "2026-12-16T18:12:13.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
