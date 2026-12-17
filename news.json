@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T09:38:22.528Z",
+ "updated": "2026-12-17T09:58:26.781Z",
  "items": [
+  {
+   "id": "629ade70a718",
+   "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+   "published": "2026-12-17T09:56:37.000Z",
+   "coins": []
+  },
   {
    "id": "56c3d5493924",
    "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
@@ -346,14 +354,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care/",
    "published": "2026-12-16T14:30:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "0d7284623a21",
-   "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-   "published": "2026-12-16T14:00:00.000Z",
    "coins": []
   }
  ]
