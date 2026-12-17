@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T13:27:11.098Z",
+ "updated": "2026-12-17T13:33:15.051Z",
  "items": [
+  {
+   "id": "354483831d13",
+   "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+   "published": "2026-12-17T13:31:40.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "08bf93fbcad6",
    "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
@@ -337,16 +347,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
    "published": "2026-12-16T18:12:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9225d42b254b",
-   "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-a-faster-theoretical-attack-on-bitcoin-keys-still-falls-short/",
-   "published": "2026-12-16T17:30:00.000Z",
    "coins": [
     "BTC"
    ]
