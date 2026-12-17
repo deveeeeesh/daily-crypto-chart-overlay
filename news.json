@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T21:47:57.709Z",
+ "updated": "2026-12-17T21:58:00.479Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T21:53:05.000Z",
+   "coins": []
+  },
   {
    "id": "247fa0448fa5",
    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
@@ -308,14 +316,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T13:20:38.000Z",
-   "coins": []
   },
   {
    "id": "299a566db4af",
