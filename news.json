@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T22:46:24.897Z",
+ "updated": "2026-12-17T23:02:27.841Z",
  "items": [
+  {
+   "id": "3b80388bd57f",
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "published": "2026-12-17T22:59:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7d4116a56dfa",
    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
@@ -350,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "299a566db4af",
-   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T13:13:17.000Z",
-   "coins": []
   }
  ]
 }
