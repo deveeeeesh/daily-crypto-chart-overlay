@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T18:53:24.638Z",
+ "updated": "2026-12-17T19:01:26.908Z",
  "items": [
+  {
+   "id": "37ab288af862",
+   "title": "Ripple released 3.6 billion XRP during one of the token’s toughest years",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+   "published": "2026-12-17T19:00:10.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "a4877ba274d4",
    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -349,14 +359,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "ef0b5790615a",
-   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T05:14:29.000Z",
-   "coins": []
   }
  ]
 }
