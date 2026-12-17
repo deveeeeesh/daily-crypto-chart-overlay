@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T16:56:29.683Z",
+ "updated": "2026-12-17T17:12:33.648Z",
  "items": [
+  {
+   "id": "80c6ed8ce3a7",
+   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+   "published": "2026-12-17T17:06:05.000Z",
+   "coins": []
+  },
   {
    "id": "59f669c0eefa",
    "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
@@ -345,16 +353,6 @@
    "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
    "published": "2026-12-16T22:15:02.000Z",
    "coins": []
-  },
-  {
-   "id": "2e4a8d7c3b5d",
-   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T21:44:46.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
