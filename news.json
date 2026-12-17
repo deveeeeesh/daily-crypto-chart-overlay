@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T17:18:35.902Z",
+ "updated": "2026-12-17T17:42:46.433Z",
  "items": [
+  {
+   "id": "298340ee7533",
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T17:35:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "48c546394d9b",
    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
@@ -343,16 +353,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
    "published": "2026-12-16T22:35:09.000Z",
    "coins": []
-  },
-  {
-   "id": "4e52fb074a90",
-   "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
-   "published": "2026-12-16T22:30:22.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
