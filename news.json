@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T07:17:33.982Z",
+ "updated": "2026-12-17T08:12:01.659Z",
  "items": [
+  {
+   "id": "8fd863b882bf",
+   "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
+   "published": "2026-12-17T08:10:45.000Z",
+   "coins": [
+    "ADA"
+   ]
+  },
   {
    "id": "48cdfe7417c4",
    "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
@@ -346,16 +356,6 @@
    "published": "2026-12-16T13:15:00.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "b2eac14f6bdc",
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T13:05:34.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
