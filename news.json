@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:51:22.664Z",
+ "updated": "2026-12-17T18:53:24.638Z",
  "items": [
   {
    "id": "a4877ba274d4",
@@ -7,6 +7,14 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
    "published": "2026-12-17T18:46:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "bb51290a4d64",
+   "title": "Russia, Brazil move to close gaps in crypto regulation",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T18:45:33.000Z",
    "coins": []
   },
   {
@@ -348,14 +356,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T05:14:29.000Z",
-   "coins": []
-  },
-  {
-   "id": "9eb34ec5b6ff",
-   "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
-   "published": "2026-12-17T05:09:21.000Z",
    "coins": []
   }
  ]
