@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T18:07:16.093Z",
+ "updated": "2026-12-17T18:51:22.664Z",
  "items": [
+  {
+   "id": "a4877ba274d4",
+   "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+   "published": "2026-12-17T18:46:03.000Z",
+   "coins": []
+  },
   {
    "id": "b4085552dec8",
    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
@@ -349,16 +357,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
    "published": "2026-12-17T05:09:21.000Z",
    "coins": []
-  },
-  {
-   "id": "0d36a62c88c3",
-   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-   "published": "2026-12-17T04:35:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
