@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:09:37.396Z",
+ "updated": "2026-12-17T20:13:39.625Z",
  "items": [
   {
    "id": "18296c0436af",
@@ -9,6 +9,17 @@
    "published": "2026-12-17T20:05:41.000Z",
    "coins": [
     "BTC"
+   ]
+  },
+  {
+   "id": "d6d7e38c4b4b",
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T20:05:06.000Z",
+   "coins": [
+    "ETH",
+    "SOL"
    ]
   },
   {
@@ -347,16 +358,6 @@
    "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T09:26:02.000Z",
    "coins": []
-  },
-  {
-   "id": "e0c9fe0269b6",
-   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T08:17:35.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
