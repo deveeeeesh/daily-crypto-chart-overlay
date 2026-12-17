@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T13:19:06.748Z",
+ "updated": "2026-12-17T13:25:09.173Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T13:20:38.000Z",
+   "coins": []
+  },
   {
    "id": "299a566db4af",
    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -122,14 +130,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T06:00:00.000Z",
-   "coins": []
   },
   {
    "id": "ef0b5790615a",
