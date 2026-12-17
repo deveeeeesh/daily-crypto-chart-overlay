@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T09:58:26.781Z",
+ "updated": "2026-12-17T11:00:36.689Z",
  "items": [
+  {
+   "id": "344184e0aff1",
+   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T10:51:54.000Z",
+   "coins": []
+  },
   {
    "id": "629ade70a718",
    "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
@@ -347,14 +355,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "57d31d5ccad2",
-   "title": "Singapore hospital recorded 17 fewer specialist follow-ups per 100 patients in AI-assisted allergy care",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care/",
-   "published": "2026-12-16T14:30:28.000Z",
-   "coins": []
   }
  ]
 }
