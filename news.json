@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-17T20:13:39.625Z",
+ "updated": "2026-12-17T20:23:42.307Z",
  "items": [
+  {
+   "id": "c586f19ff90e",
+   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+   "published": "2026-12-17T20:22:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ddc6b69f8c78",
+   "title": "Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/",
+   "published": "2026-12-17T20:20:57.000Z",
+   "coins": []
+  },
   {
    "id": "18296c0436af",
    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -341,22 +359,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
    "published": "2026-12-17T09:56:37.000Z",
-   "coins": []
-  },
-  {
-   "id": "56c3d5493924",
-   "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
-   "published": "2026-12-17T09:30:26.000Z",
-   "coins": []
-  },
-  {
-   "id": "091e3a5c8178",
-   "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T09:26:02.000Z",
    "coins": []
   }
  ]
