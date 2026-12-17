@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T19:09:29.251Z",
+ "updated": "2026-12-17T20:09:37.396Z",
  "items": [
+  {
+   "id": "18296c0436af",
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "published": "2026-12-17T20:05:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e2ea075c1864",
    "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
@@ -346,16 +356,6 @@
    "published": "2026-12-17T08:17:35.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "8fd863b882bf",
-   "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
-   "published": "2026-12-17T08:10:45.000Z",
-   "coins": [
-    "ADA"
    ]
   }
  ]
