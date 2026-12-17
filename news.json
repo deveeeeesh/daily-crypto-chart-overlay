@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T00:48:31.876Z",
+ "updated": "2026-12-17T04:36:48.398Z",
  "items": [
+  {
+   "id": "0d36a62c88c3",
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+   "published": "2026-12-17T04:35:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0133d0779a53",
    "title": "SEC staff says certain DeFi lending activities don’t require registration",
@@ -346,16 +356,6 @@
    "published": "2026-12-16T12:30:13.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "f2b3b9ef4d6c",
-   "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/",
-   "published": "2026-12-16T11:10:20.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
