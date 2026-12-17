@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T11:44:47.602Z",
+ "updated": "2026-12-17T12:26:54.837Z",
  "items": [
+  {
+   "id": "fb283d582e05",
+   "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
+   "published": "2026-12-17T12:25:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0b77f5d5b028",
    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
@@ -340,16 +350,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T16:24:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4292bc0a9fae",
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "published": "2026-12-16T16:18:09.000Z",
    "coins": [
     "BTC"
    ]
