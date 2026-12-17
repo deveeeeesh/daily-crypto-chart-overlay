@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-17T21:58:00.479Z",
+ "updated": "2026-12-17T22:08:02.974Z",
  "items": [
+  {
+   "id": "68f4ffeae0be",
+   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T22:02:28.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T21:53:05.000Z",
+   "published": "2026-12-17T21:59:21.000Z",
    "coins": []
   },
   {
@@ -349,16 +357,6 @@
    "published": "2026-12-17T12:25:46.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "0b77f5d5b028",
-   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T11:39:11.000Z",
-   "coins": [
-    "SOL"
    ]
   }
  ]
