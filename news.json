@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T19:43:26.111Z",
+ "updated": "2026-12-18T20:03:30.424Z",
  "items": [
+  {
+   "id": "86e74a544444",
+   "title": "Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/",
+   "published": "2026-12-18T20:00:19.000Z",
+   "coins": []
+  },
   {
    "id": "7ce1d1c3417f",
    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -355,14 +363,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T01:45:14.000Z",
-   "coins": []
-  },
-  {
-   "id": "987a488f0cdf",
-   "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
-   "published": "2026-12-18T01:10:45.000Z",
    "coins": []
   }
  ]
