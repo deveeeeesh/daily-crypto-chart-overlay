@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T16:08:43.909Z",
+ "updated": "2026-12-18T16:54:51.535Z",
  "items": [
+  {
+   "id": "dad0a9fd81ca",
+   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+   "published": "2026-12-18T16:53:55.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "02f601064c0f",
    "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
@@ -349,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T22:02:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "247fa0448fa5",
-   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T21:44:08.000Z",
    "coins": []
   }
  ]
