@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T11:22:03.875Z",
+ "updated": "2026-12-18T11:44:07.593Z",
  "items": [
+  {
+   "id": "e958ebfb748c",
+   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+   "published": "2026-12-18T11:40:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "012387d81d21",
    "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
@@ -345,16 +355,6 @@
    "published": "2026-12-17T18:05:02.000Z",
    "coins": [
     "LINK"
-   ]
-  },
-  {
-   "id": "d5fa2cd15b4a",
-   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-   "published": "2026-12-17T18:01:58.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
