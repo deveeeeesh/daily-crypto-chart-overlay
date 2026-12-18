@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T06:12:48.412Z",
+ "updated": "2026-12-18T07:28:58.370Z",
  "items": [
+  {
+   "id": "4dd8927260a0",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T07:24:15.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
   {
    "id": "dcf712a1f3db",
    "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
@@ -347,16 +358,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ]
-  },
-  {
-   "id": "71503d6f536f",
-   "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-   "published": "2026-12-17T16:20:22.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
