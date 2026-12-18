@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:10:34.467Z",
+ "updated": "2026-12-18T22:12:35.849Z",
  "items": [
   {
    "id": "51f72ee98689",
@@ -7,6 +7,14 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
    "published": "2026-12-18T22:09:09.000Z",
+   "coins": []
+  },
+  {
+   "id": "1edbf58bf193",
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T22:05:48.000Z",
    "coins": []
   },
   {
@@ -351,14 +359,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "65fb9aaaf355",
-   "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-   "published": "2026-12-18T09:19:56.000Z",
-   "coins": []
   }
  ]
 }
