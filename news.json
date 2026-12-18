@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T17:10:55.226Z",
+ "updated": "2026-12-18T17:26:59.051Z",
  "items": [
+  {
+   "id": "1784330b0231",
+   "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
+   "published": "2026-12-18T17:25:19.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "dc4f5dba6135",
    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
@@ -354,14 +364,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "ea67e7a96870",
-   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T22:02:28.000Z",
-   "coins": []
   }
  ]
 }
