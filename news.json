@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T12:32:13.916Z",
+ "updated": "2026-12-18T12:58:17.417Z",
  "items": [
+  {
+   "id": "c63b7670f4a2",
+   "title": "Why Bitcoin's $40K Zone Is 'a Level to Watch Rather Than a Line to Defend'",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+   "published": "2026-12-18T12:55:58.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "c5c9514143bd",
    "title": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
@@ -350,14 +360,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "a4877ba274d4",
-   "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-   "published": "2026-12-17T18:46:03.000Z",
-   "coins": []
   }
  ]
 }
