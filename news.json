@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T08:57:10.589Z",
+ "updated": "2026-12-18T09:21:27.193Z",
  "items": [
+  {
+   "id": "65fb9aaaf355",
+   "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+   "published": "2026-12-18T09:19:56.000Z",
+   "coins": []
+  },
   {
    "id": "565a00630f41",
    "title": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management",
@@ -346,16 +354,6 @@
    "link": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
    "published": "2026-12-17T16:30:02.000Z",
    "coins": []
-  },
-  {
-   "id": "93f50a00d8ce",
-   "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-   "published": "2026-12-17T16:28:17.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
