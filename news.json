@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T16:54:51.535Z",
+ "updated": "2026-12-18T17:10:55.226Z",
  "items": [
+  {
+   "id": "dc4f5dba6135",
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "published": "2026-12-18T17:08:44.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "dad0a9fd81ca",
    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
@@ -348,14 +358,6 @@
   {
    "id": "ea67e7a96870",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T22:02:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "68f4ffeae0be",
-   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T22:02:28.000Z",
