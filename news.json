@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T17:26:59.051Z",
+ "updated": "2026-12-18T17:47:03.553Z",
  "items": [
+  {
+   "id": "bc6705012410",
+   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T17:40:44.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "1784330b0231",
    "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
@@ -354,16 +364,6 @@
    "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
    "published": "2026-12-17T22:41:13.000Z",
    "coins": []
-  },
-  {
-   "id": "811803bbc6f6",
-   "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
-   "published": "2026-12-17T22:40:30.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
