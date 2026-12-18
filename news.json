@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T13:14:19.779Z",
+ "updated": "2026-12-18T13:24:21.613Z",
  "items": [
+  {
+   "id": "3a36b4c32a87",
+   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+   "published": "2026-12-18T13:18:36.000Z",
+   "coins": []
+  },
   {
    "id": "89fd37adeb56",
    "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
@@ -350,14 +358,6 @@
     "ETH",
     "SOL"
    ]
-  },
-  {
-   "id": "e2ea075c1864",
-   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-   "published": "2026-12-17T19:08:48.000Z",
-   "coins": []
   }
  ]
 }
