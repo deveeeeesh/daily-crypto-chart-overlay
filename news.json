@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T14:00:27.897Z",
+ "updated": "2026-12-18T14:40:32.130Z",
  "items": [
+  {
+   "id": "f0c61f0d570d",
+   "title": "Bitget secures Dubai license for spot and margin crypto trading",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T14:35:31.000Z",
+   "coins": []
+  },
   {
    "id": "6378e482edcc",
    "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
@@ -345,14 +353,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
    "published": "2026-12-17T21:30:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "d2c506cbaf8c",
-   "title": "Japan’s megabanks near stablecoin trading approval: Report",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T20:55:43.000Z",
    "coins": []
   }
  ]
