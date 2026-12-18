@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T18:43:15.763Z",
+ "updated": "2026-12-18T19:43:26.111Z",
  "items": [
+  {
+   "id": "7ce1d1c3417f",
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "published": "2026-12-18T19:36:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "808377629fcc",
    "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
@@ -353,14 +363,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
    "published": "2026-12-18T01:10:45.000Z",
-   "coins": []
-  },
-  {
-   "id": "2738d5d82c2b",
-   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T00:18:02.000Z",
    "coins": []
   }
  ]
