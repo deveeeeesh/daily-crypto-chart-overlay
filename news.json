@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T10:01:51.299Z",
+ "updated": "2026-12-18T10:33:54.632Z",
  "items": [
+  {
+   "id": "fa818906d0a2",
+   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+   "published": "2026-12-18T10:31:02.000Z",
+   "coins": []
+  },
   {
    "id": "1a9211cccf18",
    "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline",
@@ -346,16 +354,6 @@
    "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "published": "2026-12-17T17:06:05.000Z",
    "coins": []
-  },
-  {
-   "id": "1a2ad192785d",
-   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "published": "2026-12-17T17:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
