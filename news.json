@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T21:18:04.602Z",
+ "updated": "2026-12-18T21:36:07.633Z",
  "items": [
+  {
+   "id": "9e919978698d",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T21:31:21.000Z",
+   "coins": []
+  },
   {
    "id": "7e341bb0971d",
    "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
@@ -354,14 +362,6 @@
     "BTC",
     "ETH"
    ]
-  },
-  {
-   "id": "dcf712a1f3db",
-   "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-   "published": "2026-12-18T06:12:39.000Z",
-   "coins": []
   }
  ]
 }
