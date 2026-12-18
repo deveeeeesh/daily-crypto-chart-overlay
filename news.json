@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T22:32:58.619Z",
+ "updated": "2026-12-18T23:43:06.735Z",
  "items": [
+  {
+   "id": "560f4fdf0745",
+   "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
+   "published": "2026-12-18T23:40:53.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0ff49bd6188a",
    "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
@@ -350,14 +360,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
    "published": "2026-12-18T10:31:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "1a9211cccf18",
-   "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/",
-   "published": "2026-12-18T10:00:01.000Z",
    "coins": []
   }
  ]
