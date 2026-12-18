@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T17:47:03.553Z",
+ "updated": "2026-12-18T17:55:06.342Z",
  "items": [
+  {
+   "id": "16ebe18f308e",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "published": "2026-12-18T17:52:03.000Z",
+   "coins": []
+  },
   {
    "id": "bc6705012410",
    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
@@ -356,14 +364,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "7d4116a56dfa",
-   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-   "published": "2026-12-17T22:41:13.000Z",
-   "coins": []
   }
  ]
 }
