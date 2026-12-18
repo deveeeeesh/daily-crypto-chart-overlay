@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T11:18:01.507Z",
+ "updated": "2026-12-18T11:22:03.875Z",
  "items": [
+  {
+   "id": "012387d81d21",
+   "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
+   "published": "2026-12-18T11:20:29.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "0f2b0b649f8f",
    "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
@@ -346,14 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e625c9033271",
-   "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/",
-   "published": "2026-12-17T17:50:20.000Z",
-   "coins": []
   }
  ]
 }
