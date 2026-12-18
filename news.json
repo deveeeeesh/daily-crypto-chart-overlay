@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T14:46:34.157Z",
+ "updated": "2026-12-18T15:02:36.869Z",
  "items": [
+  {
+   "id": "2aa8fb37907d",
+   "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
+   "published": "2026-12-18T15:00:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -345,14 +355,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
    "published": "2026-12-17T21:35:52.000Z",
-   "coins": []
-  },
-  {
-   "id": "a1466f99e19b",
-   "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
-   "published": "2026-12-17T21:30:02.000Z",
    "coins": []
   }
  ]
