@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T21:36:07.633Z",
+ "updated": "2026-12-18T21:42:09.625Z",
  "items": [
+  {
+   "id": "2c18c4ac7b12",
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+   "published": "2026-12-18T21:36:02.000Z",
+   "coins": []
+  },
   {
    "id": "9e919978698d",
    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
@@ -351,17 +359,6 @@
    "link": "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/",
    "published": "2026-12-18T08:55:36.000Z",
    "coins": []
-  },
-  {
-   "id": "4dd8927260a0",
-   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T07:24:15.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
   }
  ]
 }
