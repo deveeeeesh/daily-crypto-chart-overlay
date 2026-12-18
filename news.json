@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T23:52:33.826Z",
+ "updated": "2026-12-18T00:23:17.746Z",
  "items": [
+  {
+   "id": "2738d5d82c2b",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T00:18:02.000Z",
+   "coins": []
+  },
   {
    "id": "a96447f6cc0e",
    "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
@@ -349,16 +357,6 @@
    "published": "2026-12-17T14:00:00.000Z",
    "coins": [
     "AVAX"
-   ]
-  },
-  {
-   "id": "354483831d13",
-   "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-   "published": "2026-12-17T13:31:40.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
