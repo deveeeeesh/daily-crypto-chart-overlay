@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T22:12:35.849Z",
+ "updated": "2026-12-18T22:32:58.619Z",
  "items": [
+  {
+   "id": "0ff49bd6188a",
+   "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
+   "published": "2026-12-18T22:30:12.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "51f72ee98689",
    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -349,16 +359,6 @@
    "link": "https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/",
    "published": "2026-12-18T10:00:01.000Z",
    "coins": []
-  },
-  {
-   "id": "20c208987813",
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T09:54:19.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
