@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T21:11:43.920Z",
+ "updated": "2026-12-18T21:18:04.602Z",
  "items": [
+  {
+   "id": "7e341bb0971d",
+   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+   "published": "2026-12-18T21:16:29.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "f574dd147bec",
    "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
@@ -9,6 +19,16 @@
    "published": "2026-12-18T21:10:16.000Z",
    "coins": [
     "ETH"
+   ]
+  },
+  {
+   "id": "661e7df0338b",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T21:09:22.000Z",
+   "coins": [
+    "BTC"
    ]
   },
   {
@@ -342,26 +362,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
    "published": "2026-12-18T06:12:39.000Z",
    "coins": []
-  },
-  {
-   "id": "10e128228e41",
-   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-   "published": "2026-12-18T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2f27993b68b5",
-   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-   "published": "2026-12-18T04:44:13.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
