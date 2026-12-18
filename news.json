@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T13:52:24.877Z",
+ "updated": "2026-12-18T13:56:26.399Z",
  "items": [
+  {
+   "id": "2d1ac9af7de3",
+   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T13:51:47.000Z",
+   "coins": []
+  },
   {
    "id": "5265e22fc12d",
    "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
@@ -348,16 +356,6 @@
    "link": "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/",
    "published": "2026-12-17T20:20:57.000Z",
    "coins": []
-  },
-  {
-   "id": "18296c0436af",
-   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-   "published": "2026-12-17T20:05:41.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
