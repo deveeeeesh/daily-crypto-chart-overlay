@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T06:04:41.373Z",
+ "updated": "2026-12-18T06:12:48.412Z",
  "items": [
+  {
+   "id": "dcf712a1f3db",
+   "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+   "published": "2026-12-18T06:12:39.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -347,16 +355,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
    "published": "2026-12-17T16:20:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "39452d2730bd",
-   "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
-   "published": "2026-12-17T16:01:35.000Z",
    "coins": [
     "BTC"
    ]
