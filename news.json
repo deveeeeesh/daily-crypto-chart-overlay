@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T20:03:30.424Z",
+ "updated": "2026-12-18T20:49:36.283Z",
  "items": [
+  {
+   "id": "fd79c8649846",
+   "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+   "published": "2026-12-18T20:48:09.000Z",
+   "coins": []
+  },
   {
    "id": "86e74a544444",
    "title": "Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers",
@@ -355,14 +363,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
    "published": "2026-12-18T02:36:49.000Z",
-   "coins": []
-  },
-  {
-   "id": "121a0835f012",
-   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T01:45:14.000Z",
    "coins": []
   }
  ]
