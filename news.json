@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-18T13:56:26.399Z",
+ "updated": "2026-12-18T14:00:27.897Z",
  "items": [
+  {
+   "id": "6378e482edcc",
+   "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+   "published": "2026-12-18T14:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "1e8e067e27f4",
+   "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+   "published": "2026-12-18T14:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "2d1ac9af7de3",
    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
@@ -337,24 +353,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T20:55:43.000Z",
-   "coins": []
-  },
-  {
-   "id": "c586f19ff90e",
-   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-   "published": "2026-12-17T20:22:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ddc6b69f8c78",
-   "title": "Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/",
-   "published": "2026-12-17T20:20:57.000Z",
    "coins": []
   }
  ]
