@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T13:24:21.613Z",
+ "updated": "2026-12-18T13:52:24.877Z",
  "items": [
+  {
+   "id": "5265e22fc12d",
+   "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+   "published": "2026-12-18T13:50:26.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
   {
    "id": "3a36b4c32a87",
    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -346,17 +357,6 @@
    "published": "2026-12-17T20:05:41.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "d6d7e38c4b4b",
-   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T20:05:06.000Z",
-   "coins": [
-    "ETH",
-    "SOL"
    ]
   }
  ]
