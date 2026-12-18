@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T11:11:59.863Z",
+ "updated": "2026-12-18T11:18:01.507Z",
  "items": [
+  {
+   "id": "0f2b0b649f8f",
+   "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+   "published": "2026-12-18T11:17:06.000Z",
+   "coins": []
+  },
   {
    "id": "5388daf4cf15",
    "title": "OKX credits regulated derivatives for its European volume surge",
@@ -346,16 +354,6 @@
    "link": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/",
    "published": "2026-12-17T17:50:20.000Z",
    "coins": []
-  },
-  {
-   "id": "298340ee7533",
-   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T17:35:38.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
