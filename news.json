@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T09:21:27.193Z",
+ "updated": "2026-12-18T10:01:51.299Z",
  "items": [
+  {
+   "id": "1a9211cccf18",
+   "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/",
+   "published": "2026-12-18T10:00:01.000Z",
+   "coins": []
+  },
+  {
+   "id": "20c208987813",
+   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T09:54:19.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "65fb9aaaf355",
    "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
@@ -338,22 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "59f669c0eefa",
-   "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-   "published": "2026-12-17T16:55:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "21bd7a6742c3",
-   "title": "Drift’s comeback fails as victims of its $285 million hack face one cent on the dollar",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
-   "published": "2026-12-17T16:30:02.000Z",
-   "coins": []
   }
  ]
 }
