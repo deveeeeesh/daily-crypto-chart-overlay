@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T10:43:56.592Z",
+ "updated": "2026-12-18T11:11:59.863Z",
  "items": [
+  {
+   "id": "5388daf4cf15",
+   "title": "OKX credits regulated derivatives for its European volume surge",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T11:03:17.000Z",
+   "coins": []
+  },
   {
    "id": "4677720d479c",
    "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
@@ -348,14 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "48c546394d9b",
-   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T17:12:06.000Z",
-   "coins": []
   }
  ]
 }
