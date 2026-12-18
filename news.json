@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:49:36.283Z",
+ "updated": "2026-12-18T20:53:38.579Z",
  "items": [
   {
    "id": "fd79c8649846",
@@ -7,6 +7,14 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
    "published": "2026-12-18T20:48:09.000Z",
+   "coins": []
+  },
+  {
+   "id": "aa9a8cd8e870",
+   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T20:42:03.000Z",
    "coins": []
   },
   {
@@ -356,14 +364,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "b3f7b945db03",
-   "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-   "published": "2026-12-18T02:36:49.000Z",
-   "coins": []
   }
  ]
 }
