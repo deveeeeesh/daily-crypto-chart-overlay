@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T20:53:38.579Z",
+ "updated": "2026-12-18T20:57:40.593Z",
  "items": [
+  {
+   "id": "13c6f5e05270",
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T20:49:01.000Z",
+   "coins": []
+  },
   {
    "id": "fd79c8649846",
    "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
@@ -351,16 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T04:43:46.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "816ad3e23e0a",
-   "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
-   "published": "2026-12-18T03:30:54.000Z",
    "coins": [
     "ETH"
    ]
