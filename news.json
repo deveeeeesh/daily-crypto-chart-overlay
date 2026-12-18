@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T22:06:13.046Z",
+ "updated": "2026-12-18T22:10:34.467Z",
  "items": [
+  {
+   "id": "51f72ee98689",
+   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "published": "2026-12-18T22:09:09.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -350,14 +358,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
    "published": "2026-12-18T09:19:56.000Z",
-   "coins": []
-  },
-  {
-   "id": "565a00630f41",
-   "title": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/",
-   "published": "2026-12-18T08:55:36.000Z",
    "coins": []
   }
  ]
