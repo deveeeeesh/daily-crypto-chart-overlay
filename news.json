@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T00:23:17.746Z",
+ "updated": "2026-12-18T01:13:24.086Z",
  "items": [
+  {
+   "id": "987a488f0cdf",
+   "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+   "published": "2026-12-18T01:10:45.000Z",
+   "coins": []
+  },
   {
    "id": "2738d5d82c2b",
    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -348,16 +356,6 @@
    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T14:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "d293e9d4bb3f",
-   "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-   "published": "2026-12-17T14:00:00.000Z",
-   "coins": [
-    "AVAX"
-   ]
   }
  ]
 }
