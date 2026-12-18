@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T01:13:24.086Z",
+ "updated": "2026-12-18T01:53:29.104Z",
  "items": [
+  {
+   "id": "121a0835f012",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T01:45:14.000Z",
+   "coins": []
+  },
   {
    "id": "987a488f0cdf",
    "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
@@ -348,14 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "1b6dea559eb2",
-   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T14:00:00.000Z",
-   "coins": []
   }
  ]
 }
