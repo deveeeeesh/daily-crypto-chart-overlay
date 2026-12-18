@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T17:55:06.342Z",
+ "updated": "2026-12-18T18:07:09.309Z",
  "items": [
+  {
+   "id": "5452fa64c59b",
+   "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+   "published": "2026-12-18T18:06:12.000Z",
+   "coins": []
+  },
   {
    "id": "16ebe18f308e",
    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -353,16 +361,6 @@
    "published": "2026-12-17T23:50:43.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "3b80388bd57f",
-   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "published": "2026-12-17T22:59:41.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
