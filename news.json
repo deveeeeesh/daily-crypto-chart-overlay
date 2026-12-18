@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T18:07:09.309Z",
+ "updated": "2026-12-18T18:43:15.763Z",
  "items": [
+  {
+   "id": "808377629fcc",
+   "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
+   "published": "2026-12-18T18:40:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "5452fa64c59b",
    "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
@@ -352,16 +362,6 @@
    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T00:18:02.000Z",
    "coins": []
-  },
-  {
-   "id": "a96447f6cc0e",
-   "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
-   "published": "2026-12-17T23:50:43.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
