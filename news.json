@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T10:33:54.632Z",
+ "updated": "2026-12-18T10:43:56.592Z",
  "items": [
+  {
+   "id": "4677720d479c",
+   "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+   "published": "2026-12-18T10:42:08.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "fa818906d0a2",
    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
@@ -345,14 +355,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T17:12:06.000Z",
-   "coins": []
-  },
-  {
-   "id": "80c6ed8ce3a7",
-   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-   "published": "2026-12-17T17:06:05.000Z",
    "coins": []
   }
  ]
