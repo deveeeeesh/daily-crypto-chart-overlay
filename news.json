@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T21:42:09.625Z",
+ "updated": "2026-12-18T22:06:13.046Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T21:58:56.000Z",
+   "coins": []
+  },
   {
    "id": "2c18c4ac7b12",
    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
@@ -174,14 +182,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T14:43:56.000Z",
-   "coins": []
   },
   {
    "id": "f0c61f0d570d",
