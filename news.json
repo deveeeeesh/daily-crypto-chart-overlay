@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T20:57:40.593Z",
+ "updated": "2026-12-18T21:11:43.920Z",
  "items": [
+  {
+   "id": "f574dd147bec",
+   "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
+   "published": "2026-12-18T21:10:16.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "13c6f5e05270",
    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
@@ -351,16 +361,6 @@
    "published": "2026-12-18T04:44:13.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "27289a0adf38",
-   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T04:43:46.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
