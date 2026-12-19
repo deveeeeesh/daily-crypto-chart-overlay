@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:10:51.726Z",
+ "updated": "2026-12-19T22:30:55.664Z",
  "items": [
   {
    "id": "a35e0cd0d134",
@@ -137,16 +137,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
    "published": "2026-12-18T23:40:53.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0ff49bd6188a",
-   "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
-   "published": "2026-12-18T22:30:12.000Z",
    "coins": [
     "BTC"
    ]
