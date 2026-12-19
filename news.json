@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:48:30.172Z",
+ "updated": "2026-12-19T20:50:31.680Z",
  "items": [
   {
    "id": "82f83a88eea9",
@@ -212,14 +212,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "13c6f5e05270",
-   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T20:49:01.000Z",
-   "coins": []
   }
  ]
 }
