@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:57:29.189Z",
+ "updated": "2026-12-19T13:09:31.482Z",
  "items": [
   {
    "id": "40f82cf6e599",
@@ -316,14 +316,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
    "published": "2026-12-18T13:18:36.000Z",
-   "coins": []
-  },
-  {
-   "id": "89fd37adeb56",
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "published": "2026-12-18T13:07:43.000Z",
    "coins": []
   }
  ]
