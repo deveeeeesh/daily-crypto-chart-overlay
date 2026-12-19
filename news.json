@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:54:07.398Z",
+ "updated": "2026-12-19T17:10:10.704Z",
  "items": [
   {
    "id": "deb4aa798e55",
@@ -253,16 +253,6 @@
    "published": "2026-12-18T17:25:19.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "dc4f5dba6135",
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "published": "2026-12-18T17:08:44.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
