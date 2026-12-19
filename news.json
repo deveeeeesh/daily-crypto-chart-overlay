@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:09:31.482Z",
+ "updated": "2026-12-19T13:19:33.655Z",
  "items": [
   {
    "id": "40f82cf6e599",
@@ -309,14 +309,6 @@
     "BTC",
     "ETH"
    ]
-  },
-  {
-   "id": "3a36b4c32a87",
-   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-   "published": "2026-12-18T13:18:36.000Z",
-   "coins": []
   }
  ]
 }
