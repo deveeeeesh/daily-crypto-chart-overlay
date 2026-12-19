@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-18T23:43:06.735Z",
+ "updated": "2026-12-19T00:51:24.326Z",
  "items": [
+  {
+   "id": "bbd1faff79be",
+   "title": "Russia could reverse months of USDT tax charges under new legislation",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
+   "published": "2026-12-19T00:50:58.000Z",
+   "coins": [
+    "USDT"
+   ]
+  },
   {
    "id": "560f4fdf0745",
    "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
@@ -353,14 +363,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "fa818906d0a2",
-   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-   "published": "2026-12-18T10:31:02.000Z",
-   "coins": []
   }
  ]
 }
