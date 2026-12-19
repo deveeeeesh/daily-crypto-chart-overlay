@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:09:03.041Z",
+ "updated": "2026-12-19T23:41:08.692Z",
  "items": [
   {
    "id": "ed548c8fbdba",
@@ -137,16 +137,6 @@
    "published": "2026-12-19T00:50:58.000Z",
    "coins": [
     "USDT"
-   ]
-  },
-  {
-   "id": "560f4fdf0745",
-   "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
-   "published": "2026-12-18T23:40:53.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
