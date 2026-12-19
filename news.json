@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:32:58.807Z",
+ "updated": "2026-12-19T11:41:18.341Z",
  "items": [
   {
    "id": "40f82cf6e599",
@@ -354,16 +354,6 @@
    "published": "2026-12-18T12:00:07.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "e958ebfb748c",
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "published": "2026-12-18T11:40:30.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
