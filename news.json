@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:10:36.071Z",
+ "updated": "2026-12-19T21:16:37.930Z",
  "items": [
   {
    "id": "82f83a88eea9",
@@ -182,16 +182,6 @@
    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T21:31:21.000Z",
    "coins": []
-  },
-  {
-   "id": "7e341bb0971d",
-   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-   "published": "2026-12-18T21:16:29.000Z",
-   "coins": [
-    "USDC"
-   ]
   }
  ]
 }
