@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:50:31.680Z",
+ "updated": "2026-12-19T21:10:36.071Z",
  "items": [
   {
    "id": "82f83a88eea9",
@@ -191,26 +191,6 @@
    "published": "2026-12-18T21:16:29.000Z",
    "coins": [
     "USDC"
-   ]
-  },
-  {
-   "id": "f574dd147bec",
-   "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
-   "published": "2026-12-18T21:10:16.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "661e7df0338b",
-   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T21:09:22.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
