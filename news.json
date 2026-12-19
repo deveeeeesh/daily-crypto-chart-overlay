@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-19T02:11:53.183Z",
+ "updated": "2026-12-19T03:32:42.553Z",
  "items": [
+  {
+   "id": "6d56598ab6f4",
+   "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/",
+   "published": "2026-12-19T03:30:01.000Z",
+   "coins": []
+  },
   {
    "id": "1d396dc1c77a",
    "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
@@ -354,14 +362,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
    "published": "2026-12-18T11:17:06.000Z",
-   "coins": []
-  },
-  {
-   "id": "5388daf4cf15",
-   "title": "OKX credits regulated derivatives for its European volume surge",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T11:03:17.000Z",
    "coins": []
   }
  ]
