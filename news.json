@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:10:10.704Z",
+ "updated": "2026-12-19T17:26:14.004Z",
  "items": [
   {
    "id": "deb4aa798e55",
@@ -243,16 +243,6 @@
    "published": "2026-12-18T17:40:44.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "1784330b0231",
-   "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
-   "published": "2026-12-18T17:25:19.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
