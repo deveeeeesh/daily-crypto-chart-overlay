@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:19:33.655Z",
+ "updated": "2026-12-19T13:51:57.784Z",
  "items": [
   {
    "id": "40f82cf6e599",
@@ -290,25 +290,6 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
    "published": "2026-12-18T14:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "2d1ac9af7de3",
-   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T13:51:47.000Z",
-   "coins": []
-  },
-  {
-   "id": "5265e22fc12d",
-   "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
-   "published": "2026-12-18T13:50:26.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
   }
  ]
 }
