@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:07:28.718Z",
+ "updated": "2026-12-19T16:54:07.398Z",
  "items": [
   {
    "id": "deb4aa798e55",
@@ -263,16 +263,6 @@
    "published": "2026-12-18T17:08:44.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "dad0a9fd81ca",
-   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-   "published": "2026-12-18T16:53:55.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
