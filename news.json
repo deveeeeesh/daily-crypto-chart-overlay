@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-19T05:30:59.161Z",
+ "updated": "2026-12-19T08:32:58.807Z",
  "items": [
+  {
+   "id": "40f82cf6e599",
+   "title": "Why Evernorth needed 20 million more XRP just to stand still",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
+   "published": "2026-12-19T08:30:39.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "489339f6865e",
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
@@ -354,16 +364,6 @@
    "published": "2026-12-18T11:40:30.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "012387d81d21",
-   "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
-   "published": "2026-12-18T11:20:29.000Z",
-   "coins": [
-    "SOL"
    ]
   }
  ]
