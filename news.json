@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:41:18.341Z",
+ "updated": "2026-12-19T12:01:21.518Z",
  "items": [
   {
    "id": "40f82cf6e599",
@@ -344,16 +344,6 @@
    "published": "2026-12-18T12:30:46.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "a0599b7ee2eb",
-   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T12:00:07.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
