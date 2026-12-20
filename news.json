@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T12:14:22.610Z",
+ "updated": "2026-12-20T12:22:24.511Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T12:15:00.000Z",
+   "coins": []
+  },
   {
    "id": "84e11bda677b",
    "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
