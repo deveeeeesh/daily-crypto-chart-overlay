@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:05:07.012Z",
+ "updated": "2026-12-20T15:55:13.783Z",
  "items": [
   {
    "id": "ed891ecbd5af",
@@ -192,16 +192,6 @@
    "link": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
    "published": "2026-12-19T17:30:06.000Z",
    "coins": []
-  },
-  {
-   "id": "deb4aa798e55",
-   "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
-   "published": "2026-12-19T15:53:29.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
