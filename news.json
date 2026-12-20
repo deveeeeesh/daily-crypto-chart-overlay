@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:20:26.681Z",
+ "updated": "2026-12-20T20:30:29.177Z",
  "items": [
   {
    "id": "a935930e6e8b",
@@ -210,16 +210,6 @@
    "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
    "published": "2026-12-19T21:47:34.000Z",
    "coins": []
-  },
-  {
-   "id": "82f83a88eea9",
-   "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
-   "published": "2026-12-19T20:30:04.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
