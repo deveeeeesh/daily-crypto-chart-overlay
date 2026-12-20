@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T07:53:32.806Z",
+ "updated": "2026-12-20T08:31:37.286Z",
  "items": [
+  {
+   "id": "e4f124e44dbd",
+   "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+   "published": "2026-12-20T08:30:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9d67b57ac65e",
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
@@ -121,16 +131,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
    "published": "2026-12-19T14:53:26.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "40f82cf6e599",
-   "title": "Why Evernorth needed 20 million more XRP just to stand still",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
-   "published": "2026-12-19T08:30:39.000Z",
    "coins": [
     "XRP"
    ]
