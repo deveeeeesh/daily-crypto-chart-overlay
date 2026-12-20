@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:52:51.588Z",
+ "updated": "2026-12-20T23:09:01.699Z",
  "items": [
   {
    "id": "562a8e0ccf43",
@@ -220,14 +220,6 @@
    "coins": [
     "USDT"
    ]
-  },
-  {
-   "id": "ed548c8fbdba",
-   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-   "published": "2026-12-19T23:08:53.000Z",
-   "coins": []
   }
  ]
 }
