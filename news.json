@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T18:13:34.475Z",
+ "updated": "2026-12-20T18:21:36.862Z",
  "items": [
+  {
+   "id": "f05cab5d9c27",
+   "title": "When can France’s tax rules block a Bitcoin withdrawal?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+   "published": "2026-12-20T18:18:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2f1fdbf0a04a",
    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
