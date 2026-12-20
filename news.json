@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T14:06:55.011Z",
+ "updated": "2026-12-20T14:55:01.622Z",
  "items": [
+  {
+   "id": "bd1c039fb5a4",
+   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "published": "2026-12-20T14:53:50.000Z",
+   "coins": []
+  },
   {
    "id": "11e2ef375f1b",
    "title": "How the fight against financial crime is helping criminals",
@@ -184,16 +192,6 @@
    "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
    "published": "2026-12-19T15:01:03.000Z",
    "coins": []
-  },
-  {
-   "id": "4a18c550b704",
-   "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
-   "published": "2026-12-19T14:53:26.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
