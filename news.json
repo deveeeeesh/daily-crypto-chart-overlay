@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:21:36.862Z",
+ "updated": "2026-12-20T18:31:39.341Z",
  "items": [
   {
    "id": "f05cab5d9c27",
@@ -212,16 +212,6 @@
    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
    "published": "2026-12-19T18:32:21.000Z",
    "coins": []
-  },
-  {
-   "id": "fdda7b171df2",
-   "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
-   "published": "2026-12-19T18:30:43.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
