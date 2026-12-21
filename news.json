@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T19:03:37.809Z",
+ "updated": "2026-12-21T19:11:40.330Z",
  "items": [
+  {
+   "id": "24e34bbec04e",
+   "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
+   "published": "2026-12-21T19:10:00.000Z",
+   "coins": []
+  },
   {
    "id": "a7274b3c2426",
    "title": "Top 10 Best-Performing Crypto Assets of 2026",
@@ -352,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "6e8693e5012c",
-   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T01:32:03.000Z",
-   "coins": []
   }
  ]
 }
