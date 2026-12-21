@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T05:30:58.006Z",
+ "updated": "2026-12-21T06:09:20.556Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T06:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "5d0da729d9ad",
    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
@@ -149,14 +157,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
    "published": "2026-12-20T13:12:06.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-20T12:15:00.000Z",
    "coins": []
   },
   {
