@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T16:02:57.243Z",
+ "updated": "2026-12-21T16:31:06.739Z",
  "items": [
+  {
+   "id": "b2b547aed6f7",
+   "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+   "published": "2026-12-21T16:30:54.000Z",
+   "coins": []
+  },
   {
    "id": "e668b1634261",
    "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
@@ -351,16 +359,6 @@
    "published": "2026-12-20T18:12:08.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "e5ff35eba7c1",
-   "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
-   "published": "2026-12-20T17:18:17.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
