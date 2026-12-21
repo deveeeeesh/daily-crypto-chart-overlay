@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:42:09.003Z",
+ "updated": "2026-12-21T11:54:11.438Z",
  "items": [
   {
    "id": "dcecc4df9a9a",
@@ -261,14 +261,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
    "published": "2026-12-20T12:12:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "a7f5943ddbf2",
-   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-20T11:53:00.000Z",
    "coins": []
   }
  ]
