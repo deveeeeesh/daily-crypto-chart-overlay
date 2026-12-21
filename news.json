@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T17:49:27.288Z",
+ "updated": "2026-12-21T18:13:30.790Z",
  "items": [
+  {
+   "id": "7c45b5b0a2b4",
+   "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
+   "published": "2026-12-21T18:10:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b55c5dc46f7c",
    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -348,16 +358,6 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
    "published": "2026-12-20T21:48:21.000Z",
    "coins": []
-  },
-  {
-   "id": "98d9a11b3d15",
-   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-   "published": "2026-12-20T21:13:10.000Z",
-   "coins": [
-    "DOGE"
-   ]
   }
  ]
 }
