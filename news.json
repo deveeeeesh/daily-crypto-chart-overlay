@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-21T16:53:09.982Z",
+ "updated": "2026-12-21T17:03:12.252Z",
  "items": [
+  {
+   "id": "6da1b01cdfb6",
+   "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+   "published": "2026-12-21T17:01:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "141acd98b827",
+   "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
+   "published": "2026-12-21T17:00:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f82e095a72ef",
    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
@@ -338,26 +356,6 @@
    "link": "https://cryptoslate.com/openai-quizzed-researchers-on-codexs-key-decisions-about-half-their-answers-were-right/",
    "published": "2026-12-20T19:18:02.000Z",
    "coins": []
-  },
-  {
-   "id": "035325c7ba53",
-   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-20T19:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f05cab5d9c27",
-   "title": "When can France’s tax rules block a Bitcoin withdrawal?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
-   "published": "2026-12-20T18:18:22.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
