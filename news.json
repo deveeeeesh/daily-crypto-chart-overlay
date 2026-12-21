@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T16:31:06.739Z",
+ "updated": "2026-12-21T16:53:09.982Z",
  "items": [
+  {
+   "id": "f82e095a72ef",
+   "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T16:48:15.000Z",
+   "coins": []
+  },
   {
    "id": "b2b547aed6f7",
    "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
@@ -347,16 +355,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
    "published": "2026-12-20T18:18:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2f1fdbf0a04a",
-   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-   "published": "2026-12-20T18:12:08.000Z",
    "coins": [
     "BTC"
    ]
