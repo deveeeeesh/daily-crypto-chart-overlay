@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:56:44.732Z",
+ "updated": "2026-12-21T15:02:46.772Z",
  "items": [
   {
    "id": "862c3be9b641",
@@ -340,24 +340,6 @@
    "link": "https://cryptoslate.com/token-launch-2027-fewer-exchanges/",
    "published": "2026-12-20T16:18:13.000Z",
    "coins": []
-  },
-  {
-   "id": "ed891ecbd5af",
-   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-   "published": "2026-12-20T15:01:04.000Z",
-   "coins": []
-  },
-  {
-   "id": "82f1e0975ef4",
-   "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
-   "published": "2026-12-20T15:00:50.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
