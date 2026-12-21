@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T17:03:12.252Z",
+ "updated": "2026-12-21T17:05:22.110Z",
  "items": [
+  {
+   "id": "cef4104cd8f0",
+   "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+   "published": "2026-12-21T17:05:02.000Z",
+   "coins": []
+  },
   {
    "id": "6da1b01cdfb6",
    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
@@ -347,14 +355,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
    "published": "2026-12-20T20:18:46.000Z",
-   "coins": []
-  },
-  {
-   "id": "9c0c0a6cd966",
-   "title": "OpenAI researchers scored 51% on the Codex decisions they rated most important",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/openai-quizzed-researchers-on-codexs-key-decisions-about-half-their-answers-were-right/",
-   "published": "2026-12-20T19:18:02.000Z",
    "coins": []
   }
  ]
