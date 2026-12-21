@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T18:33:34.031Z",
+ "updated": "2026-12-21T19:03:37.809Z",
  "items": [
+  {
+   "id": "a7274b3c2426",
+   "title": "Top 10 Best-Performing Crypto Assets of 2026",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+   "published": "2026-12-21T19:01:03.000Z",
+   "coins": []
+  },
   {
    "id": "76a60b556dda",
    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
@@ -351,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-21T01:32:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "562a8e0ccf43",
-   "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-   "published": "2026-12-20T21:48:21.000Z",
    "coins": []
   }
  ]
