@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T15:58:55.387Z",
+ "updated": "2026-12-21T16:02:57.243Z",
  "items": [
+  {
+   "id": "e668b1634261",
+   "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide/",
+   "published": "2026-12-21T16:00:02.000Z",
+   "coins": [
+    "USDT"
+   ]
+  },
   {
    "id": "0a2e88852aba",
    "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
@@ -352,14 +362,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "c35e9d9e64b1",
-   "title": "The best way to launch a token in 2027",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/token-launch-2027-fewer-exchanges/",
-   "published": "2026-12-20T16:18:13.000Z",
-   "coins": []
   }
  ]
 }
