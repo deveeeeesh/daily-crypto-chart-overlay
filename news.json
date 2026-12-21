@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T17:05:22.110Z",
+ "updated": "2026-12-21T17:49:27.288Z",
  "items": [
+  {
+   "id": "b55c5dc46f7c",
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T17:42:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "cef4104cd8f0",
    "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
@@ -348,14 +358,6 @@
    "coins": [
     "DOGE"
    ]
-  },
-  {
-   "id": "a935930e6e8b",
-   "title": "Franklin Templeton’s BENJI can move on Christmas Day. Can investors cash out?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
-   "published": "2026-12-20T20:18:46.000Z",
-   "coins": []
   }
  ]
 }
