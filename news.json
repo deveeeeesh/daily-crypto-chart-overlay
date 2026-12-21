@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T23:13:20.611Z",
+ "updated": "2026-12-21T23:53:25.218Z",
  "items": [
+  {
+   "id": "3d47f969f926",
+   "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/",
+   "published": "2026-12-21T23:50:14.000Z",
+   "coins": []
+  },
   {
    "id": "28786002c942",
    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
@@ -350,14 +358,6 @@
    "coins": [
     "ADA"
    ]
-  },
-  {
-   "id": "cf506ffb07d0",
-   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-   "published": "2026-12-21T10:37:09.000Z",
-   "coins": []
   }
  ]
 }
