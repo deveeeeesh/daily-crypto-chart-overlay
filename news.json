@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-21T20:33:52.570Z",
+ "updated": "2026-12-21T22:31:13.828Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T22:20:25.000Z",
+   "coins": []
+  },
+  {
+   "id": "c70ee34485a0",
+   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+   "published": "2026-12-21T21:46:39.000Z",
+   "coins": []
+  },
+  {
+   "id": "383381dfecb8",
+   "title": "US Congress passes bill to ban prediction market bets on war, death",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T21:40:33.000Z",
+   "coins": []
+  },
+  {
+   "id": "01e4fee43bfb",
+   "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+   "published": "2026-12-21T21:30:18.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "8ec5ebef4531",
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T21:00:29.000Z",
+   "coins": []
+  },
+  {
+   "id": "7464f3722e93",
+   "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T20:38:35.000Z",
+   "coins": []
+  },
   {
    "id": "90e4bc5871bc",
    "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
@@ -67,7 +117,7 @@
    "id": "b55c5dc46f7c",
    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-21T17:42:56.000Z",
    "coins": [
     "BTC"
@@ -174,14 +224,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T14:08:40.000Z",
-   "coins": []
   },
   {
    "id": "cedd3e6e0c8d",
@@ -313,50 +355,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-21T10:22:30.000Z",
-   "coins": []
-  },
-  {
-   "id": "cb2b57457362",
-   "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/",
-   "published": "2026-12-21T10:20:44.000Z",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "id": "28be64d9df6e",
-   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T10:08:20.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7e039af9a41c",
-   "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
-   "published": "2026-12-21T09:50:01.000Z",
-   "coins": []
-  },
-  {
-   "id": "20ea7541ebae",
-   "title": "Kyrgyzstan’s crypto ambitions collide with Europe’s war on Russian sanctions evasion",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/kyrgyzstans-crypto-ambitions-collide-with-europes-war-on-russian-sanctions-evasion/",
-   "published": "2026-12-21T09:05:36.000Z",
-   "coins": []
-  },
-  {
-   "id": "3f8a618f6850",
-   "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T09:00:00.000Z",
    "coins": []
   }
  ]
