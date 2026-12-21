@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T19:11:40.330Z",
+ "updated": "2026-12-21T19:29:43.287Z",
  "items": [
+  {
+   "id": "dd0eec9c1ae5",
+   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T19:25:26.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "24e34bbec04e",
    "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
@@ -350,16 +360,6 @@
    "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
    "published": "2026-12-21T06:59:40.000Z",
    "coins": []
-  },
-  {
-   "id": "5d0da729d9ad",
-   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T03:52:03.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
