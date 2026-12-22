@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T13:33:00.320Z",
+ "updated": "2026-12-22T13:35:02.326Z",
  "items": [
+  {
+   "id": "aa9f1c405349",
+   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T13:32:19.000Z",
+   "coins": []
+  },
   {
    "id": "aa8dda805d2f",
    "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
@@ -346,14 +354,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "24e34bbec04e",
-   "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
-   "published": "2026-12-21T19:10:00.000Z",
-   "coins": []
   }
  ]
 }
