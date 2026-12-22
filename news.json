@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T16:24:01.723Z",
+ "updated": "2026-12-22T17:02:08.488Z",
  "items": [
+  {
+   "id": "c58830c29df4",
+   "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/",
+   "published": "2026-12-22T17:00:44.000Z",
+   "coins": [
+    "ADA"
+   ]
+  },
   {
    "id": "64112431cf36",
    "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
@@ -352,14 +362,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "c70ee34485a0",
-   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-   "published": "2026-12-21T21:46:39.000Z",
-   "coins": []
   }
  ]
 }
