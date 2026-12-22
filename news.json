@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T19:53:52.893Z",
+ "updated": "2026-12-22T20:11:55.839Z",
  "items": [
+  {
+   "id": "8cc4dff005f8",
+   "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+   "published": "2026-12-22T20:10:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "362ddb486f16",
    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
@@ -347,16 +357,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ]
-  },
-  {
-   "id": "012c4211145f",
-   "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-edx/",
-   "published": "2026-12-22T04:40:09.000Z",
-   "coins": [
-    "USDC"
    ]
   }
  ]
