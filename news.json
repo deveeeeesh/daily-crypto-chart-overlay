@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T16:07:57.336Z",
+ "updated": "2026-12-22T16:24:01.723Z",
  "items": [
+  {
+   "id": "64112431cf36",
+   "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+   "published": "2026-12-22T16:23:32.000Z",
+   "coins": []
+  },
   {
    "id": "31f2e01d3434",
    "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
@@ -351,14 +359,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
    "published": "2026-12-21T21:46:39.000Z",
-   "coins": []
-  },
-  {
-   "id": "383381dfecb8",
-   "title": "US Congress passes bill to ban prediction market bets on war, death",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T21:40:33.000Z",
    "coins": []
   }
  ]
