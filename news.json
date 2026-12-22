@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T12:28:45.583Z",
+ "updated": "2026-12-22T13:02:50.502Z",
  "items": [
+  {
+   "id": "573c4abcc29f",
+   "title": "Galaxy Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+   "published": "2026-12-22T12:56:57.000Z",
+   "coins": []
+  },
   {
    "id": "d3c3f798e282",
    "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
@@ -346,14 +354,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "cef4104cd8f0",
-   "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-   "published": "2026-12-21T17:05:02.000Z",
-   "coins": []
   }
  ]
 }
