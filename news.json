@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T06:03:43.325Z",
+ "updated": "2026-12-22T07:12:32.332Z",
  "items": [
+  {
+   "id": "da2acc49b8a6",
+   "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
+   "published": "2026-12-22T07:10:33.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -347,16 +357,6 @@
    "link": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/",
    "published": "2026-12-21T13:40:50.000Z",
    "coins": []
-  },
-  {
-   "id": "c19c865cfe71",
-   "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "published": "2026-12-21T13:35:36.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
