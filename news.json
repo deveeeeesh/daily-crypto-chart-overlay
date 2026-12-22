@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T19:33:49.149Z",
+ "updated": "2026-12-22T19:53:52.893Z",
  "items": [
+  {
+   "id": "362ddb486f16",
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T19:45:13.000Z",
+   "coins": []
+  },
   {
    "id": "e41a0f704771",
    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
@@ -45,7 +53,7 @@
    "id": "377ce4d4428e",
    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T17:15:35.000Z",
    "coins": [
     "BTC"
@@ -350,14 +358,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "213789a20b9e",
-   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T03:36:21.000Z",
-   "coins": []
   }
  ]
 }
