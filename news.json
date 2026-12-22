@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T13:39:04.003Z",
+ "updated": "2026-12-22T14:09:27.869Z",
  "items": [
+  {
+   "id": "f3c7ff199ccf",
+   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T14:04:58.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -344,16 +354,6 @@
    "link": "https://cryptoslate.com/decentralized-ai-takes-aim-at-big-techs-computing-advantage-with-deepseek-experiment/",
    "published": "2026-12-21T20:20:11.000Z",
    "coins": []
-  },
-  {
-   "id": "dd0eec9c1ae5",
-   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T19:25:26.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
