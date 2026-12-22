@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T23:53:25.218Z",
+ "updated": "2026-12-22T00:03:27.531Z",
  "items": [
+  {
+   "id": "fc62162fcb15",
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T23:56:36.000Z",
+   "coins": []
+  },
   {
    "id": "3d47f969f926",
    "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
@@ -348,16 +356,6 @@
    "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-21T12:14:52.000Z",
    "coins": []
-  },
-  {
-   "id": "dcecc4df9a9a",
-   "title": "Cardano committee blocks developer funding backed by nearly 3 billion ADA in voting power",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cardano-committee-blocks-developer-funding-backed-by-nearly-3-billion-ada-in-voting-power/",
-   "published": "2026-12-21T11:40:31.000Z",
-   "coins": [
-    "ADA"
-   ]
   }
  ]
 }
