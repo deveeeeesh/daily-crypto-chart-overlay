@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T16:01:54.983Z",
+ "updated": "2026-12-22T16:07:57.336Z",
  "items": [
+  {
+   "id": "31f2e01d3434",
+   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+   "published": "2026-12-22T16:01:02.000Z",
+   "coins": []
+  },
   {
    "id": "ff2e541da532",
    "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
@@ -352,16 +360,6 @@
    "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-21T21:40:33.000Z",
    "coins": []
-  },
-  {
-   "id": "01e4fee43bfb",
-   "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
-   "published": "2026-12-21T21:30:18.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
