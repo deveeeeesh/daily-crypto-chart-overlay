@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T22:42:33.289Z",
+ "updated": "2026-12-22T22:50:35.562Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T22:41:22.000Z",
+   "coins": []
+  },
   {
    "id": "708a4ac4c00f",
    "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
@@ -190,14 +198,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T13:37:09.000Z",
-   "coins": []
   },
   {
    "id": "aa9f1c405349",
