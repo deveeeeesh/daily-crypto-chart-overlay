@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T13:35:02.326Z",
+ "updated": "2026-12-22T13:39:04.003Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T13:37:09.000Z",
+   "coins": []
+  },
   {
    "id": "aa9f1c405349",
    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
@@ -179,14 +187,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T06:00:00.000Z",
-   "coins": []
   },
   {
    "id": "c779b261d271",
