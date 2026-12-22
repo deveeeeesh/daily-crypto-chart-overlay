@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-22T17:08:10.501Z",
+ "updated": "2026-12-22T19:11:44.387Z",
  "items": [
+  {
+   "id": "a5fddeb7c475",
+   "title": "Five of the Best-Performing Crypto Stocks of 2026",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+   "published": "2026-12-22T19:01:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "e9f40cd8cb22",
+   "title": "A recruiter asked an AI decoy for $50. The crypto wallets took in over $320,000",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/",
+   "published": "2026-12-22T19:00:54.000Z",
+   "coins": []
+  },
+  {
+   "id": "91fe963f8f02",
+   "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
+   "published": "2026-12-22T18:00:14.000Z",
+   "coins": []
+  },
+  {
+   "id": "377ce4d4428e",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T17:15:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "8bf4a1a4c3db",
    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
@@ -325,40 +359,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/",
    "published": "2026-12-22T01:10:10.000Z",
-   "coins": []
-  },
-  {
-   "id": "4212342254e3",
-   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T00:25:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fc62162fcb15",
-   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T23:56:36.000Z",
-   "coins": []
-  },
-  {
-   "id": "3d47f969f926",
-   "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/",
-   "published": "2026-12-21T23:50:14.000Z",
-   "coins": []
-  },
-  {
-   "id": "28786002c942",
-   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T23:08:15.000Z",
    "coins": []
   }
  ]
