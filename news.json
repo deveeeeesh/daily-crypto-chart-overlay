@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T20:11:55.839Z",
+ "updated": "2026-12-22T20:33:59.493Z",
  "items": [
+  {
+   "id": "bac7e03cbfd0",
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T20:29:20.000Z",
+   "coins": []
+  },
   {
    "id": "8cc4dff005f8",
    "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
@@ -347,17 +355,6 @@
    "link": "https://cryptoslate.com/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt/",
    "published": "2026-12-22T05:50:55.000Z",
    "coins": []
-  },
-  {
-   "id": "51ca26599458",
-   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-   "published": "2026-12-22T04:45:00.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
   }
  ]
 }
