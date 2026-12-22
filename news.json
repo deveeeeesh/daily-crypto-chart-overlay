@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T12:10:00.023Z",
+ "updated": "2026-12-22T12:12:21.621Z",
  "items": [
+  {
+   "id": "c55b8df400f7",
+   "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
+   "published": "2026-12-22T12:10:42.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7fa40f6391ed",
    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
@@ -344,16 +354,6 @@
    "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
    "published": "2026-12-21T17:01:03.000Z",
    "coins": []
-  },
-  {
-   "id": "141acd98b827",
-   "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
-   "published": "2026-12-21T17:00:10.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
