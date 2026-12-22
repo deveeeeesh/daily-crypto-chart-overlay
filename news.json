@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T02:32:30.823Z",
+ "updated": "2026-12-22T03:44:38.418Z",
  "items": [
+  {
+   "id": "213789a20b9e",
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T03:36:21.000Z",
+   "coins": []
+  },
   {
    "id": "15af48863fc8",
    "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
@@ -350,14 +358,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "497526fb07b5",
-   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T12:53:55.000Z",
-   "coins": []
   }
  ]
 }
