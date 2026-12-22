@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T15:07:43.823Z",
+ "updated": "2026-12-22T15:21:47.904Z",
  "items": [
+  {
+   "id": "26693c45f42a",
+   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+   "published": "2026-12-22T15:18:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "89d30109b863",
    "title": "Circle backs Variational with $300 million as Omni moves to Arc",
@@ -349,14 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-21T21:00:29.000Z",
-   "coins": []
-  },
-  {
-   "id": "7464f3722e93",
-   "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-21T20:38:35.000Z",
    "coins": []
   }
  ]
