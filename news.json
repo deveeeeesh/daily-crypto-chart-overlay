@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T21:32:07.797Z",
+ "updated": "2026-12-22T22:42:33.289Z",
  "items": [
+  {
+   "id": "708a4ac4c00f",
+   "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
+   "published": "2026-12-22T22:40:49.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "2c3a66076a36",
    "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
@@ -348,14 +358,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T07:55:40.000Z",
-   "coins": []
-  },
-  {
-   "id": "6c276c11ad60",
-   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-   "published": "2026-12-22T07:43:19.000Z",
    "coins": []
   }
  ]
