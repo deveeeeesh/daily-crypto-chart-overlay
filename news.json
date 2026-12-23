@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:00:31.643Z",
+ "updated": "2026-12-23T06:04:33.485Z",
  "items": [
   {
    "id": "dbe3cb37f796",
@@ -11,6 +11,14 @@
     "BTC",
     "USDC"
    ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T05:57:22.000Z",
+   "coins": []
   },
   {
    "id": "79a852138809",
@@ -69,14 +77,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T23:02:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T22:41:22.000Z",
    "coins": []
   },
   {
