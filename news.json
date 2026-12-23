@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T21:14:42.600Z",
+ "updated": "2026-12-23T21:24:44.716Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T21:19:00.000Z",
+   "coins": []
+  },
   {
    "id": "d14cc3fd080d",
    "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
@@ -344,14 +352,6 @@
     "BTC",
     "USDC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T05:57:22.000Z",
-   "coins": []
   },
   {
    "id": "79a852138809",
