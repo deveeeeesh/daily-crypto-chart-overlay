@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T06:14:36.414Z",
+ "updated": "2026-12-23T07:33:38.487Z",
  "items": [
+  {
+   "id": "c06be4ae9379",
+   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+   "published": "2026-12-23T07:31:47.000Z",
+   "coins": []
+  },
   {
    "id": "dbe3cb37f796",
    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
@@ -348,14 +356,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "7fa40f6391ed",
-   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T12:01:57.000Z",
-   "coins": []
   }
  ]
 }
