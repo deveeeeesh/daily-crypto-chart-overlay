@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T20:02:29.135Z",
+ "updated": "2026-12-23T20:04:31.309Z",
  "items": [
+  {
+   "id": "02cbe55f136b",
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+   "published": "2026-12-23T20:01:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "616ffeda846f",
    "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
@@ -356,14 +366,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-23T00:55:18.000Z",
-   "coins": []
-  },
-  {
-   "id": "33dad4c3fed8",
-   "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/",
-   "published": "2026-12-22T23:50:41.000Z",
    "coins": []
   }
  ]
