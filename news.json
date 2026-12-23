@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:02:15.271Z",
+ "updated": "2026-12-23T19:10:17.253Z",
  "items": [
   {
    "id": "eac4045f97b7",
@@ -10,6 +10,14 @@
    "coins": [
     "BTC"
    ]
+  },
+  {
+   "id": "d8b70e8de07a",
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T19:00:13.000Z",
+   "coins": []
   },
   {
    "id": "345c38f1f608",
@@ -354,16 +362,6 @@
    "published": "2026-12-22T22:40:49.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "2c3a66076a36",
-   "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
-   "published": "2026-12-22T21:30:07.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
