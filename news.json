@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T18:03:09.016Z",
+ "updated": "2026-12-23T18:15:11.192Z",
  "items": [
+  {
+   "id": "345c38f1f608",
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T18:08:28.000Z",
+   "coins": []
+  },
   {
    "id": "c0bf71ac93c1",
    "title": "Bitcoin’s weekly put premium eased while January protection stayed expensive",
@@ -357,14 +365,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "bac7e03cbfd0",
-   "title": "Gemini expands prediction market business as crypto trading slows",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T20:29:20.000Z",
-   "coins": []
   }
  ]
 }
