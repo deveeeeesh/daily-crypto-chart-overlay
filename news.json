@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T21:24:44.716Z",
+ "updated": "2026-12-23T22:33:14.719Z",
  "items": [
+  {
+   "id": "2df1cfd1e89c",
+   "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+   "published": "2026-12-23T22:30:03.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -359,14 +367,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
    "published": "2026-12-23T04:40:45.000Z",
-   "coins": []
-  },
-  {
-   "id": "519c0de01c58",
-   "title": "Governments take services offline as AI hackers threaten Christmas",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T04:07:23.000Z",
    "coins": []
   }
  ]
