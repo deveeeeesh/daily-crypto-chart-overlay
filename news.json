@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T21:10:41.196Z",
+ "updated": "2026-12-23T21:14:42.600Z",
  "items": [
+  {
+   "id": "d14cc3fd080d",
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+   "published": "2026-12-23T21:12:47.000Z",
+   "coins": []
+  },
   {
    "id": "40f275bd6d63",
    "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
@@ -359,14 +367,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-23T04:07:23.000Z",
-   "coins": []
-  },
-  {
-   "id": "1413c509e056",
-   "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
-   "published": "2026-12-23T02:30:51.000Z",
    "coins": []
   }
  ]
