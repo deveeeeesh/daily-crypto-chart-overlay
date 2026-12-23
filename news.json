@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T23:31:22.385Z",
+ "updated": "2026-12-23T23:41:24.835Z",
  "items": [
+  {
+   "id": "98401aa19313",
+   "title": "US sues California to keep Kalshi’s sports prediction markets open",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+   "published": "2026-12-23T23:40:19.000Z",
+   "coins": []
+  },
   {
    "id": "14e8e08865ac",
    "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
@@ -357,17 +365,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
    "published": "2026-12-23T07:31:47.000Z",
    "coins": []
-  },
-  {
-   "id": "dbe3cb37f796",
-   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-   "published": "2026-12-23T06:00:00.000Z",
-   "coins": [
-    "BTC",
-    "USDC"
-   ]
   }
  ]
 }
