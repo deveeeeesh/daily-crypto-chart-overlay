@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T04:17:36.335Z",
+ "updated": "2026-12-23T04:42:20.513Z",
  "items": [
+  {
+   "id": "79a852138809",
+   "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+   "published": "2026-12-23T04:40:45.000Z",
+   "coins": []
+  },
   {
    "id": "519c0de01c58",
    "title": "Governments take services offline as AI hackers threaten Christmas",
@@ -346,14 +354,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
    "published": "2026-12-22T11:00:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "ebb001ade6e1",
-   "title": "Eclipse announces wind-down 2 years after mainnet launch",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T10:53:12.000Z",
    "coins": []
   }
  ]
