@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T09:40:19.275Z",
+ "updated": "2026-12-23T10:12:24.298Z",
  "items": [
+  {
+   "id": "07868d6a5392",
+   "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+   "published": "2026-12-23T10:10:52.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "830fae9f58f5",
    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
@@ -353,14 +363,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "8bd42501b00c",
-   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-   "published": "2026-12-22T12:56:57.000Z",
-   "coins": []
   }
  ]
 }
