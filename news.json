@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T12:32:53.418Z",
+ "updated": "2026-12-23T12:46:56.336Z",
  "items": [
+  {
+   "id": "eeaa144fbea8",
+   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+   "published": "2026-12-23T12:40:51.000Z",
+   "coins": []
+  },
   {
    "id": "57074e4b69eb",
    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
@@ -347,16 +355,6 @@
    "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
    "published": "2026-12-22T16:01:02.000Z",
    "coins": []
-  },
-  {
-   "id": "ff2e541da532",
-   "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/",
-   "published": "2026-12-22T16:00:34.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
