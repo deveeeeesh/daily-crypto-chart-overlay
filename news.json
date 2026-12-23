@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T04:42:20.513Z",
+ "updated": "2026-12-23T06:00:31.643Z",
  "items": [
+  {
+   "id": "dbe3cb37f796",
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+   "published": "2026-12-23T06:00:00.000Z",
+   "coins": [
+    "BTC",
+    "USDC"
+   ]
+  },
   {
    "id": "79a852138809",
    "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
@@ -347,14 +358,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "875a0d92c6ef",
-   "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
-   "published": "2026-12-22T11:00:27.000Z",
-   "coins": []
   }
  ]
 }
