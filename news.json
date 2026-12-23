@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T10:12:24.298Z",
+ "updated": "2026-12-23T10:46:30.439Z",
  "items": [
+  {
+   "id": "58d7a5166672",
+   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+   "published": "2026-12-23T10:43:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "07868d6a5392",
    "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
@@ -352,16 +362,6 @@
    "published": "2026-12-22T13:06:49.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "5263499b14b3",
-   "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T13:00:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
