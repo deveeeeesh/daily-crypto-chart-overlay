@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T15:42:47.082Z",
+ "updated": "2026-12-23T15:52:49.620Z",
  "items": [
+  {
+   "id": "d287ef94685a",
+   "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+   "published": "2026-12-23T15:50:25.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "905513768b49",
    "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
@@ -348,14 +358,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
    "published": "2026-12-22T19:01:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "e9f40cd8cb22",
-   "title": "A recruiter asked an AI decoy for $50. The crypto wallets took in over $320,000",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/",
-   "published": "2026-12-22T19:00:54.000Z",
    "coins": []
   }
  ]
