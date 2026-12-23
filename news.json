@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T17:49:05.919Z",
+ "updated": "2026-12-23T18:03:09.016Z",
  "items": [
+  {
+   "id": "c0bf71ac93c1",
+   "title": "Bitcoin’s weekly put premium eased while January protection stayed expensive",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+   "published": "2026-12-23T18:00:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "3d12bc8cabfc",
    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
@@ -355,16 +365,6 @@
    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T20:29:20.000Z",
    "coins": []
-  },
-  {
-   "id": "8cc4dff005f8",
-   "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
-   "published": "2026-12-22T20:10:22.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
