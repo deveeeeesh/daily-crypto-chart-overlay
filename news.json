@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T02:32:25.053Z",
+ "updated": "2026-12-23T04:17:36.335Z",
  "items": [
+  {
+   "id": "519c0de01c58",
+   "title": "Governments take services offline as AI hackers threaten Christmas",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T04:07:23.000Z",
+   "coins": []
+  },
   {
    "id": "1413c509e056",
    "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
@@ -347,16 +355,6 @@
    "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T10:53:12.000Z",
    "coins": []
-  },
-  {
-   "id": "326268420f0b",
-   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T10:14:15.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
