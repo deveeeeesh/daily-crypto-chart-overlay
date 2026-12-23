@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T18:15:11.192Z",
+ "updated": "2026-12-23T19:02:15.271Z",
  "items": [
+  {
+   "id": "eac4045f97b7",
+   "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
+   "published": "2026-12-23T19:00:33.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "345c38f1f608",
    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
@@ -354,16 +364,6 @@
    "published": "2026-12-22T21:30:07.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "166574ec346c",
-   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-   "published": "2026-12-22T21:25:07.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
