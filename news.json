@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T11:32:40.204Z",
+ "updated": "2026-12-23T11:40:42.886Z",
  "items": [
+  {
+   "id": "204773bd2200",
+   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+   "published": "2026-12-23T11:38:12.000Z",
+   "coins": []
+  },
   {
    "id": "459606d1c616",
    "title": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
@@ -350,16 +358,6 @@
    "published": "2026-12-22T14:40:38.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "f3c7ff199ccf",
-   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T14:04:58.000Z",
-   "coins": [
-    "USDC"
    ]
   }
  ]
