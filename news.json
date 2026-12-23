@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-23T19:10:17.253Z",
+ "updated": "2026-12-23T19:32:20.408Z",
  "items": [
+  {
+   "id": "6ced8d928b98",
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+   "published": "2026-12-23T19:31:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "20eb700abad2",
+   "title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+   "published": "2026-12-23T19:30:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "eac4045f97b7",
    "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
@@ -345,24 +363,6 @@
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T23:02:28.000Z",
    "coins": []
-  },
-  {
-   "id": "201bdf5712b7",
-   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T23:02:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "708a4ac4c00f",
-   "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
-   "published": "2026-12-22T22:40:49.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
