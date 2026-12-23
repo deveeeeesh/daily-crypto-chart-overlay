@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:04:33.485Z",
+ "updated": "2026-12-23T06:14:36.414Z",
  "items": [
   {
    "id": "dbe3cb37f796",
@@ -69,6 +69,14 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/",
    "published": "2026-12-22T23:50:41.000Z",
+   "coins": []
+  },
+  {
+   "id": "37c86bc63f60",
+   "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T23:02:28.000Z",
    "coins": []
   },
   {
@@ -348,16 +356,6 @@
    "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T12:01:57.000Z",
    "coins": []
-  },
-  {
-   "id": "204ac2a51e51",
-   "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T11:40:44.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
