@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T07:33:38.487Z",
+ "updated": "2026-12-23T08:57:51.695Z",
  "items": [
+  {
+   "id": "46d79c6451cf",
+   "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+   "published": "2026-12-23T08:55:04.000Z",
+   "coins": [
+    "SOL",
+    "USDC"
+   ]
+  },
   {
    "id": "c06be4ae9379",
    "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
@@ -346,16 +357,6 @@
    "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T12:21:50.000Z",
    "coins": []
-  },
-  {
-   "id": "c55b8df400f7",
-   "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
-   "published": "2026-12-22T12:10:42.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
