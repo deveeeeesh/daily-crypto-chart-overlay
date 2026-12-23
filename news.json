@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T08:57:51.695Z",
+ "updated": "2026-12-23T09:05:53.968Z",
  "items": [
+  {
+   "id": "37c4d75216e5",
+   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T09:00:17.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "46d79c6451cf",
    "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
@@ -348,14 +358,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
    "published": "2026-12-22T12:56:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "d3c3f798e282",
-   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T12:21:50.000Z",
    "coins": []
   }
  ]
