@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-23T12:46:56.336Z",
+ "updated": "2026-12-23T15:42:47.082Z",
  "items": [
+  {
+   "id": "905513768b49",
+   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+   "published": "2026-12-23T14:55:49.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "8ac9167439a6",
+   "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
+   "published": "2026-12-23T14:50:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e44e59cf5f64",
+   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+   "published": "2026-12-23T14:34:13.000Z",
+   "coins": []
+  },
+  {
+   "id": "c3cd87abd62f",
+   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+   "published": "2026-12-23T13:16:26.000Z",
+   "coins": []
+  },
+  {
+   "id": "42ed4152bdca",
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T12:54:54.000Z",
+   "coins": []
+  },
+  {
+   "id": "aada04aaa8b4",
+   "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/",
+   "published": "2026-12-23T12:50:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "eeaa144fbea8",
    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
@@ -302,58 +356,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/",
    "published": "2026-12-22T19:00:54.000Z",
-   "coins": []
-  },
-  {
-   "id": "91fe963f8f02",
-   "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
-   "published": "2026-12-22T18:00:14.000Z",
-   "coins": []
-  },
-  {
-   "id": "377ce4d4428e",
-   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T17:15:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8bf4a1a4c3db",
-   "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-   "published": "2026-12-22T17:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "c58830c29df4",
-   "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/",
-   "published": "2026-12-22T17:00:44.000Z",
-   "coins": [
-    "ADA"
-   ]
-  },
-  {
-   "id": "64112431cf36",
-   "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-   "published": "2026-12-22T16:23:32.000Z",
-   "coins": []
-  },
-  {
-   "id": "31f2e01d3434",
-   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-   "published": "2026-12-22T16:01:02.000Z",
    "coins": []
   }
  ]
