@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T21:04:39.269Z",
+ "updated": "2026-12-23T21:10:41.196Z",
  "items": [
+  {
+   "id": "40f275bd6d63",
+   "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+   "published": "2026-12-23T21:10:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "2a8957691bde",
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -358,17 +368,6 @@
    "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
    "published": "2026-12-23T02:30:51.000Z",
    "coins": []
-  },
-  {
-   "id": "6ee349fc0f30",
-   "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
-   "published": "2026-12-23T01:10:05.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
   }
  ]
 }
