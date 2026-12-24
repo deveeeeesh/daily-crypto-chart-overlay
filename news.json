@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T03:32:56.782Z",
+ "updated": "2026-12-24T04:35:03.821Z",
  "items": [
+  {
+   "id": "de420ce7a8a4",
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T04:27:05.000Z",
+   "coins": []
+  },
   {
    "id": "f00781fd09b9",
    "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
@@ -352,16 +360,6 @@
    "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-23T10:44:56.000Z",
    "coins": []
-  },
-  {
-   "id": "58d7a5166672",
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-   "published": "2026-12-23T10:43:50.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
