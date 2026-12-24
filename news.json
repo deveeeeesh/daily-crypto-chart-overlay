@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T17:41:56.960Z",
+ "updated": "2026-12-24T18:01:59.456Z",
  "items": [
+  {
+   "id": "c29adec0b6be",
+   "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+   "published": "2026-12-24T18:00:31.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "1d38b225c58b",
    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
@@ -348,16 +358,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
    "published": "2026-12-23T19:30:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "eac4045f97b7",
-   "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
-   "published": "2026-12-23T19:00:33.000Z",
    "coins": [
     "BTC"
    ]
