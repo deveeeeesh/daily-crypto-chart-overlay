@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T03:01:53.327Z",
+ "updated": "2026-12-24T03:32:56.782Z",
  "items": [
+  {
+   "id": "f00781fd09b9",
+   "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
+   "published": "2026-12-24T03:30:59.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "8b8781f15182",
    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
@@ -351,16 +361,6 @@
    "published": "2026-12-23T10:43:50.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "07868d6a5392",
-   "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
-   "published": "2026-12-23T10:10:52.000Z",
-   "coins": [
-    "SOL"
    ]
   }
  ]
