@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T05:33:09.844Z",
+ "updated": "2026-12-24T06:05:14.166Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T06:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "1973b89ba11e",
    "title": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
@@ -87,14 +95,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
    "published": "2026-12-23T22:30:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T21:19:00.000Z",
    "coins": []
   },
   {
