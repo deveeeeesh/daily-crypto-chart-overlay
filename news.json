@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T10:07:31.675Z",
+ "updated": "2026-12-24T11:03:38.637Z",
  "items": [
+  {
+   "id": "04bf4e864e4e",
+   "title": "US Treasury finalizes rules for state oversight of stablecoins",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T10:56:22.000Z",
+   "coins": []
+  },
   {
    "id": "ca9761ce7a1f",
    "title": "Ripple brings forward XRP’s quantum security plans by a year",
@@ -356,16 +364,6 @@
    "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
    "published": "2026-12-23T12:40:51.000Z",
    "coins": []
-  },
-  {
-   "id": "57074e4b69eb",
-   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T12:30:44.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
