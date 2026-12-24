@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:22:14.200Z",
+ "updated": "2026-12-24T21:10:18.233Z",
  "items": [
   {
    "id": "d3d1579ff78c",
@@ -347,16 +347,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
    "published": "2026-12-23T21:12:47.000Z",
    "coins": []
-  },
-  {
-   "id": "40f275bd6d63",
-   "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
-   "published": "2026-12-23T21:10:00.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
