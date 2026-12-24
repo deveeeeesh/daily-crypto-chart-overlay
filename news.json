@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-24T14:42:12.696Z",
+ "updated": "2026-12-24T17:39:55.558Z",
  "items": [
+  {
+   "id": "c40c63ae6240",
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "published": "2026-12-24T17:01:02.000Z",
+   "coins": [
+    "SOL",
+    "XRP"
+   ]
+  },
+  {
+   "id": "60a2b5fc01db",
+   "title": "One Token Is a Third of Tokenized Commodities",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+   "published": "2026-12-24T17:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "b1e5414f8e3e",
+   "title": "Evernode plans to shut down after hack and warns against buying EVR",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
+   "published": "2026-12-24T17:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "2bfafdaf0fc1",
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T16:26:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7c3bbe2d9eca",
+   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+   "published": "2026-12-24T16:01:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "f4b03b993072",
+   "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+   "published": "2026-12-24T16:00:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "7d41b55b31d3",
    "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
@@ -306,62 +361,6 @@
    "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-23T19:00:13.000Z",
    "coins": []
-  },
-  {
-   "id": "345c38f1f608",
-   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T18:08:28.000Z",
-   "coins": []
-  },
-  {
-   "id": "c0bf71ac93c1",
-   "title": "Bitcoin’s weekly put premium eased while January protection stayed expensive",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
-   "published": "2026-12-23T18:00:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3d12bc8cabfc",
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T17:40:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2ebb7389661d",
-   "title": "Bitcoin’s Attention Vacuum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-   "published": "2026-12-23T17:27:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9e56149b58a9",
-   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T17:14:51.000Z",
-   "coins": []
-  },
-  {
-   "id": "eed707598607",
-   "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
-   "published": "2026-12-23T17:00:31.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
