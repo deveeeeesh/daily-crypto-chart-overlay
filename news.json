@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:01:59.456Z",
+ "updated": "2026-12-24T18:06:00.771Z",
  "items": [
   {
    "id": "c29adec0b6be",
@@ -10,6 +10,14 @@
    "coins": [
     "ETH"
    ]
+  },
+  {
+   "id": "3dd916483056",
+   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T18:00:00.000Z",
+   "coins": []
   },
   {
    "id": "1d38b225c58b",
@@ -351,16 +359,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
    "published": "2026-12-23T19:31:02.000Z",
    "coins": []
-  },
-  {
-   "id": "20eb700abad2",
-   "title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
-   "published": "2026-12-23T19:30:01.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
