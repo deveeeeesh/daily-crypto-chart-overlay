@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T13:44:02.938Z",
+ "updated": "2026-12-24T14:02:05.916Z",
  "items": [
+  {
+   "id": "a672710ae4e7",
+   "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+   "published": "2026-12-24T14:01:02.000Z",
+   "coins": []
+  },
   {
    "id": "5908c50aa766",
    "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
@@ -353,16 +361,6 @@
    "published": "2026-12-23T14:55:49.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "8ac9167439a6",
-   "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
-   "published": "2026-12-23T14:50:39.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
