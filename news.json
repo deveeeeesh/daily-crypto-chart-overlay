@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T18:08:02.089Z",
+ "updated": "2026-12-24T19:02:06.813Z",
  "items": [
+  {
+   "id": "c5c09e4c22f9",
+   "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+   "published": "2026-12-24T19:00:37.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "b0ce588f3381",
    "title": "The Best AI Large Language Models of 2026",
@@ -348,16 +358,6 @@
    "published": "2026-12-23T20:01:02.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "616ffeda846f",
-   "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
-   "published": "2026-12-23T20:00:56.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
