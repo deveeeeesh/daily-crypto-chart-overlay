@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T01:01:36.797Z",
+ "updated": "2026-12-24T01:37:42.388Z",
  "items": [
+  {
+   "id": "2f2881d0da19",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T01:28:26.000Z",
+   "coins": []
+  },
   {
    "id": "b7a327e45d89",
    "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
@@ -351,16 +359,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-23T09:38:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "37c4d75216e5",
-   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T09:00:17.000Z",
    "coins": [
     "BTC"
    ]
