@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T00:31:31.989Z",
+ "updated": "2026-12-24T01:01:36.797Z",
  "items": [
+  {
+   "id": "b7a327e45d89",
+   "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+   "published": "2026-12-24T01:00:50.000Z",
+   "coins": [
+    "USDC"
+   ]
+  },
   {
    "id": "0c6d93fcffe3",
    "title": "5 unsettling ways AI could change privacy forever",
@@ -353,17 +363,6 @@
    "published": "2026-12-23T09:00:17.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "46d79c6451cf",
-   "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
-   "published": "2026-12-23T08:55:04.000Z",
-   "coins": [
-    "SOL",
-    "USDC"
    ]
   }
  ]
