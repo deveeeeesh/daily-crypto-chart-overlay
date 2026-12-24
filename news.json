@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T13:42:01.410Z",
+ "updated": "2026-12-24T13:44:02.938Z",
  "items": [
+  {
+   "id": "5908c50aa766",
+   "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+   "published": "2026-12-24T13:40:16.000Z",
+   "coins": []
+  },
   {
    "id": "6ccfedab7929",
    "title": "Entities blacklisted in 2026 received an estimated $26.5 billion in crypto after sanctions took effect",
@@ -356,14 +364,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e44e59cf5f64",
-   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "published": "2026-12-23T14:34:13.000Z",
-   "coins": []
   }
  ]
 }
