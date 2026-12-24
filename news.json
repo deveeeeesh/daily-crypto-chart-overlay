@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T23:41:24.835Z",
+ "updated": "2026-12-24T00:31:31.989Z",
  "items": [
+  {
+   "id": "0c6d93fcffe3",
+   "title": "5 unsettling ways AI could change privacy forever",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T00:20:48.000Z",
+   "coins": []
+  },
   {
    "id": "98401aa19313",
    "title": "US sues California to keep Kalshi’s sports prediction markets open",
@@ -357,14 +365,6 @@
     "SOL",
     "USDC"
    ]
-  },
-  {
-   "id": "c06be4ae9379",
-   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "published": "2026-12-23T07:31:47.000Z",
-   "coins": []
   }
  ]
 }
