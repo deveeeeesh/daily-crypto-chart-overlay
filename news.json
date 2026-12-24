@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T19:02:06.813Z",
+ "updated": "2026-12-24T20:02:11.885Z",
  "items": [
+  {
+   "id": "09c5bd2a92d2",
+   "title": "The year in data: 5 charts that show how crypto changed in 2026",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "published": "2026-12-24T20:01:02.000Z",
+   "coins": []
+  },
   {
    "id": "c5c09e4c22f9",
    "title": "XRP ETF split could cash out investors with fewer than 10 shares",
@@ -348,16 +356,6 @@
    "published": "2026-12-23T21:01:03.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "02cbe55f136b",
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-   "published": "2026-12-23T20:01:02.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
