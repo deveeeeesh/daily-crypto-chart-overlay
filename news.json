@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T14:04:07.517Z",
+ "updated": "2026-12-24T14:42:12.696Z",
  "items": [
+  {
+   "id": "7d41b55b31d3",
+   "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
+   "published": "2026-12-24T14:40:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9361b69978af",
    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -351,16 +361,6 @@
    "published": "2026-12-23T17:00:31.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "d287ef94685a",
-   "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
-   "published": "2026-12-23T15:50:25.000Z",
-   "coins": [
-    "SOL"
    ]
   }
  ]
