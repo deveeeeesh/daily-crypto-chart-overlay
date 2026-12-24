@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T11:21:41.850Z",
+ "updated": "2026-12-24T12:33:49.631Z",
  "items": [
+  {
+   "id": "3c9536d72a3f",
+   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T12:24:16.000Z",
+   "coins": []
+  },
   {
    "id": "b3df49f25b77",
    "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
@@ -356,16 +364,6 @@
    "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-23T12:54:54.000Z",
    "coins": []
-  },
-  {
-   "id": "aada04aaa8b4",
-   "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/",
-   "published": "2026-12-23T12:50:38.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
