@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T06:51:30.072Z",
+ "updated": "2026-12-24T08:25:39.401Z",
  "items": [
+  {
+   "id": "2dacf2cf6c4d",
+   "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+   "published": "2026-12-24T08:25:11.000Z",
+   "coins": []
+  },
   {
    "id": "ba0123101cc7",
    "title": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
@@ -354,16 +362,6 @@
    "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
    "published": "2026-12-23T11:38:12.000Z",
    "coins": []
-  },
-  {
-   "id": "459606d1c616",
-   "title": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
-   "published": "2026-12-23T11:30:42.000Z",
-   "coins": [
-    "USDC"
-   ]
   }
  ]
 }
