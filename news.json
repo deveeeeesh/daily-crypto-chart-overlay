@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T06:05:14.166Z",
+ "updated": "2026-12-24T06:51:30.072Z",
  "items": [
+  {
+   "id": "ba0123101cc7",
+   "title": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/china-wants-to-classify-repairing-and-storing-bitcoin-mining-rigs-as-mining-itself/",
+   "published": "2026-12-24T06:50:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -354,14 +364,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "2d1bb28e108c",
-   "title": "How to survive a merry little crypto interrogation this Christmas",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T11:00:00.000Z",
-   "coins": []
   }
  ]
 }
