@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T20:02:11.885Z",
+ "updated": "2026-12-24T20:22:14.200Z",
  "items": [
+  {
+   "id": "d3d1579ff78c",
+   "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+   "published": "2026-12-24T20:20:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "09c5bd2a92d2",
    "title": "The year in data: 5 charts that show how crypto changed in 2026",
@@ -344,16 +354,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
    "published": "2026-12-23T21:10:00.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "2a8957691bde",
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "published": "2026-12-23T21:01:03.000Z",
    "coins": [
     "ETH"
    ]
