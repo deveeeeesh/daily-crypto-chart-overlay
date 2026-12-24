@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T13:17:56.463Z",
+ "updated": "2026-12-24T13:33:59.415Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T13:25:01.000Z",
+   "coins": []
+  },
   {
    "id": "6d39456f9cb7",
    "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
@@ -82,14 +90,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T06:00:00.000Z",
-   "coins": []
   },
   {
    "id": "1973b89ba11e",
