@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T11:03:38.637Z",
+ "updated": "2026-12-24T11:21:41.850Z",
  "items": [
+  {
+   "id": "b3df49f25b77",
+   "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/",
+   "published": "2026-12-24T11:20:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "04bf4e864e4e",
    "title": "US Treasury finalizes rules for state oversight of stablecoins",
@@ -356,14 +366,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "eeaa144fbea8",
-   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-   "published": "2026-12-23T12:40:51.000Z",
-   "coins": []
   }
  ]
 }
