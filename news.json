@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24T18:06:00.771Z",
+ "updated": "2026-12-24T18:08:02.089Z",
  "items": [
+  {
+   "id": "b0ce588f3381",
+   "title": "The Best AI Large Language Models of 2026",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+   "published": "2026-12-24T18:01:03.000Z",
+   "coins": []
+  },
   {
    "id": "c29adec0b6be",
    "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
@@ -351,14 +359,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "6ced8d928b98",
-   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-   "published": "2026-12-23T19:31:02.000Z",
-   "coins": []
   }
  ]
 }
