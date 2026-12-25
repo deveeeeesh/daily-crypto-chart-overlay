@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:01:16.194Z",
+ "updated": "2026-12-25T02:53:23.936Z",
  "items": [
   {
    "id": "9be297853821",
@@ -324,16 +324,6 @@
    "published": "2026-12-24T03:30:59.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "8b8781f15182",
-   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T02:53:07.000Z",
-   "coins": [
-    "USDT"
    ]
   }
  ]
