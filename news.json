@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:57:10.556Z",
+ "updated": "2026-12-25T11:21:34.134Z",
  "items": [
   {
    "id": "5c8a80384a80",
@@ -269,16 +269,6 @@
    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-24T12:24:16.000Z",
    "coins": []
-  },
-  {
-   "id": "b3df49f25b77",
-   "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/",
-   "published": "2026-12-24T11:20:56.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
