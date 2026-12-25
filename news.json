@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T08:32:48.501Z",
+ "updated": "2026-12-25T08:50:51.843Z",
  "items": [
+  {
+   "id": "4d36c329378f",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T08:44:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e09d849b26a6",
    "title": "The US government is now DeFi’s toughest competitor",
@@ -276,16 +286,6 @@
    "published": "2026-12-24T09:08:08.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "dc20bc2292e5",
-   "title": "Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ripples-rlusd-issuer-could-qualify-for-a-one-year-genius-act-stablecoin-exemption/",
-   "published": "2026-12-24T08:50:50.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
