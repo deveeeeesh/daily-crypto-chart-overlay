@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25T13:41:58.412Z",
+ "updated": "2026-12-25T13:44:00.006Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T13:33:38.000Z",
+   "coins": []
+  },
   {
    "id": "03e9efc083bf",
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
@@ -63,14 +71,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/defi-us-government-competition/",
    "published": "2026-12-25T08:30:42.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T06:00:00.000Z",
    "coins": []
   },
   {
