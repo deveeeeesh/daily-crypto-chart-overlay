@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T18:05:18.664Z",
+ "updated": "2026-12-25T19:01:26.249Z",
  "items": [
+  {
+   "id": "2d3dcb759090",
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "published": "2026-12-25T19:01:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f19cfd8d0e64",
    "title": "The 10 Most-Hyped Crypto Projects of 2026",
@@ -218,16 +228,6 @@
    "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
    "published": "2026-12-24T20:01:02.000Z",
    "coins": []
-  },
-  {
-   "id": "c5c09e4c22f9",
-   "title": "XRP ETF split could cash out investors with fewer than 10 shares",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-   "published": "2026-12-24T19:00:37.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
