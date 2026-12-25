@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T16:32:32.518Z",
+ "updated": "2026-12-25T17:39:12.694Z",
  "items": [
+  {
+   "id": "0ef7f02b36f6",
+   "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+   "published": "2026-12-25T17:30:19.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0b797855cc2f",
    "title": "Crypto won the White House but its biggest political battle is moving to Congress",
@@ -225,41 +235,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-24T18:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "1d38b225c58b",
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T17:31:54.000Z",
-   "coins": []
-  },
-  {
-   "id": "c40c63ae6240",
-   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-   "published": "2026-12-24T17:01:02.000Z",
-   "coins": [
-    "SOL",
-    "XRP"
-   ]
-  },
-  {
-   "id": "60a2b5fc01db",
-   "title": "One Token Is a Third of Tokenized Commodities",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-   "published": "2026-12-24T17:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "b1e5414f8e3e",
-   "title": "Evernode plans to shut down after hack and warns against buying EVR",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
-   "published": "2026-12-24T17:00:00.000Z",
    "coins": []
   }
  ]
