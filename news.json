@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:06:30.996Z",
+ "updated": "2026-12-25T06:50:36.302Z",
  "items": [
   {
    "id": "99462c0b12ea",
@@ -287,16 +287,6 @@
    "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
    "published": "2026-12-24T08:25:11.000Z",
    "coins": []
-  },
-  {
-   "id": "ba0123101cc7",
-   "title": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/china-wants-to-classify-repairing-and-storing-bitcoin-mining-rigs-as-mining-itself/",
-   "published": "2026-12-24T06:50:15.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
