@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:06:05.423Z",
+ "updated": "2026-12-25T14:42:10.521Z",
  "items": [
   {
    "id": "b3e53de9ebbf",
@@ -242,16 +242,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
    "published": "2026-12-24T16:00:43.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7d41b55b31d3",
-   "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
-   "published": "2026-12-24T14:40:34.000Z",
    "coins": [
     "BTC"
    ]
