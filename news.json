@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:53:23.936Z",
+ "updated": "2026-12-25T03:31:49.397Z",
  "items": [
   {
    "id": "9be297853821",
@@ -315,16 +315,6 @@
    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-24T04:27:05.000Z",
    "coins": []
-  },
-  {
-   "id": "f00781fd09b9",
-   "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
-   "published": "2026-12-24T03:30:59.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
