@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:07:04.214Z",
+ "updated": "2026-12-25T10:57:10.556Z",
  "items": [
   {
    "id": "5c8a80384a80",
@@ -279,14 +279,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "04bf4e864e4e",
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T10:56:22.000Z",
-   "coins": []
   }
  ]
 }
