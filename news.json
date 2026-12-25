@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:42:00.464Z",
+ "updated": "2026-12-25T23:52:28.958Z",
  "items": [
   {
    "id": "f243bc004d4e",
@@ -216,16 +216,6 @@
    "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-25T01:49:00.000Z",
    "coins": []
-  },
-  {
-   "id": "7652f396d501",
-   "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-   "published": "2026-12-24T23:50:54.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
