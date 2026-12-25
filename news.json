@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:01:35.016Z",
+ "updated": "2026-12-25T20:21:38.221Z",
  "items": [
   {
    "id": "2d3dcb759090",
@@ -215,16 +215,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
    "published": "2026-12-24T21:30:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d3d1579ff78c",
-   "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
-   "published": "2026-12-24T20:20:02.000Z",
    "coins": [
     "BTC"
    ]
