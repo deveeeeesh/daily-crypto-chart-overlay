@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:51:00.242Z",
+ "updated": "2026-12-25T10:01:02.459Z",
  "items": [
   {
    "id": "930a2abae342",
@@ -277,16 +277,6 @@
    "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-24T10:56:22.000Z",
    "coins": []
-  },
-  {
-   "id": "ca9761ce7a1f",
-   "title": "Ripple brings forward XRP’s quantum security plans by a year",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
-   "published": "2026-12-24T10:00:58.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
