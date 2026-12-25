@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:02:14.343Z",
+ "updated": "2026-12-25T16:02:22.641Z",
  "items": [
   {
    "id": "93712a20756c",
@@ -242,24 +242,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-24T16:26:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7c3bbe2d9eca",
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "published": "2026-12-24T16:01:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "f4b03b993072",
-   "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-   "published": "2026-12-24T16:00:43.000Z",
    "coins": [
     "BTC"
    ]
