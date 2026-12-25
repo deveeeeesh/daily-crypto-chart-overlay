@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:20:59.760Z",
+ "updated": "2026-12-25T01:01:05.637Z",
  "items": [
   {
    "id": "7652f396d501",
@@ -327,16 +327,6 @@
    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-24T01:28:26.000Z",
    "coins": []
-  },
-  {
-   "id": "b7a327e45d89",
-   "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
-   "published": "2026-12-24T01:00:50.000Z",
-   "coins": [
-    "USDC"
-   ]
   }
  ]
 }
