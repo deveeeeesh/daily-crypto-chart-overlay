@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:31:46.088Z",
+ "updated": "2026-12-26T13:33:48.159Z",
  "items": [
   {
    "id": "fa5a287f6800",
@@ -166,14 +166,6 @@
    "coins": [
     "DOGE"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T13:33:38.000Z",
-   "coins": []
   }
  ]
 }
