@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:07:54.301Z",
+ "updated": "2026-12-26T15:01:59.927Z",
  "items": [
   {
    "id": "04daf03ef141",
@@ -148,24 +148,6 @@
    "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
    "published": "2026-12-25T16:01:04.000Z",
    "coins": []
-  },
-  {
-   "id": "93712a20756c",
-   "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
-   "published": "2026-12-25T15:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "bbd75dfd28ec",
-   "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
-   "published": "2026-12-25T15:00:50.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
