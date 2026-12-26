@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:07:42.449Z",
+ "updated": "2026-12-26T13:31:46.088Z",
  "items": [
   {
    "id": "fa5a287f6800",
@@ -174,24 +174,6 @@
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-25T13:33:38.000Z",
    "coins": []
-  },
-  {
-   "id": "03e9efc083bf",
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T13:31:41.000Z",
-   "coins": []
-  },
-  {
-   "id": "6ad88cc34294",
-   "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
-   "published": "2026-12-25T13:30:13.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
