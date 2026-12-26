@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:44:57.239Z",
+ "updated": "2026-12-26T09:43:04.400Z",
  "items": [
   {
    "id": "f243bc004d4e",
@@ -162,26 +162,6 @@
    "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
    "published": "2026-12-25T12:30:46.000Z",
    "coins": []
-  },
-  {
-   "id": "5c8a80384a80",
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T09:42:25.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "930a2abae342",
-   "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T09:42:25.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
