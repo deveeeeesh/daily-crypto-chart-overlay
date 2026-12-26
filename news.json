@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:08:02.789Z",
+ "updated": "2026-12-26T16:02:08.795Z",
  "items": [
   {
    "id": "411affca7b96",
@@ -158,14 +158,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ac8220c50a7c",
-   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-   "published": "2026-12-25T16:01:04.000Z",
-   "coins": []
   }
  ]
 }
