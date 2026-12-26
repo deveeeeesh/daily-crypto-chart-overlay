@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:31:23.519Z",
+ "updated": "2026-12-26T18:01:28.364Z",
  "items": [
   {
    "id": "52f1bc1a830b",
@@ -143,24 +143,6 @@
    "link": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
    "published": "2026-12-25T19:00:16.000Z",
    "coins": []
-  },
-  {
-   "id": "f19cfd8d0e64",
-   "title": "The 10 Most-Hyped Crypto Projects of 2026",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-   "published": "2026-12-25T18:01:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "78ae61690624",
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T18:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
