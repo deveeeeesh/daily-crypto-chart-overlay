@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T16:06:10.355Z",
+ "updated": "2026-12-26T16:32:14.020Z",
  "items": [
+  {
+   "id": "f2682d288363",
+   "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+   "published": "2026-12-26T16:30:55.000Z",
+   "coins": [
+    "SOL",
+    "USDC"
+   ]
+  },
   {
    "id": "411affca7b96",
    "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
@@ -140,14 +151,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "0b797855cc2f",
-   "title": "Crypto won the White House but its biggest political battle is moving to Congress",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
-   "published": "2026-12-25T16:30:37.000Z",
-   "coins": []
   }
  ]
 }
