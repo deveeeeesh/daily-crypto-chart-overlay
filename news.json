@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-26T17:11:19.732Z",
+ "updated": "2026-12-26T17:31:23.519Z",
  "items": [
+  {
+   "id": "52f1bc1a830b",
+   "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+   "published": "2026-12-26T17:30:27.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "f5f3bc1d254d",
    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -148,16 +158,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-25T18:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0ef7f02b36f6",
-   "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-   "published": "2026-12-25T17:30:19.000Z",
    "coins": [
     "BTC"
    ]
