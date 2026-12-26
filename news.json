@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-26T10:47:11.267Z",
+ "updated": "2026-12-26T12:03:34.389Z",
  "items": [
+  {
+   "id": "03850dcf3f68",
+   "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+   "published": "2026-12-26T12:00:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f71151cc5743",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-26T12:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "82fe443107ca",
    "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
