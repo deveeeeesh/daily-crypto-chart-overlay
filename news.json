@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:24:01.764Z",
+ "updated": "2026-12-26T21:52:26.046Z",
  "items": [
   {
    "id": "5d599ae3dffe",
@@ -148,16 +148,6 @@
    "published": "2026-12-25T22:00:12.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "c804f39114fc",
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T21:50:46.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
