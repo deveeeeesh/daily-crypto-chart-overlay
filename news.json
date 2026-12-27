@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:05:49.886Z",
+ "updated": "2026-12-27T14:07:51.462Z",
  "items": [
   {
    "id": "5bf594011a22",
@@ -10,6 +10,14 @@
    "coins": [
     "ADA"
    ]
+  },
+  {
+   "id": "637dd178a5f5",
+   "title": "The West is building walls. Build your plan B first",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-27T14:00:00.000Z",
+   "coins": []
   },
   {
    "id": "15c19d016d6e",
@@ -149,16 +157,6 @@
    "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
    "published": "2026-12-26T15:01:03.000Z",
    "coins": []
-  },
-  {
-   "id": "04daf03ef141",
-   "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
-   "published": "2026-12-26T14:06:51.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
