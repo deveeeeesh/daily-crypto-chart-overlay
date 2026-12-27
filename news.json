@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:02:54.724Z",
+ "updated": "2026-12-27T10:47:23.366Z",
  "items": [
   {
    "id": "ede651435252",
@@ -137,16 +137,6 @@
    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-26T12:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "82fe443107ca",
-   "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
-   "published": "2026-12-26T10:45:38.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
