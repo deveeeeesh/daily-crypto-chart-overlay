@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:06:45.855Z",
+ "updated": "2026-12-27T18:12:47.406Z",
  "items": [
   {
    "id": "507eebe7c56b",
@@ -136,14 +136,6 @@
    "coins": [
     "USDT"
    ]
-  },
-  {
-   "id": "7011659cf6ab",
-   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-   "published": "2026-12-26T18:12:39.000Z",
-   "coins": []
   }
  ]
 }
