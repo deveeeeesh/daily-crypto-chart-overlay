@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:12:47.406Z",
+ "updated": "2026-12-27T18:30:50.088Z",
  "items": [
   {
    "id": "507eebe7c56b",
@@ -126,16 +126,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "published": "2026-12-26T19:09:56.000Z",
    "coins": []
-  },
-  {
-   "id": "66ac96d23774",
-   "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-   "published": "2026-12-26T18:30:29.000Z",
-   "coins": [
-    "USDT"
-   ]
   }
  ]
 }
