@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T12:07:35.946Z",
+ "updated": "2026-12-27T13:07:43.287Z",
  "items": [
+  {
+   "id": "15c19d016d6e",
+   "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+   "published": "2026-12-27T13:04:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "dba5dc66c660",
    "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
@@ -136,16 +146,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
    "published": "2026-12-26T14:06:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fa5a287f6800",
-   "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
-   "published": "2026-12-26T13:06:15.000Z",
    "coins": [
     "BTC"
    ]
