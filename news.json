@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:32:30.425Z",
+ "updated": "2026-12-27T17:02:34.433Z",
  "items": [
   {
    "id": "78c2c18711e8",
@@ -133,16 +133,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
    "published": "2026-12-26T17:30:27.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "f5f3bc1d254d",
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "published": "2026-12-26T17:01:03.000Z",
    "coins": [
     "XRP"
    ]
