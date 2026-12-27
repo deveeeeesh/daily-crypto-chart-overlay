@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-27T15:01:58.555Z",
+ "updated": "2026-12-27T15:06:00.134Z",
  "items": [
+  {
+   "id": "78c2c18711e8",
+   "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+   "published": "2026-12-27T15:04:45.000Z",
+   "coins": [
+    "USDT"
+   ]
+  },
+  {
+   "id": "303e913fc7bc",
+   "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+   "published": "2026-12-27T15:01:03.000Z",
+   "coins": []
+  },
   {
    "id": "5bf594011a22",
    "title": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s",
