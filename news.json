@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:08:01.596Z",
+ "updated": "2026-12-27T16:32:30.425Z",
  "items": [
   {
    "id": "78c2c18711e8",
@@ -145,17 +145,6 @@
    "published": "2026-12-26T17:01:03.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "f2682d288363",
-   "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
-   "published": "2026-12-26T16:30:55.000Z",
-   "coins": [
-    "SOL",
-    "USDC"
    ]
   }
  ]
