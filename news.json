@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:00:50.992Z",
+ "updated": "2026-12-28T14:04:53.423Z",
  "items": [
   {
    "id": "273bd890855c",
@@ -307,16 +307,6 @@
    "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
    "published": "2026-12-27T15:01:03.000Z",
    "coins": []
-  },
-  {
-   "id": "5bf594011a22",
-   "title": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
-   "published": "2026-12-27T14:04:42.000Z",
-   "coins": [
-    "ADA"
-   ]
   }
  ]
 }
