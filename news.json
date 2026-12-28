@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:42:28.334Z",
+ "updated": "2026-12-28T12:00:30.949Z",
  "items": [
   {
    "id": "9a48b123d072",
@@ -276,16 +276,6 @@
    "published": "2026-12-27T12:04:40.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "b9cea03e5bbc",
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-27T12:00:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
