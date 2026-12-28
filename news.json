@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:02:22.705Z",
+ "updated": "2026-12-28T11:04:24.017Z",
  "items": [
   {
    "id": "c42ae22592c4",
@@ -276,16 +276,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-27T12:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "de1dec505013",
-   "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
-   "published": "2026-12-27T11:04:18.000Z",
    "coins": [
     "BTC"
    ]
