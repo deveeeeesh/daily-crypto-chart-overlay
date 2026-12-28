@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T19:01:08.633Z",
+ "updated": "2026-12-28T19:03:10.284Z",
  "items": [
+  {
+   "id": "437b7ac5d99a",
+   "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
+   "published": "2026-12-28T19:00:49.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "4b0dd1ed6f99",
    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
@@ -352,14 +362,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "f38edf98a2d2",
-   "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
-   "published": "2026-12-27T21:00:12.000Z",
-   "coins": []
   }
  ]
 }
