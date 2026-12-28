@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T16:42:42.543Z",
+ "updated": "2026-12-28T16:48:44.586Z",
  "items": [
+  {
+   "id": "9b9e9ff9389c",
+   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T16:43:29.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e372ec9797c1",
    "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
@@ -348,16 +358,6 @@
    "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-27T18:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "e7a4398307ef",
-   "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
-   "published": "2026-12-27T17:51:14.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
