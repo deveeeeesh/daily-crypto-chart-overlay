@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T19:45:18.070Z",
+ "updated": "2026-12-28T20:07:22.771Z",
  "items": [
+  {
+   "id": "9fb6625220a8",
+   "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+   "published": "2026-12-28T20:04:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "60ed6d3cbd48",
    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
@@ -356,14 +366,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "264325cf6533",
-   "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
-   "published": "2026-12-27T23:00:18.000Z",
-   "coins": []
   }
  ]
 }
