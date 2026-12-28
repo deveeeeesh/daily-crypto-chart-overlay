@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T21:01:53.243Z",
+ "updated": "2026-12-28T21:21:57.008Z",
  "items": [
+  {
+   "id": "7362cc75a21c",
+   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T21:14:45.000Z",
+   "coins": []
+  },
   {
    "id": "08cec7dbe706",
    "title": "Coinbase closes third Solana transfer alert since Christmas Day",
@@ -358,16 +366,6 @@
    "link": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
    "published": "2026-12-28T08:20:28.000Z",
    "coins": []
-  },
-  {
-   "id": "e678c23783fb",
-   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-   "published": "2026-12-28T07:01:42.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
