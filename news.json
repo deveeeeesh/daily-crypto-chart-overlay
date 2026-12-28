@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T21:21:57.008Z",
+ "updated": "2026-12-28T22:02:02.985Z",
  "items": [
+  {
+   "id": "93033074ac32",
+   "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+   "published": "2026-12-28T22:00:16.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "7362cc75a21c",
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -357,14 +367,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T08:33:45.000Z",
-   "coins": []
-  },
-  {
-   "id": "b4c3d8f0a349",
-   "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
-   "published": "2026-12-28T08:20:28.000Z",
    "coins": []
   }
  ]
