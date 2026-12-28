@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T19:03:10.284Z",
+ "updated": "2026-12-28T19:25:14.637Z",
  "items": [
+  {
+   "id": "5f900a4846ea",
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T19:17:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "437b7ac5d99a",
    "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
@@ -352,16 +362,6 @@
    "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
    "published": "2026-12-27T22:00:34.000Z",
    "coins": []
-  },
-  {
-   "id": "d8e119967e66",
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "published": "2026-12-27T21:20:35.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
