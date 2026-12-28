@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T16:48:44.586Z",
+ "updated": "2026-12-28T17:02:47.439Z",
  "items": [
+  {
+   "id": "5555a0daef91",
+   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+   "published": "2026-12-28T16:58:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9b9e9ff9389c",
    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
@@ -349,14 +359,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
    "published": "2026-12-27T18:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "15ae43410bf7",
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-27T18:00:00.000Z",
    "coins": []
   }
  ]
