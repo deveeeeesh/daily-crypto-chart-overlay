@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T17:02:47.439Z",
+ "updated": "2026-12-28T17:42:54.015Z",
  "items": [
+  {
+   "id": "c005f8258e9c",
+   "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+   "published": "2026-12-28T17:40:36.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "5555a0daef91",
    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
@@ -352,14 +362,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "507eebe7c56b",
-   "title": "The Year in Gaming 2026: AI Changes the Game",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-   "published": "2026-12-27T18:01:03.000Z",
-   "coins": []
   }
  ]
 }
