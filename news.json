@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T19:25:14.637Z",
+ "updated": "2026-12-28T19:45:18.070Z",
  "items": [
+  {
+   "id": "60ed6d3cbd48",
+   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T19:40:06.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "5f900a4846ea",
    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
@@ -353,14 +363,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
    "published": "2026-12-27T23:00:18.000Z",
-   "coins": []
-  },
-  {
-   "id": "2b4d3de617c2",
-   "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
-   "published": "2026-12-27T22:00:34.000Z",
    "coins": []
   }
  ]
