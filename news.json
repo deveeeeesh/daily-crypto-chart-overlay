@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:04:32.352Z",
+ "updated": "2026-12-28T12:06:33.686Z",
  "items": [
   {
    "id": "5089f9377889",
@@ -7,6 +7,22 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
    "published": "2026-12-28T12:01:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "e4d142132c29",
+   "title": "Can crypto self-custody survive the next decade?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T12:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "e005391d3469",
+   "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T11:56:31.000Z",
    "coins": []
   },
   {
@@ -274,16 +290,6 @@
    "published": "2026-12-27T13:04:56.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "dba5dc66c660",
-   "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
-   "published": "2026-12-27T12:04:40.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
