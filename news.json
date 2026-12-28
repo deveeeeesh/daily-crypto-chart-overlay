@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:20:35.752Z",
+ "updated": "2026-12-28T12:26:37.449Z",
  "items": [
   {
    "id": "8d4302b2186b",
@@ -10,6 +10,14 @@
    "coins": [
     "BTC"
    ]
+  },
+  {
+   "id": "414663aed239",
+   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T12:16:09.000Z",
+   "coins": []
   },
   {
    "id": "5089f9377889",
