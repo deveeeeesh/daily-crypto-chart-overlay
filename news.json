@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T20:07:22.771Z",
+ "updated": "2026-12-28T20:31:27.099Z",
  "items": [
+  {
+   "id": "2d2f4489cba0",
+   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+   "published": "2026-12-28T20:29:52.000Z",
+   "coins": []
+  },
   {
    "id": "9fb6625220a8",
    "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
@@ -356,16 +364,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
    "published": "2026-12-28T02:09:09.000Z",
    "coins": []
-  },
-  {
-   "id": "ab65d1158115",
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T01:41:23.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
