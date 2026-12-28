@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T18:47:04.931Z",
+ "updated": "2026-12-28T19:01:08.633Z",
  "items": [
+  {
+   "id": "4b0dd1ed6f99",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "published": "2026-12-28T18:56:30.000Z",
+   "coins": []
+  },
   {
    "id": "15a47f552a94",
    "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
@@ -352,16 +360,6 @@
    "link": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
    "published": "2026-12-27T21:00:12.000Z",
    "coins": []
-  },
-  {
-   "id": "d4f44ae96703",
-   "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
-   "published": "2026-12-27T20:04:16.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
