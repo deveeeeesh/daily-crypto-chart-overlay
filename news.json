@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T17:56:57.281Z",
+ "updated": "2026-12-28T18:47:04.931Z",
  "items": [
+  {
+   "id": "15a47f552a94",
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "published": "2026-12-28T18:45:16.000Z",
+   "coins": []
+  },
   {
    "id": "0bc8753600c2",
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
@@ -354,14 +362,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "9b802e69fba7",
-   "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
-   "published": "2026-12-27T19:04:49.000Z",
-   "coins": []
   }
  ]
 }
