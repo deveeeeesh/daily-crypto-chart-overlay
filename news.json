@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-28T14:42:59.027Z",
+ "updated": "2026-12-28T16:22:36.870Z",
  "items": [
+  {
+   "id": "d57acce849c3",
+   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+   "published": "2026-12-28T15:58:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b40997baaa79",
+   "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
+   "published": "2026-12-28T15:40:34.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "57bbc667215c",
+   "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+   "published": "2026-12-28T15:01:03.000Z",
+   "coins": []
+  },
   {
    "id": "5a656816dc6e",
    "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
@@ -309,24 +337,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "78c2c18711e8",
-   "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
-   "published": "2026-12-27T15:04:45.000Z",
-   "coins": [
-    "USDT"
-   ]
-  },
-  {
-   "id": "303e913fc7bc",
-   "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-   "published": "2026-12-27T15:01:03.000Z",
-   "coins": []
   }
  ]
 }
