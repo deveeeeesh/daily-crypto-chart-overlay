@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T21:39:12.679Z",
+ "updated": "2026-12-29T21:43:14.121Z",
  "items": [
+  {
+   "id": "967b32539f06",
+   "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
+   "published": "2026-12-29T21:40:52.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "b280d21f18ad",
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -345,14 +355,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
    "published": "2026-12-29T07:30:22.000Z",
-   "coins": []
-  },
-  {
-   "id": "7a9e4dd04efd",
-   "title": "Selling $11,000 in stablecoins could trigger two IRS tax forms or none at all",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/selling-11000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all/",
-   "published": "2026-12-29T06:10:25.000Z",
    "coins": []
   }
  ]
