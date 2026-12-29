@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T18:34:44.038Z",
+ "updated": "2026-12-29T18:54:48.226Z",
  "items": [
+  {
+   "id": "88b40b827f07",
+   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+   "published": "2026-12-29T18:54:26.000Z",
+   "coins": []
+  },
   {
    "id": "aeed446e5aea",
    "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
@@ -349,16 +357,6 @@
    "published": "2026-12-29T00:20:45.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "4a2dfad7d99e",
-   "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/",
-   "published": "2026-12-28T23:00:15.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
