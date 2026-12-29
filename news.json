@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T18:54:48.226Z",
+ "updated": "2026-12-29T19:14:51.240Z",
  "items": [
+  {
+   "id": "a3d6ad39ae09",
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T19:07:10.000Z",
+   "coins": []
+  },
   {
    "id": "88b40b827f07",
    "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
@@ -347,16 +355,6 @@
    "published": "2026-12-29T00:30:31.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "2aae5aa944bf",
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T00:20:45.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
