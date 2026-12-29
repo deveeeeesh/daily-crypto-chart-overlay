@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T10:12:53.727Z",
+ "updated": "2026-12-29T10:42:58.764Z",
  "items": [
+  {
+   "id": "bf081de905f4",
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T10:35:56.000Z",
+   "coins": []
+  },
   {
    "id": "42411330a1b2",
    "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
@@ -358,16 +366,6 @@
    "published": "2026-12-28T15:58:28.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "b40997baaa79",
-   "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
-   "published": "2026-12-28T15:40:34.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
