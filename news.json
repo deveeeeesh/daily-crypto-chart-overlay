@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T08:10:30.959Z",
+ "updated": "2026-12-29T08:14:32.608Z",
  "items": [
+  {
+   "id": "515575c0ea5b",
+   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+   "published": "2026-12-29T08:12:31.000Z",
+   "coins": []
+  },
   {
    "id": "fdb37125befb",
    "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
@@ -361,14 +369,6 @@
    "coins": [
     "TRX"
    ]
-  },
-  {
-   "id": "05c47230d156",
-   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T13:02:24.000Z",
-   "coins": []
   }
  ]
 }
