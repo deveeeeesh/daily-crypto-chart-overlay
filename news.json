@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T01:02:39.373Z",
+ "updated": "2026-12-29T01:52:57.274Z",
  "items": [
+  {
+   "id": "31103a58d281",
+   "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
+   "published": "2026-12-29T01:50:01.000Z",
+   "coins": []
+  },
   {
    "id": "ef53d2deca63",
    "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
@@ -363,16 +371,6 @@
    "coins": [
     "DOGE",
     "SUI"
-   ]
-  },
-  {
-   "id": "b636b6d59273",
-   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T10:36:35.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
