@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T20:12:59.810Z",
+ "updated": "2026-12-29T20:33:02.559Z",
  "items": [
+  {
+   "id": "c424404c214b",
+   "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
+   "published": "2026-12-29T20:30:31.000Z",
+   "coins": []
+  },
   {
    "id": "fea52d29af00",
    "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
@@ -344,16 +352,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
    "published": "2026-12-29T04:36:52.000Z",
    "coins": []
-  },
-  {
-   "id": "7ff7cc01318a",
-   "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
-   "published": "2026-12-29T03:10:43.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
