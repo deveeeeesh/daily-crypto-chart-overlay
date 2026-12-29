@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T04:42:02.874Z",
+ "updated": "2026-12-29T05:06:07.006Z",
  "items": [
+  {
+   "id": "4b99f8e5a649",
+   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T04:57:30.000Z",
+   "coins": []
+  },
   {
    "id": "dc548af5a5ce",
    "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
@@ -362,14 +370,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
    "published": "2026-12-28T12:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "e4d142132c29",
-   "title": "Can crypto self-custody survive the next decade?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T12:00:00.000Z",
    "coins": []
   }
  ]
