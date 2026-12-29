@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T11:09:02.888Z",
+ "updated": "2026-12-29T11:33:06.781Z",
  "items": [
+  {
+   "id": "63ac22c1aa59",
+   "title": "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-buyers-returned-over-christmas-but-one-crucial-warning-signal-got-worse/",
+   "published": "2026-12-29T11:30:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "26858fe75f84",
    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
@@ -353,17 +363,6 @@
    "published": "2026-12-28T16:43:29.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "e372ec9797c1",
-   "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
-   "published": "2026-12-28T16:40:32.000Z",
-   "coins": [
-    "ETH",
-    "SOL"
    ]
   }
  ]
