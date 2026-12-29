@@ -1,12 +1,28 @@
 {
- "updated": "2026-12-29T06:12:17.350Z",
+ "updated": "2026-12-29T08:10:30.959Z",
  "items": [
+  {
+   "id": "fdb37125befb",
+   "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
+   "published": "2026-12-29T07:30:22.000Z",
+   "coins": []
+  },
   {
    "id": "7a9e4dd04efd",
    "title": "Selling $11,000 in stablecoins could trigger two IRS tax forms or none at all",
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/selling-11000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all/",
    "published": "2026-12-29T06:10:25.000Z",
+   "coins": []
+  },
+  {
+   "id": "388cec7c8d49",
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T04:57:30.000Z",
    "coins": []
   },
   {
@@ -352,24 +368,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T13:02:24.000Z",
-   "coins": []
-  },
-  {
-   "id": "8d4302b2186b",
-   "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
-   "published": "2026-12-28T12:20:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "414663aed239",
-   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T12:16:09.000Z",
    "coins": []
   }
  ]
