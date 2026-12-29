@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T12:19:16.409Z",
+ "updated": "2026-12-29T12:53:21.638Z",
  "items": [
+  {
+   "id": "0adcd6f3ed43",
+   "title": "Crypto lending’s $53 billion market is creating new ways for projects to finance development",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development/",
+   "published": "2026-12-29T12:50:46.000Z",
+   "coins": []
+  },
   {
    "id": "fd044149e161",
    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
@@ -350,16 +358,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
    "published": "2026-12-28T18:45:16.000Z",
    "coins": []
-  },
-  {
-   "id": "0bc8753600c2",
-   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-   "published": "2026-12-28T17:50:47.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
