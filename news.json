@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T12:53:21.638Z",
+ "updated": "2026-12-29T13:05:24.452Z",
  "items": [
+  {
+   "id": "ce5111622365",
+   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T12:51:46.000Z",
+   "coins": []
+  },
   {
    "id": "0adcd6f3ed43",
    "title": "Crypto lending’s $53 billion market is creating new ways for projects to finance development",
@@ -349,14 +357,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
    "published": "2026-12-28T18:56:30.000Z",
-   "coins": []
-  },
-  {
-   "id": "15a47f552a94",
-   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-   "published": "2026-12-28T18:45:16.000Z",
    "coins": []
   }
  ]
