@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T12:03:11.789Z",
+ "updated": "2026-12-29T12:09:13.837Z",
  "items": [
+  {
+   "id": "af4849c12c66",
+   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+   "published": "2026-12-29T12:01:46.000Z",
+   "coins": []
+  },
   {
    "id": "6d6f3173c537",
    "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
@@ -349,16 +357,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
    "published": "2026-12-28T17:40:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5555a0daef91",
-   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-   "published": "2026-12-28T16:58:01.000Z",
    "coins": [
     "BTC"
    ]
