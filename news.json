@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T17:08:32.010Z",
+ "updated": "2026-12-29T17:28:34.751Z",
  "items": [
+  {
+   "id": "aafe473d4f2e",
+   "title": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
+   "published": "2026-12-29T17:25:18.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "f596f92d0d61",
    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
@@ -350,16 +360,6 @@
    "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T21:14:45.000Z",
    "coins": []
-  },
-  {
-   "id": "08cec7dbe706",
-   "title": "Coinbase closes third Solana transfer alert since Christmas Day",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
-   "published": "2026-12-28T21:00:50.000Z",
-   "coins": [
-    "SOL"
-   ]
   }
  ]
 }
