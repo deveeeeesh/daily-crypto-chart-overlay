@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T17:34:36.577Z",
+ "updated": "2026-12-29T17:48:39.283Z",
  "items": [
+  {
+   "id": "f4f2c1426051",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T17:41:49.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "11aec0d5442e",
    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -350,16 +360,6 @@
    "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
    "published": "2026-12-28T22:12:01.000Z",
    "coins": []
-  },
-  {
-   "id": "93033074ac32",
-   "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
-   "published": "2026-12-28T22:00:16.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
