@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T19:14:51.240Z",
+ "updated": "2026-12-29T19:16:52.780Z",
  "items": [
+  {
+   "id": "afdb6257bd37",
+   "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
+   "published": "2026-12-29T19:15:39.000Z",
+   "coins": []
+  },
   {
    "id": "a3d6ad39ae09",
    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
@@ -343,16 +351,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
    "published": "2026-12-29T01:00:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2f34602f3842",
-   "title": "Bitcoin holders could pay twice to solve a problem they never face",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
-   "published": "2026-12-29T00:30:31.000Z",
    "coins": [
     "BTC"
    ]
