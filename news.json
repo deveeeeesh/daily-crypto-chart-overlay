@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T19:20:54.592Z",
+ "updated": "2026-12-29T20:12:59.810Z",
  "items": [
+  {
+   "id": "fea52d29af00",
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "published": "2026-12-29T20:08:10.000Z",
+   "coins": []
+  },
   {
    "id": "1f40152b1968",
    "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
@@ -346,14 +354,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "31103a58d281",
-   "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
-   "published": "2026-12-29T01:50:01.000Z",
-   "coins": []
   }
  ]
 }
