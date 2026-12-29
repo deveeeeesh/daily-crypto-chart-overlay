@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T22:09:17.005Z",
+ "updated": "2026-12-29T22:19:18.838Z",
  "items": [
+  {
+   "id": "ee04c8ed81cc",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T22:12:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b74f16011ef3",
+   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T22:09:54.000Z",
+   "coins": []
+  },
   {
    "id": "f9e8b49892ff",
    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
@@ -340,24 +358,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "cc39a756673e",
-   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T08:29:09.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "515575c0ea5b",
-   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-   "published": "2026-12-29T08:12:31.000Z",
-   "coins": []
   }
  ]
 }
