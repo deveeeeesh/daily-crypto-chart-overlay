@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T21:43:14.121Z",
+ "updated": "2026-12-29T22:09:17.005Z",
  "items": [
+  {
+   "id": "f9e8b49892ff",
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T21:59:45.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "967b32539f06",
    "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
@@ -347,14 +357,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
    "published": "2026-12-29T08:12:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "fdb37125befb",
-   "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
-   "published": "2026-12-29T07:30:22.000Z",
    "coins": []
   }
  ]
