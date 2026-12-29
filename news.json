@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T20:39:05.707Z",
+ "updated": "2026-12-29T21:29:10.689Z",
  "items": [
+  {
+   "id": "0db6d00019e7",
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T21:25:13.000Z",
+   "coins": []
+  },
   {
    "id": "e1da377cc255",
    "title": "Ethereum to pause attester slashing amid AI security concerns",
@@ -342,14 +350,6 @@
   {
    "id": "388cec7c8d49",
    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T04:57:30.000Z",
-   "coins": []
-  },
-  {
-   "id": "4b99f8e5a649",
-   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T04:57:30.000Z",
