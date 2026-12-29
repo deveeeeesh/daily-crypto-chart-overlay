@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T08:14:32.608Z",
+ "updated": "2026-12-29T08:36:36.900Z",
  "items": [
+  {
+   "id": "cc39a756673e",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T08:29:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "515575c0ea5b",
    "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
@@ -359,16 +369,6 @@
    "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T13:48:41.000Z",
    "coins": []
-  },
-  {
-   "id": "35a617571d00",
-   "title": "Justin Sun’s father trims Tron Inc. stake by $223 million as rival treasury stocks tumble",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/justin-suns-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble/",
-   "published": "2026-12-28T13:40:27.000Z",
-   "coins": [
-    "TRX"
-   ]
   }
  ]
 }
