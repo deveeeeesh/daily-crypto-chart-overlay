@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T11:33:06.781Z",
+ "updated": "2026-12-29T12:03:11.789Z",
  "items": [
+  {
+   "id": "6d6f3173c537",
+   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+   "published": "2026-12-29T12:01:04.000Z",
+   "coins": []
+  },
   {
    "id": "63ac22c1aa59",
    "title": "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
@@ -351,16 +359,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
    "published": "2026-12-28T16:58:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9b9e9ff9389c",
-   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T16:43:29.000Z",
    "coins": [
     "BTC"
    ]
