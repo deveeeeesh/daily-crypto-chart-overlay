@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T17:48:39.283Z",
+ "updated": "2026-12-29T18:34:44.038Z",
  "items": [
+  {
+   "id": "aeed446e5aea",
+   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+   "published": "2026-12-29T18:31:02.000Z",
+   "coins": []
+  },
   {
    "id": "f4f2c1426051",
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
@@ -352,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e54e306a869d",
-   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-   "published": "2026-12-28T22:12:01.000Z",
-   "coins": []
   }
  ]
 }
