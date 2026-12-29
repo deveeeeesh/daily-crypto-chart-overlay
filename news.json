@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T20:33:02.559Z",
+ "updated": "2026-12-29T20:37:04.313Z",
  "items": [
+  {
+   "id": "f538af9a2d8c",
+   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "published": "2026-12-29T20:34:57.000Z",
+   "coins": []
+  },
   {
    "id": "c424404c214b",
    "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
@@ -343,14 +351,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
    "published": "2026-12-29T04:40:54.000Z",
-   "coins": []
-  },
-  {
-   "id": "99f046deb990",
-   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-   "published": "2026-12-29T04:36:52.000Z",
    "coins": []
   }
  ]
