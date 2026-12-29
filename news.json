@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T04:38:01.213Z",
+ "updated": "2026-12-29T04:42:02.874Z",
  "items": [
+  {
+   "id": "dc548af5a5ce",
+   "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
+   "published": "2026-12-29T04:40:54.000Z",
+   "coins": []
+  },
   {
    "id": "99f046deb990",
    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
@@ -362,14 +370,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T12:00:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "e005391d3469",
-   "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T11:56:31.000Z",
    "coins": []
   }
  ]
