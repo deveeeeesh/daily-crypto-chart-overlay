@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-29T13:35:30.097Z",
+ "updated": "2026-12-29T17:08:32.010Z",
  "items": [
+  {
+   "id": "f596f92d0d61",
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T16:52:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "92c24111789f",
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "published": "2026-12-29T16:34:37.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "1c72a2212ffa",
+   "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
+   "published": "2026-12-29T16:25:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "de48c3045972",
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "published": "2026-12-29T16:17:58.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "98fc36922390",
+   "title": "Bitcoin bears could predict the selloff correctly and still lose money",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
+   "published": "2026-12-29T15:25:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "892cba3491ff",
+   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T15:00:00.000Z",
+   "coins": []
+  },
+  {
+   "id": "6071b7500a49",
+   "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+   "published": "2026-12-29T14:00:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "52f88f35d574",
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T13:46:45.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -282,82 +360,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "3f62d395a5d9",
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T20:56:12.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "6228cfe2ffbb",
-   "title": "How losses on less than half of Bitcoin can erase gains across the rest",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
-   "published": "2026-12-28T20:30:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2d2f4489cba0",
-   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-   "published": "2026-12-28T20:29:52.000Z",
-   "coins": []
-  },
-  {
-   "id": "9fb6625220a8",
-   "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
-   "published": "2026-12-28T20:04:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "60ed6d3cbd48",
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T19:40:06.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "5f900a4846ea",
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T19:17:10.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "437b7ac5d99a",
-   "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
-   "published": "2026-12-28T19:00:49.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4b0dd1ed6f99",
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-   "published": "2026-12-28T18:56:30.000Z",
-   "coins": []
   }
  ]
 }
