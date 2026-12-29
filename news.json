@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T09:18:44.457Z",
+ "updated": "2026-12-29T09:48:49.405Z",
  "items": [
+  {
+   "id": "17d25d2fda97",
+   "title": "Lido plans January governance vote for post-quantum staking transition",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T09:42:18.000Z",
+   "coins": []
+  },
   {
    "id": "4cdb02651c8b",
    "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
@@ -359,16 +367,6 @@
    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
    "published": "2026-12-28T15:01:03.000Z",
    "coins": []
-  },
-  {
-   "id": "5a656816dc6e",
-   "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
-   "published": "2026-12-28T14:40:10.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
