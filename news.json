@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T13:05:24.452Z",
+ "updated": "2026-12-29T13:35:30.097Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T13:28:28.000Z",
+   "coins": []
+  },
   {
    "id": "ce5111622365",
    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
@@ -256,14 +264,6 @@
    "coins": [
     "XRP"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T21:59:07.000Z",
-   "coins": []
   },
   {
    "id": "7362cc75a21c",
