@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-28T22:06:05.285Z",
+ "updated": "2026-12-29T01:00:37.816Z",
  "items": [
+  {
+   "id": "2f34602f3842",
+   "title": "Bitcoin holders could pay twice to solve a problem they never face",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
+   "published": "2026-12-29T00:30:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2aae5aa944bf",
+   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T00:20:45.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "4a2dfad7d99e",
+   "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/",
+   "published": "2026-12-28T23:00:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e54e306a869d",
+   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+   "published": "2026-12-28T22:12:01.000Z",
+   "coins": []
+  },
   {
    "id": "93033074ac32",
    "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
@@ -333,40 +371,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T10:02:14.000Z",
-   "coins": []
-  },
-  {
-   "id": "240da4977293",
-   "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-   "published": "2026-12-28T09:51:23.000Z",
-   "coins": []
-  },
-  {
-   "id": "761f5c4464bc",
-   "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-   "published": "2026-12-28T09:45:58.000Z",
-   "coins": []
-  },
-  {
-   "id": "5e82399859d7",
-   "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
-   "published": "2026-12-28T09:40:44.000Z",
-   "coins": [
-    "XRP"
-   ]
-  },
-  {
-   "id": "82bb0c434bae",
-   "title": "China warns of crypto mining malware targeting AI developers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T08:33:45.000Z",
    "coins": []
   }
  ]
