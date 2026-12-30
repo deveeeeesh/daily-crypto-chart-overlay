@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T16:05:50.645Z",
+ "updated": "2026-12-30T16:25:54.968Z",
  "items": [
+  {
+   "id": "771818250e4f",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T16:21:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "50131b0ae855",
    "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
@@ -348,14 +358,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
    "published": "2026-12-29T20:34:57.000Z",
-   "coins": []
-  },
-  {
-   "id": "c424404c214b",
-   "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
-   "published": "2026-12-29T20:30:31.000Z",
    "coins": []
   }
  ]
