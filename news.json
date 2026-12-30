@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T09:02:15.166Z",
+ "updated": "2026-12-30T09:34:20.037Z",
  "items": [
+  {
+   "id": "7f4fdc76e298",
+   "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7/",
+   "published": "2026-12-30T09:31:59.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "734efddb57a8",
    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
@@ -347,14 +357,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "ce5111622365",
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T12:51:46.000Z",
-   "coins": []
   }
  ]
 }
