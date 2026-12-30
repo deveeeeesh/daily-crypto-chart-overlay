@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T02:01:38.967Z",
+ "updated": "2026-12-30T03:13:48.814Z",
  "items": [
+  {
+   "id": "20a52699cd65",
+   "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
+   "published": "2026-12-30T03:10:35.000Z",
+   "coins": [
+    "BTC",
+    "LINK"
+   ]
+  },
   {
    "id": "4180fad31678",
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
@@ -345,16 +356,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-buyers-returned-over-christmas-but-one-crucial-warning-signal-got-worse/",
    "published": "2026-12-29T11:30:16.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "26858fe75f84",
-   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T11:00:20.000Z",
    "coins": [
     "BTC"
    ]
