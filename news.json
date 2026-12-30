@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T16:25:54.968Z",
+ "updated": "2026-12-30T16:39:58.553Z",
  "items": [
+  {
+   "id": "66f8324baa39",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "published": "2026-12-30T16:36:58.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
   {
    "id": "771818250e4f",
    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
@@ -351,14 +361,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "f538af9a2d8c",
-   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-   "published": "2026-12-29T20:34:57.000Z",
-   "coins": []
   }
  ]
 }
