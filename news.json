@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-30T10:32:30.765Z",
+ "updated": "2026-12-30T11:06:36.319Z",
  "items": [
+  {
+   "id": "269e5881ac1a",
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "published": "2026-12-30T11:01:03.000Z",
+   "coins": []
+  },
+  {
+   "id": "24cea88a9ad5",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T11:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "3373a3bd0ef1",
    "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
@@ -334,26 +350,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
    "published": "2026-12-29T16:25:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "de48c3045972",
-   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-   "published": "2026-12-29T16:17:58.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "98fc36922390",
-   "title": "Bitcoin bears could predict the selloff correctly and still lose money",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
-   "published": "2026-12-29T15:25:32.000Z",
    "coins": [
     "BTC"
    ]
