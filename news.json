@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T17:50:15.532Z",
+ "updated": "2026-12-30T18:02:18.564Z",
  "items": [
+  {
+   "id": "529dab1dedf6",
+   "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
+   "published": "2026-12-30T18:00:06.000Z",
+   "coins": []
+  },
   {
    "id": "3d9b33a664cc",
    "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -352,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "b74f16011ef3",
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T22:09:54.000Z",
-   "coins": []
   }
  ]
 }
