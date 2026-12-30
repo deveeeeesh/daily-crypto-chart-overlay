@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T14:05:25.980Z",
+ "updated": "2026-12-30T14:47:33.024Z",
  "items": [
+  {
+   "id": "a6cd7049651d",
+   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+   "published": "2026-12-30T14:46:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "3d2b2b54cf2b",
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
@@ -342,14 +352,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T19:07:10.000Z",
-   "coins": []
-  },
-  {
-   "id": "88b40b827f07",
-   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-   "published": "2026-12-29T18:54:26.000Z",
    "coins": []
   }
  ]
