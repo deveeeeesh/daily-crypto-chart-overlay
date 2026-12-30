@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T08:14:08.497Z",
+ "updated": "2026-12-30T09:02:15.166Z",
  "items": [
+  {
+   "id": "734efddb57a8",
+   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "published": "2026-12-30T09:01:02.000Z",
+   "coins": []
+  },
   {
    "id": "9546dd725402",
    "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
@@ -346,14 +354,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T12:51:46.000Z",
-   "coins": []
-  },
-  {
-   "id": "0adcd6f3ed43",
-   "title": "Crypto lending’s $53 billion market is creating new ways for projects to finance development",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development/",
-   "published": "2026-12-29T12:50:46.000Z",
    "coins": []
   }
  ]
