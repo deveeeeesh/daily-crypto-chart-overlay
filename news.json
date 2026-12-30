@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-30T19:42:42.707Z",
+ "updated": "2026-12-30T20:44:20.873Z",
  "items": [
+  {
+   "id": "73e923097e78",
+   "title": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
+   "published": "2026-12-30T20:30:25.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b4b3a8cc31ea",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T20:04:25.000Z",
+   "coins": []
+  },
   {
    "id": "0a122e01e7cf",
    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -339,25 +357,6 @@
    "link": "https://cryptoslate.com/strategys-12-dividend-stock-lost-investors-12-in-just-four-weeks/",
    "published": "2026-12-30T04:50:54.000Z",
    "coins": []
-  },
-  {
-   "id": "dbeef1c1238c",
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T03:58:16.000Z",
-   "coins": []
-  },
-  {
-   "id": "20a52699cd65",
-   "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
-   "published": "2026-12-30T03:10:35.000Z",
-   "coins": [
-    "BTC",
-    "LINK"
-   ]
   }
  ]
 }
