@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T15:41:43.448Z",
+ "updated": "2026-12-30T16:01:48.235Z",
  "items": [
+  {
+   "id": "50131b0ae855",
+   "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+   "published": "2026-12-30T16:00:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "5a65e6bbf8cd",
    "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
@@ -345,16 +355,6 @@
    "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
    "published": "2026-12-29T20:08:10.000Z",
    "coins": []
-  },
-  {
-   "id": "1f40152b1968",
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-   "published": "2026-12-29T19:16:03.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
