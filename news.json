@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T18:50:27.997Z",
+ "updated": "2026-12-30T19:02:31.412Z",
  "items": [
+  {
+   "id": "f5c0da43b0b9",
+   "title": "Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
+   "published": "2026-12-30T19:00:36.000Z",
+   "coins": []
+  },
   {
    "id": "422ad77fc4d8",
    "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
@@ -348,14 +356,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "7da6fd3f7a02",
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T23:02:40.000Z",
-   "coins": []
   }
  ]
 }
