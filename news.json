@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T06:07:51.228Z",
+ "updated": "2026-12-30T07:48:04.334Z",
  "items": [
+  {
+   "id": "ab9d278d279f",
+   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T07:44:17.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -349,14 +357,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "af4849c12c66",
-   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-   "published": "2026-12-29T12:01:46.000Z",
-   "coins": []
   }
  ]
 }
