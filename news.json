@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-30T11:34:42.186Z",
+ "updated": "2026-12-30T14:05:25.980Z",
  "items": [
+  {
+   "id": "3d2b2b54cf2b",
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T13:48:57.000Z",
+   "coins": []
+  },
+  {
+   "id": "b68cb04ff62d",
+   "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/21shares-shuts-down-solana-etf-after-100-million-in-net-outflows/",
+   "published": "2026-12-30T13:40:58.000Z",
+   "coins": [
+    "SOL"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T13:20:30.000Z",
+   "coins": []
+  },
+  {
+   "id": "0bcbc06641a9",
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T13:07:52.000Z",
+   "coins": []
+  },
+  {
+   "id": "29e0e22db099",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T13:03:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "85f73a7aa64f",
+   "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
+   "published": "2026-12-30T12:31:34.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "887f1c4d4ef3",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T11:44:23.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "a55f3f30866e",
    "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
@@ -85,14 +149,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T07:44:17.000Z",
-   "coins": []
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T06:00:00.000Z",
    "coins": []
   },
   {
@@ -295,62 +351,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
    "published": "2026-12-29T18:54:26.000Z",
    "coins": []
-  },
-  {
-   "id": "aeed446e5aea",
-   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-   "published": "2026-12-29T18:31:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "f4f2c1426051",
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T17:41:49.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "11aec0d5442e",
-   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-   "published": "2026-12-29T17:30:20.000Z",
-   "coins": []
-  },
-  {
-   "id": "aafe473d4f2e",
-   "title": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
-   "published": "2026-12-29T17:25:18.000Z",
-   "coins": [
-    "SOL"
-   ]
-  },
-  {
-   "id": "f596f92d0d61",
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T16:52:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "92c24111789f",
-   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-   "published": "2026-12-29T16:34:37.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
