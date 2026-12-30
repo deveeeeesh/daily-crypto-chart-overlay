@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T22:24:35.395Z",
+ "updated": "2026-12-30T22:32:37.043Z",
  "items": [
+  {
+   "id": "c5a635208cb7",
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "published": "2026-12-30T22:31:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -351,14 +361,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "3c4b5e92d1bb",
-   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T10:01:06.000Z",
-   "coins": []
   }
  ]
 }
