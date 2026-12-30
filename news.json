@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T22:02:31.432Z",
+ "updated": "2026-12-30T22:20:33.859Z",
  "items": [
+  {
+   "id": "318a65946696",
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T22:11:27.000Z",
+   "coins": []
+  },
   {
    "id": "045ac3a98ba1",
    "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
@@ -351,16 +359,6 @@
    "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T10:01:06.000Z",
    "coins": []
-  },
-  {
-   "id": "7f4fdc76e298",
-   "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7/",
-   "published": "2026-12-30T09:31:59.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
