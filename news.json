@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T23:27:15.974Z",
+ "updated": "2026-12-30T00:13:22.309Z",
  "items": [
+  {
+   "id": "23b81e7220b0",
+   "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+   "published": "2026-12-30T00:10:12.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "7da6fd3f7a02",
    "title": "21Shares to shutter 9 US crypto ETFs in January",
@@ -350,14 +360,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "17d25d2fda97",
-   "title": "Lido plans January governance vote for post-quantum staking transition",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T09:42:18.000Z",
-   "coins": []
   }
  ]
 }
