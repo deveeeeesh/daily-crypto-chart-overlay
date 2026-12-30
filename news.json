@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T18:02:18.564Z",
+ "updated": "2026-12-30T18:32:24.067Z",
  "items": [
+  {
+   "id": "43f6bcdf046b",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T18:25:50.000Z",
+   "coins": []
+  },
   {
    "id": "529dab1dedf6",
    "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
@@ -349,16 +357,6 @@
    "published": "2026-12-29T22:50:20.000Z",
    "coins": [
     "USDC"
-   ]
-  },
-  {
-   "id": "ee04c8ed81cc",
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T22:12:43.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
