@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T22:20:33.859Z",
+ "updated": "2026-12-30T22:24:35.395Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T22:19:54.000Z",
+   "coins": []
+  },
   {
    "id": "318a65946696",
    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -261,14 +269,6 @@
    "coins": [
     "SOL"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T13:20:30.000Z",
-   "coins": []
   },
   {
    "id": "0bcbc06641a9",
