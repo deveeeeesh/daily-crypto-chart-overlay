@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T18:32:24.067Z",
+ "updated": "2026-12-30T18:50:27.997Z",
  "items": [
+  {
+   "id": "422ad77fc4d8",
+   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "published": "2026-12-30T18:46:04.000Z",
+   "coins": []
+  },
   {
    "id": "43f6bcdf046b",
    "title": "Bittensor co-founder pledges to repay users after $39M hack",
@@ -348,16 +356,6 @@
    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T23:02:40.000Z",
    "coins": []
-  },
-  {
-   "id": "be7b69356ecd",
-   "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
-   "published": "2026-12-29T22:50:20.000Z",
-   "coins": [
-    "USDC"
-   ]
   }
  ]
 }
