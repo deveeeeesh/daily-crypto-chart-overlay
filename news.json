@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T04:52:22.963Z",
+ "updated": "2026-12-30T06:07:51.228Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T06:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "9185e5987ef8",
    "title": "Strategy’s 12% dividend stock lost investors 12% in just four weeks",
@@ -79,14 +87,6 @@
    "coins": [
     "USDC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T22:19:46.000Z",
-   "coins": []
   },
   {
    "id": "ee04c8ed81cc",
