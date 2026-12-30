@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T09:34:20.037Z",
+ "updated": "2026-12-30T10:10:25.651Z",
  "items": [
+  {
+   "id": "3c4b5e92d1bb",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T10:01:06.000Z",
+   "coins": []
+  },
   {
    "id": "7f4fdc76e298",
    "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
@@ -344,16 +352,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
    "published": "2026-12-29T14:00:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "52f88f35d574",
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T13:46:45.000Z",
    "coins": [
     "BTC"
    ]
