@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:01:48.235Z",
+ "updated": "2026-12-30T16:05:50.645Z",
  "items": [
   {
    "id": "50131b0ae855",
@@ -7,6 +7,16 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
    "published": "2026-12-30T16:00:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3e607aff3056",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T15:59:01.000Z",
    "coins": [
     "BTC"
    ]
@@ -346,14 +356,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
    "published": "2026-12-29T20:30:31.000Z",
-   "coins": []
-  },
-  {
-   "id": "fea52d29af00",
-   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-   "published": "2026-12-29T20:08:10.000Z",
    "coins": []
   }
  ]
