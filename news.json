@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T17:06:05.220Z",
+ "updated": "2026-12-30T17:24:09.207Z",
  "items": [
+  {
+   "id": "a356a7b44c5a",
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "published": "2026-12-30T17:22:18.000Z",
+   "coins": []
+  },
   {
    "id": "00574dc3df7b",
    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -356,14 +364,6 @@
    "coins": [
     "ETH"
    ]
-  },
-  {
-   "id": "b280d21f18ad",
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "published": "2026-12-29T21:36:03.000Z",
-   "coins": []
   }
  ]
 }
