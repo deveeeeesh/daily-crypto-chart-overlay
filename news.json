@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T10:10:25.651Z",
+ "updated": "2026-12-30T10:30:29.339Z",
  "items": [
+  {
+   "id": "4b1ede02014e",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T10:25:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "3c4b5e92d1bb",
    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
@@ -345,16 +355,6 @@
    "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T15:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "6071b7500a49",
-   "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
-   "published": "2026-12-29T14:00:03.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
