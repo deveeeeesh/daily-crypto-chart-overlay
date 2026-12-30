@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T00:13:22.309Z",
+ "updated": "2026-12-30T01:09:30.382Z",
  "items": [
+  {
+   "id": "f4f157c9d66a",
+   "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+   "published": "2026-12-30T01:07:39.000Z",
+   "coins": []
+  },
   {
    "id": "23b81e7220b0",
    "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
@@ -350,16 +358,6 @@
    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T10:35:56.000Z",
    "coins": []
-  },
-  {
-   "id": "42411330a1b2",
-   "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-latest-ai-security-fears-rest-on-findings-independent-researchers-cannot-verify/",
-   "published": "2026-12-29T10:10:38.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
