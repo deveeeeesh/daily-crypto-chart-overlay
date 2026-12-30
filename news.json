@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T14:47:33.024Z",
+ "updated": "2026-12-30T15:03:36.546Z",
  "items": [
+  {
+   "id": "74d6ae00f811",
+   "title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
+   "published": "2026-12-30T15:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "a6cd7049651d",
    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
@@ -344,14 +352,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
    "published": "2026-12-29T19:15:39.000Z",
-   "coins": []
-  },
-  {
-   "id": "a3d6ad39ae09",
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T19:07:10.000Z",
    "coins": []
   }
  ]
