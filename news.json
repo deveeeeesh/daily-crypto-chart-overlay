@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T04:02:15.426Z",
+ "updated": "2026-12-30T04:52:22.963Z",
  "items": [
+  {
+   "id": "9185e5987ef8",
+   "title": "Strategy’s 12% dividend stock lost investors 12% in just four weeks",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/strategys-12-dividend-stock-lost-investors-12-in-just-four-weeks/",
+   "published": "2026-12-30T04:50:54.000Z",
+   "coins": []
+  },
   {
    "id": "dbeef1c1238c",
    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
@@ -348,14 +356,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
    "published": "2026-12-29T12:01:46.000Z",
-   "coins": []
-  },
-  {
-   "id": "6d6f3173c537",
-   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-   "published": "2026-12-29T12:01:04.000Z",
    "coins": []
   }
  ]
