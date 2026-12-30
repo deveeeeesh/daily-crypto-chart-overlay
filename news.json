@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T22:32:37.043Z",
+ "updated": "2026-12-30T22:52:39.378Z",
  "items": [
+  {
+   "id": "ad9ca70cb112",
+   "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+   "published": "2026-12-30T22:50:11.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "c5a635208cb7",
    "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
@@ -348,16 +358,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
    "published": "2026-12-30T10:31:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4b1ede02014e",
-   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T10:25:56.000Z",
    "coins": [
     "BTC"
    ]
