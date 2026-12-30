@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T17:24:09.207Z",
+ "updated": "2026-12-30T17:36:12.239Z",
  "items": [
+  {
+   "id": "18926962f001",
+   "title": "The Trillion-Dollar Haircut",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "published": "2026-12-30T17:35:00.000Z",
+   "coins": []
+  },
   {
    "id": "a356a7b44c5a",
    "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -353,16 +361,6 @@
    "published": "2026-12-29T21:59:45.000Z",
    "coins": [
     "SOL"
-   ]
-  },
-  {
-   "id": "967b32539f06",
-   "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
-   "published": "2026-12-29T21:40:52.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
