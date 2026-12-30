@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T19:02:31.412Z",
+ "updated": "2026-12-30T19:14:34.779Z",
  "items": [
+  {
+   "id": "37f6a6afe111",
+   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+   "published": "2026-12-30T19:13:50.000Z",
+   "coins": []
+  },
   {
    "id": "f5c0da43b0b9",
    "title": "Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims",
@@ -346,16 +354,6 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
    "published": "2026-12-30T01:07:39.000Z",
    "coins": []
-  },
-  {
-   "id": "23b81e7220b0",
-   "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
-   "published": "2026-12-30T00:10:12.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
