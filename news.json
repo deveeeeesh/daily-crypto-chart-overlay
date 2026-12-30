@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T22:52:39.378Z",
+ "updated": "2026-12-30T23:34:43.149Z",
  "items": [
+  {
+   "id": "57a248d87e1e",
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T23:26:58.000Z",
+   "coins": []
+  },
   {
    "id": "ad9ca70cb112",
    "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
@@ -351,16 +359,6 @@
    "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T11:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "3373a3bd0ef1",
-   "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-   "published": "2026-12-30T10:31:01.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
