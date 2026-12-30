@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T07:48:04.334Z",
+ "updated": "2026-12-30T08:14:08.497Z",
  "items": [
+  {
+   "id": "9546dd725402",
+   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T08:09:35.000Z",
+   "coins": []
+  },
   {
    "id": "ab9d278d279f",
    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
@@ -347,16 +355,6 @@
    "link": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development/",
    "published": "2026-12-29T12:50:46.000Z",
    "coins": []
-  },
-  {
-   "id": "fd044149e161",
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T12:11:54.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
