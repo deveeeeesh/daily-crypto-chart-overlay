@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T20:53:06.251Z",
+ "updated": "2026-12-31T22:13:17.048Z",
  "items": [
+  {
+   "id": "027e1531fb6e",
+   "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+   "published": "2026-12-31T22:10:55.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "d589e95c130f",
    "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
@@ -362,14 +372,6 @@
    "coins": [
     "ADA"
    ]
-  },
-  {
-   "id": "7a262a2978f6",
-   "title": "NSA names cryptographic algorithms at risk from AI advances",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T23:26:58.000Z",
-   "coins": []
   }
  ]
 }
