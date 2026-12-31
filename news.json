@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T12:47:50.150Z",
+ "updated": "2026-12-31T13:47:56.274Z",
  "items": [
+  {
+   "id": "b60e8fae03a7",
+   "title": "All 200 AI respondents said they left during Hurricane Irma. Among humans, 63% did",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did/",
+   "published": "2026-12-31T13:45:31.000Z",
+   "coins": []
+  },
   {
    "id": "5ab238397f8c",
    "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
@@ -348,16 +356,6 @@
    "coins": [
     "ETH",
     "SOL"
-   ]
-  },
-  {
-   "id": "256c665991a2",
-   "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-   "published": "2026-12-30T17:00:50.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
