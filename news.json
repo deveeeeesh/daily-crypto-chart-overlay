@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-31T14:56:08.327Z",
+ "updated": "2026-12-31T17:50:33.910Z",
  "items": [
+  {
+   "id": "3965508b1f16",
+   "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
+   "published": "2026-12-31T17:45:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b3631c850a81",
+   "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+   "published": "2026-12-31T17:41:02.000Z",
+   "coins": []
+  },
+  {
+   "id": "4b175f0372ae",
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T17:32:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "660a473b39e4",
+   "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+   "published": "2026-12-31T17:15:27.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7422a1fc6d7d",
+   "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+   "published": "2026-12-31T17:00:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "f55b055df20c",
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T16:59:29.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "fb1c80c3731d",
+   "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
+   "published": "2026-12-31T16:45:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9d829eb832e9",
+   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+   "published": "2026-12-31T16:01:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "6ee9710143ec",
+   "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
+   "published": "2026-12-31T15:45:23.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "211dafccc541",
    "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
@@ -279,82 +367,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
    "published": "2026-12-30T20:56:52.000Z",
-   "coins": []
-  },
-  {
-   "id": "73e923097e78",
-   "title": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
-   "published": "2026-12-30T20:30:25.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b4b3a8cc31ea",
-   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T20:04:25.000Z",
-   "coins": []
-  },
-  {
-   "id": "0a122e01e7cf",
-   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T19:38:27.000Z",
-   "coins": []
-  },
-  {
-   "id": "37f6a6afe111",
-   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
-   "published": "2026-12-30T19:13:50.000Z",
-   "coins": []
-  },
-  {
-   "id": "d80ff7e891d8",
-   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T19:09:45.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "f5c0da43b0b9",
-   "title": "Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
-   "published": "2026-12-30T19:00:36.000Z",
-   "coins": []
-  },
-  {
-   "id": "422ad77fc4d8",
-   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-   "published": "2026-12-30T18:46:04.000Z",
-   "coins": []
-  },
-  {
-   "id": "43f6bcdf046b",
-   "title": "Bittensor co-founder pledges to repay users after $39M hack",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T18:25:50.000Z",
-   "coins": []
-  },
-  {
-   "id": "529dab1dedf6",
-   "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
-   "published": "2026-12-30T18:00:06.000Z",
    "coins": []
   }
  ]
