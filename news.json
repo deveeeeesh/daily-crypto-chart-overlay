@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T17:50:33.910Z",
+ "updated": "2026-12-31T18:04:36.992Z",
  "items": [
+  {
+   "id": "e5c6cddcf096",
+   "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+   "published": "2026-12-31T18:01:03.000Z",
+   "coins": []
+  },
   {
    "id": "3965508b1f16",
    "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
@@ -360,14 +368,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "61e09f35f371",
-   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-   "published": "2026-12-30T20:56:52.000Z",
-   "coins": []
   }
  ]
 }
