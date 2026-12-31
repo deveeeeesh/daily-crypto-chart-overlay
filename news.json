@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T11:37:40.713Z",
+ "updated": "2026-12-31T12:01:44.165Z",
  "items": [
+  {
+   "id": "2fe1556b0307",
+   "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
+   "published": "2026-12-31T12:00:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "6d0c54a3e145",
    "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
@@ -350,16 +360,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T16:21:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "50131b0ae855",
-   "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
-   "published": "2026-12-30T16:00:51.000Z",
    "coins": [
     "BTC"
    ]
