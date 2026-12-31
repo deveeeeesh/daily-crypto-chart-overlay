@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T01:32:53.332Z",
+ "updated": "2026-12-31T02:19:17.604Z",
  "items": [
+  {
+   "id": "e5aff9d28267",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T02:14:05.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "257bc5c02350",
    "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
@@ -353,14 +363,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "a55f3f30866e",
-   "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/",
-   "published": "2026-12-30T11:31:03.000Z",
-   "coins": []
   }
  ]
 }
