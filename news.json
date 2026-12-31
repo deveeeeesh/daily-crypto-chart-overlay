@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T07:12:43.070Z",
+ "updated": "2026-12-31T07:44:48.126Z",
  "items": [
+  {
+   "id": "af0deb775ecd",
+   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+   "published": "2026-12-31T07:42:59.000Z",
+   "coins": []
+  },
   {
    "id": "8fbeb302c89f",
    "title": "Aave expands a lending market where its 20 largest suppliers all carry debt",
@@ -353,14 +361,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "3d2b2b54cf2b",
-   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T13:48:57.000Z",
-   "coins": []
   }
  ]
 }
