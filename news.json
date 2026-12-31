@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T18:16:40.915Z",
+ "updated": "2026-12-31T18:46:45.947Z",
  "items": [
+  {
+   "id": "b8fbd9213309",
+   "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
+   "published": "2026-12-31T18:45:41.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "9f121f9b3b1e",
    "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
@@ -358,16 +368,6 @@
    "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T22:11:27.000Z",
    "coins": []
-  },
-  {
-   "id": "045ac3a98ba1",
-   "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-   "published": "2026-12-30T22:00:42.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
