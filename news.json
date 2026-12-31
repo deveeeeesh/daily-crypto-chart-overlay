@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T02:19:17.604Z",
+ "updated": "2026-12-31T02:41:42.237Z",
  "items": [
+  {
+   "id": "93a0ecd929e2",
+   "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+   "published": "2026-12-31T02:40:28.000Z",
+   "coins": [
+    "XRP"
+   ]
+  },
   {
    "id": "e5aff9d28267",
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -352,16 +362,6 @@
    "published": "2026-12-30T12:31:34.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "887f1c4d4ef3",
-   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T11:44:23.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
