@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T19:32:54.234Z",
+ "updated": "2026-12-31T19:46:57.169Z",
  "items": [
+  {
+   "id": "701ec9d50ae3",
+   "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+   "published": "2026-12-31T19:45:52.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "933400995a8a",
    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
@@ -358,16 +368,6 @@
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T23:26:58.000Z",
    "coins": []
-  },
-  {
-   "id": "ad9ca70cb112",
-   "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
-   "published": "2026-12-30T22:50:11.000Z",
-   "coins": [
-    "ETH"
-   ]
   }
  ]
 }
