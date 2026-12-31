@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T18:46:45.947Z",
+ "updated": "2026-12-31T19:02:49.428Z",
  "items": [
+  {
+   "id": "e5ad6f59d173",
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+   "published": "2026-12-31T19:01:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b8fbd9213309",
    "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
@@ -360,14 +370,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "318a65946696",
-   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T22:11:27.000Z",
-   "coins": []
   }
  ]
 }
