@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T14:14:00.859Z",
+ "updated": "2026-12-31T14:38:04.106Z",
  "items": [
+  {
+   "id": "e8dfb904adcd",
+   "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+   "published": "2026-12-31T14:37:52.000Z",
+   "coins": []
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -345,14 +353,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
    "published": "2026-12-30T17:35:00.000Z",
-   "coins": []
-  },
-  {
-   "id": "a356a7b44c5a",
-   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
-   "published": "2026-12-30T17:22:18.000Z",
    "coins": []
   }
  ]
