@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T05:18:27.142Z",
+ "updated": "2026-12-31T06:08:34.211Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T06:00:00.000Z",
+   "coins": []
+  },
   {
    "id": "748b628fc62a",
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -94,14 +102,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T22:19:54.000Z",
-   "coins": []
   },
   {
    "id": "318a65946696",
