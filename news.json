@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T00:32:48.140Z",
+ "updated": "2026-12-31T01:32:53.332Z",
  "items": [
+  {
+   "id": "257bc5c02350",
+   "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+   "published": "2026-12-31T01:30:31.000Z",
+   "coins": []
+  },
   {
    "id": "3112b322a259",
    "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
@@ -352,14 +360,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/",
    "published": "2026-12-30T11:31:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "269e5881ac1a",
-   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-   "published": "2026-12-30T11:01:03.000Z",
    "coins": []
   }
  ]
