@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T23:34:43.149Z",
+ "updated": "2026-12-31T00:32:48.140Z",
  "items": [
+  {
+   "id": "3112b322a259",
+   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+   "published": "2026-12-31T00:30:58.000Z",
+   "coins": [
+    "ADA"
+   ]
+  },
   {
    "id": "57a248d87e1e",
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
@@ -350,14 +360,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
    "published": "2026-12-30T11:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "24cea88a9ad5",
-   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T11:00:00.000Z",
    "coins": []
   }
  ]
