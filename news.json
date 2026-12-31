@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:41:42.237Z",
+ "updated": "2026-12-31T04:34:18.591Z",
  "items": [
   {
    "id": "93a0ecd929e2",
@@ -38,6 +38,14 @@
    "coins": [
     "ADA"
    ]
+  },
+  {
+   "id": "7a262a2978f6",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T23:26:58.000Z",
+   "coins": []
   },
   {
    "id": "57a248d87e1e",
@@ -352,16 +360,6 @@
    "published": "2026-12-30T13:03:00.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "85f73a7aa64f",
-   "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
-   "published": "2026-12-30T12:31:34.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
