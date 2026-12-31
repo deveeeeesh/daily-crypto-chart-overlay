@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T19:02:49.428Z",
+ "updated": "2026-12-31T19:32:54.234Z",
  "items": [
+  {
+   "id": "933400995a8a",
+   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+   "published": "2026-12-31T19:31:02.000Z",
+   "coins": []
+  },
   {
    "id": "e5ad6f59d173",
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -359,16 +367,6 @@
    "published": "2026-12-30T22:50:11.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "c5a635208cb7",
-   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-   "published": "2026-12-30T22:31:02.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
