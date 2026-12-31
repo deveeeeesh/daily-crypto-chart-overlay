@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T14:38:04.106Z",
+ "updated": "2026-12-31T14:48:06.446Z",
  "items": [
+  {
+   "id": "8920f4420323",
+   "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+   "published": "2026-12-31T14:45:42.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "e8dfb904adcd",
    "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
@@ -345,14 +355,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
    "published": "2026-12-30T17:46:32.000Z",
-   "coins": []
-  },
-  {
-   "id": "18926962f001",
-   "title": "The Trillion-Dollar Haircut",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
-   "published": "2026-12-30T17:35:00.000Z",
    "coins": []
   }
  ]
