@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T22:13:17.048Z",
+ "updated": "2026-12-31T22:33:20.370Z",
  "items": [
+  {
+   "id": "7c794ffbd8d4",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "published": "2026-12-31T22:32:13.000Z",
+   "coins": []
+  },
   {
    "id": "027e1531fb6e",
    "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
@@ -362,16 +370,6 @@
    "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
    "published": "2026-12-31T01:30:31.000Z",
    "coins": []
-  },
-  {
-   "id": "3112b322a259",
-   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
-   "published": "2026-12-31T00:30:58.000Z",
-   "coins": [
-    "ADA"
-   ]
   }
  ]
 }
