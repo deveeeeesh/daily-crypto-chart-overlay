@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T09:17:27.323Z",
+ "updated": "2026-12-31T10:33:34.294Z",
  "items": [
+  {
+   "id": "ac23eb714a84",
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T10:25:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2ea6b3b4c55b",
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -352,16 +362,6 @@
    "published": "2026-12-30T15:59:01.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "5a65e6bbf8cd",
-   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-   "published": "2026-12-30T15:40:48.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
