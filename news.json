@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T04:34:18.591Z",
+ "updated": "2026-12-31T04:52:21.938Z",
  "items": [
+  {
+   "id": "9b127a89573b",
+   "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+   "published": "2026-12-31T04:50:47.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "93a0ecd929e2",
    "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
@@ -351,16 +361,6 @@
    "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-30T13:07:52.000Z",
    "coins": []
-  },
-  {
-   "id": "29e0e22db099",
-   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T13:03:00.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
