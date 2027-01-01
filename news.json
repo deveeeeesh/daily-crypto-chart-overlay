@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:38:46.228Z",
+ "updated": "2027-01-01T09:14:50.203Z",
  "items": [
   {
    "id": "9b05013ba64e",
@@ -319,16 +319,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-31T10:25:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2ea6b3b4c55b",
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-   "published": "2026-12-31T09:13:35.000Z",
    "coins": [
     "BTC"
    ]
