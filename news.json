@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:45:05.116Z",
+ "updated": "2027-01-01T12:01:07.465Z",
  "items": [
   {
    "id": "67e7e9800ec9",
@@ -300,16 +300,6 @@
    "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-31T12:30:00.000Z",
    "coins": []
-  },
-  {
-   "id": "2fe1556b0307",
-   "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
-   "published": "2026-12-31T12:00:46.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
