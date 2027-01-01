@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:31:32.190Z",
+ "updated": "2027-01-01T18:47:34.662Z",
  "items": [
   {
    "id": "43b498c68b09",
@@ -253,16 +253,6 @@
    "published": "2026-12-31T19:01:38.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "b8fbd9213309",
-   "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
-   "published": "2026-12-31T18:45:41.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
