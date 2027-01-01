@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:45:09.089Z",
+ "updated": "2027-01-01T17:01:11.712Z",
  "items": [
   {
    "id": "4cbf989d867b",
@@ -283,26 +283,6 @@
    "published": "2026-12-31T17:15:27.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "7422a1fc6d7d",
-   "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-   "published": "2026-12-31T17:00:00.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "f55b055df20c",
-   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T16:59:29.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
