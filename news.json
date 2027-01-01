@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:33:06.547Z",
+ "updated": "2027-01-01T16:45:09.089Z",
  "items": [
   {
    "id": "4cbf989d867b",
@@ -303,16 +303,6 @@
    "published": "2026-12-31T16:59:29.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "fb1c80c3731d",
-   "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
-   "published": "2026-12-31T16:45:02.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
