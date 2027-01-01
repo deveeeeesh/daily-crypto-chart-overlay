@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:26:56.918Z",
+ "updated": "2027-01-01T11:37:03.276Z",
  "items": [
   {
    "id": "9b05013ba64e",
@@ -299,16 +299,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
    "published": "2026-12-31T12:00:46.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6d0c54a3e145",
-   "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
-   "published": "2026-12-31T11:35:04.000Z",
    "coins": [
     "BTC"
    ]
