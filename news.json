@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:44:56.401Z",
+ "updated": "2027-01-01T15:46:57.772Z",
  "items": [
   {
    "id": "d9191805803e",
@@ -293,16 +293,6 @@
    "published": "2026-12-31T16:01:03.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "6ee9710143ec",
-   "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
-   "published": "2026-12-31T15:45:23.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
