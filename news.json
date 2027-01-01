@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T17:45:20.239Z",
+ "updated": "2027-01-01T18:01:25.991Z",
  "items": [
+  {
+   "id": "3c69055b367a",
+   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "published": "2027-01-01T18:01:02.000Z",
+   "coins": []
+  },
   {
    "id": "81caf25dcdd3",
    "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
@@ -248,22 +256,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e5c6cddcf096",
-   "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-   "published": "2026-12-31T18:01:03.000Z",
-   "coins": []
-  },
-  {
-   "id": "21d3e86c7057",
-   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T18:00:00.000Z",
-   "coins": []
   }
  ]
 }
