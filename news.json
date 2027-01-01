@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:34.821Z",
+ "updated": "2027-01-01T07:44:38.986Z",
  "items": [
   {
    "id": "56c16b7e0ca8",
@@ -332,14 +332,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "af0deb775ecd",
-   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-   "published": "2026-12-31T07:42:59.000Z",
-   "coins": []
   }
  ]
 }
