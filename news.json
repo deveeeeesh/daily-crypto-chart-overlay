@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:31:50.459Z",
+ "updated": "2027-01-01T20:51:53.118Z",
  "items": [
   {
    "id": "b064cd19ea65",
@@ -241,16 +241,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
    "published": "2026-12-31T22:10:55.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d589e95c130f",
-   "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
-   "published": "2026-12-31T20:50:03.000Z",
    "coins": [
     "BTC"
    ]
