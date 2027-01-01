@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:32:44.507Z",
+ "updated": "2027-01-01T08:38:46.228Z",
  "items": [
   {
    "id": "9b05013ba64e",
@@ -329,16 +329,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
    "published": "2026-12-31T09:13:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "73a735591271",
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T08:38:29.000Z",
    "coins": [
     "BTC"
    ]
