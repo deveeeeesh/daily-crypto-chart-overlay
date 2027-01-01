@@ -1,11 +1,21 @@
 {
- "updated": "2027-01-01T16:17:04.019Z",
+ "updated": "2027-01-01T16:33:06.547Z",
  "items": [
+  {
+   "id": "4cbf989d867b",
+   "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+   "published": "2027-01-01T16:30:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9c86b0d14ec2",
    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2027-01-01T16:14:13.000Z",
    "coins": [
     "BTC"
