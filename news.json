@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:02:29.095Z",
+ "updated": "2027-01-01T23:30:32.322Z",
  "items": [
   {
    "id": "73900ca49a60",
@@ -226,14 +226,6 @@
    "coins": [
     "BTC"
    ]
-  },
-  {
-   "id": "e1b10f90af6c",
-   "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
-   "published": "2026-12-31T23:30:02.000Z",
-   "coins": []
   }
  ]
 }
