@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:12:00.925Z",
+ "updated": "2027-01-01T04:51:04.697Z",
  "items": [
   {
    "id": "56c16b7e0ca8",
@@ -357,16 +357,6 @@
    "published": "2026-12-31T05:09:07.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "9b127a89573b",
-   "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-   "published": "2026-12-31T04:50:47.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
