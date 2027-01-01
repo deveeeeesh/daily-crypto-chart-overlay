@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:51:04.697Z",
+ "updated": "2027-01-01T05:09:08.509Z",
  "items": [
   {
    "id": "56c16b7e0ca8",
@@ -348,16 +348,6 @@
    "link": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
    "published": "2026-12-31T07:10:27.000Z",
    "coins": []
-  },
-  {
-   "id": "748b628fc62a",
-   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T05:09:07.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
