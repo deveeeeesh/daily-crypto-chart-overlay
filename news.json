@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:12:23.326Z",
+ "updated": "2027-01-01T22:32:25.853Z",
  "items": [
   {
    "id": "b064cd19ea65",
@@ -225,14 +225,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
    "published": "2026-12-31T23:30:02.000Z",
-   "coins": []
-  },
-  {
-   "id": "7c794ffbd8d4",
-   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
-   "published": "2026-12-31T22:32:13.000Z",
    "coins": []
   }
  ]
