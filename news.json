@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:41:18.674Z",
+ "updated": "2027-01-01T17:45:20.239Z",
  "items": [
   {
    "id": "81caf25dcdd3",
@@ -264,16 +264,6 @@
    "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-31T18:00:00.000Z",
    "coins": []
-  },
-  {
-   "id": "3965508b1f16",
-   "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
-   "published": "2026-12-31T17:45:07.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
