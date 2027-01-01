@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T00:51:48.027Z",
+ "updated": "2027-01-01T02:12:00.925Z",
  "items": [
+  {
+   "id": "56c16b7e0ca8",
+   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+   "published": "2027-01-01T02:10:39.000Z",
+   "coins": []
+  },
   {
    "id": "be142a6a1605",
    "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
@@ -359,16 +367,6 @@
    "published": "2026-12-31T04:50:47.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "93a0ecd929e2",
-   "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
-   "published": "2026-12-31T02:40:28.000Z",
-   "coins": [
-    "XRP"
    ]
   }
  ]
