@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T17:01:11.712Z",
+ "updated": "2027-01-01T17:17:14.253Z",
  "items": [
+  {
+   "id": "a340f28706e4",
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T17:13:39.000Z",
+   "coins": []
+  },
   {
    "id": "4cbf989d867b",
    "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
@@ -271,16 +279,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-31T17:32:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "660a473b39e4",
-   "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-   "published": "2026-12-31T17:15:27.000Z",
    "coins": [
     "BTC"
    ]
