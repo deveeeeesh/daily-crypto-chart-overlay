@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:51:53.118Z",
+ "updated": "2027-01-01T22:12:23.326Z",
  "items": [
   {
    "id": "b064cd19ea65",
@@ -234,16 +234,6 @@
    "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
    "published": "2026-12-31T22:32:13.000Z",
    "coins": []
-  },
-  {
-   "id": "027e1531fb6e",
-   "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
-   "published": "2026-12-31T22:10:55.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
