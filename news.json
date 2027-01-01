@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T23:32:46.932Z",
+ "updated": "2027-01-01T00:51:48.027Z",
  "items": [
+  {
+   "id": "be142a6a1605",
+   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+   "published": "2027-01-01T00:50:20.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e1b10f90af6c",
    "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
@@ -359,16 +369,6 @@
    "published": "2026-12-31T02:40:28.000Z",
    "coins": [
     "XRP"
-   ]
-  },
-  {
-   "id": "e5aff9d28267",
-   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T02:14:05.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
