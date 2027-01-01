@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:46:57.772Z",
+ "updated": "2027-01-01T16:03:00.513Z",
  "items": [
   {
    "id": "d9191805803e",
@@ -281,16 +281,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
    "published": "2026-12-31T16:45:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9d829eb832e9",
-   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-   "published": "2026-12-31T16:01:03.000Z",
    "coins": [
     "BTC"
    ]
