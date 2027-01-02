@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:30:32.322Z",
+ "updated": "2027-01-02T00:50:39.032Z",
  "items": [
   {
    "id": "73900ca49a60",
@@ -216,16 +216,6 @@
    "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
    "published": "2027-01-01T02:10:39.000Z",
    "coins": []
-  },
-  {
-   "id": "be142a6a1605",
-   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
-   "published": "2027-01-01T00:50:20.000Z",
-   "coins": [
-    "BTC"
-   ]
   }
  ]
 }
