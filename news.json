@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:45:39.714Z",
+ "updated": "2027-01-02T12:21:17.365Z",
  "items": [
   {
    "id": "a95553fc2c5b",
@@ -233,16 +233,6 @@
    "source": "CryptoSlate",
    "link": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
    "published": "2027-01-01T12:30:23.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5ee700c40e99",
-   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2027-01-01T12:20:41.000Z",
    "coins": [
     "BTC"
    ]
