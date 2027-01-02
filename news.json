@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:46:33.303Z",
+ "updated": "2027-01-02T08:30:39.444Z",
  "items": [
   {
    "id": "5f9d2534177a",
@@ -206,16 +206,6 @@
    "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2027-01-01T11:43:13.000Z",
    "coins": []
-  },
-  {
-   "id": "9b05013ba64e",
-   "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
-   "source": "CryptoSlate",
-   "link": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
-   "published": "2027-01-01T08:30:20.000Z",
-   "coins": [
-    "XRP"
-   ]
   }
  ]
 }
