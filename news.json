@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-02T09:00:43.680Z",
+ "updated": "2027-01-02T11:19:33.981Z",
  "items": [
+  {
+   "id": "39934ff9025b",
+   "title": "Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/",
+   "published": "2027-01-02T11:15:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "184a1fa4592f",
+   "title": "Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/",
+   "published": "2027-01-02T10:43:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7ee82ad610eb",
+   "title": "Why two Bitcoin buyers at the same Swiss exchange can face different tax checks",
+   "source": "CryptoSlate",
+   "link": "https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/",
+   "published": "2027-01-02T09:43:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "a451f6139f90",
    "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
